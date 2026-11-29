@@ -1,0 +1,542 @@
+{
+  "id": "PD O26-001",
+  "ordinances": [
+    {
+      "id": "026-001",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/8bde4556d1829/pdf",
+      "date": "2026-01-13",
+      "description": "Amend and restate PD O25-026 for 8.02 acres at the southwest corner of Midway Road and Beltway Drive: 166 multifamily units, 42 townhomes, retail and restaurant uses (AMLI Treehouse Phase II)"
+    }
+  ],
+  "name": "AMLI Treehouse Phase II",
+  "base": null,
+  "family": "mixed",
+  "purpose": "",
+  "pdUsesOnly": true,
+  "uses": [
+    {
+      "text": "Single-family residence (attached or detached)",
+      "group": "Permitted uses",
+      "ordinance": "026-001",
+      "page": 8,
+      "quote": "Single-Family Residence (Attached or Detached)."
+    },
+    {
+      "text": "Townhome",
+      "group": "Permitted uses",
+      "ordinance": "026-001",
+      "page": 8,
+      "quote": "B. Townhome."
+    },
+    {
+      "text": "Condominium",
+      "group": "Permitted uses",
+      "ordinance": "026-001",
+      "page": 8,
+      "quote": "C. Condominium."
+    },
+    {
+      "text": "Multifamily (stacked flat)",
+      "group": "Permitted uses",
+      "ordinance": "026-001",
+      "page": 8,
+      "quote": "D. Multifamily (Stacked Flat)."
+    },
+    {
+      "text": "Multifamily (townhome)",
+      "group": "Permitted uses",
+      "ordinance": "026-001",
+      "page": 8,
+      "quote": "E. Multifamily (Townhome)."
+    },
+    {
+      "text": "Office/co-working",
+      "group": "Permitted uses",
+      "ordinance": "026-001",
+      "page": 8,
+      "quote": "F. Office/Co-Working."
+    },
+    {
+      "text": "Retail sales (less than 15,000 sq ft GFA)",
+      "group": "Permitted uses",
+      "ordinance": "026-001",
+      "page": 8,
+      "quote": "Retail Sales (less than 15,000 sq. ft. of GFA)"
+    },
+    {
+      "text": "Restaurant",
+      "group": "Permitted uses",
+      "ordinance": "026-001",
+      "page": 8,
+      "quote": "Restaurant (as defined within the Unified Development Code)"
+    },
+    {
+      "text": "Beer and wine sales, off-premises consumption",
+      "permission": "S",
+      "group": "Permitted uses",
+      "ordinance": "026-001",
+      "page": 8,
+      "quote": "Beer and Wine Sales, off-premises consumption (Special Use Permit (SUP)"
+    },
+    {
+      "text": "Microbrewery",
+      "permission": "S",
+      "group": "Permitted uses",
+      "ordinance": "026-001",
+      "page": 8,
+      "quote": "Microbrewery (Special Use Permit (SUP) required)"
+    },
+    {
+      "text": "Recreation facility, indoor (health club, fitness facility or similar use)",
+      "group": "Permitted uses",
+      "ordinance": "026-001",
+      "page": 8,
+      "quote": "Recreation facility, indoor (health club, fitness facility, or similar use)"
+    },
+    {
+      "text": "Personal services",
+      "group": "Permitted uses",
+      "ordinance": "026-001",
+      "page": 8,
+      "quote": "L. Personal Services"
+    },
+    {
+      "text": "Bank or financial institution",
+      "group": "Permitted uses",
+      "ordinance": "026-001",
+      "page": 8,
+      "quote": "Bank or Financial Institution"
+    },
+    {
+      "text": "Medical clinic",
+      "group": "Permitted uses",
+      "ordinance": "026-001",
+      "page": 8,
+      "quote": "N. Medical Clinic."
+    },
+    {
+      "text": "Animal grooming services",
+      "note": "Bathing, brushing, trimming and cosmetic care for domestic animals. No overnight boarding, breeding, animal sales or medical treatment beyond nail or ear care. Accessory retail sales of pet products are allowed.",
+      "group": "Permitted uses",
+      "ordinance": "026-001",
+      "page": 8,
+      "quote": "Animal Grooming Services."
+    },
+    {
+      "text": "Accessory uses and home occupations",
+      "permission": "A",
+      "note": "Home occupations may not employ people outside the residence, alter the structure or add parking demand.",
+      "group": "Permitted uses",
+      "ordinance": "026-001",
+      "page": 8,
+      "quote": "Accessory uses encompassing community, social, and recreation facilities customary"
+    }
+  ],
+  "dimensions": {
+    "heightMax": {
+      "value": {
+        "Stacked flat": 60,
+        "Townhome (rental)": {
+          "options": [45, 48]
+        },
+        "Townhome (fee simple)": {
+          "options": [45, 48]
+        },
+        "Retail (from M-2)": 70
+      },
+      "partNotes": {
+        "Stacked flat": "From top of foundation. Up to 50% of the facades may rise up to 10 ft higher for parapets and architectural features.",
+        "Townhome (rental)": "From top of foundation. 45 ft for a flat roof, 48 ft for a pitched roof.",
+        "Townhome (fee simple)": "From top of foundation. 45 ft for a flat roof, 48 ft for a pitched roof."
+      },
+      "ordinance": "026-001",
+      "page": 11,
+      "quote": "Maximum Building Height: 60 feet from top of foundation."
+    },
+    "heightMaxStories": {
+      "value": {
+        "Stacked flat": "none",
+        "Townhome (rental)": 3,
+        "Townhome (fee simple)": 3,
+        "Retail (from M-2)": "none"
+      },
+      "ordinance": "026-001",
+      "page": 11,
+      "quote": "Maximum Building Height: 3 stories, 45 feet for flat roof forms and 48 feet for"
+    },
+    "frontSetbackMin": {
+      "value": {
+        "Stacked flat": 60,
+        "Townhome (rental)": 4,
+        "Townhome (fee simple)": 10,
+        "Retail (from M-2)": "none"
+      },
+      "partNotes": {
+        "Stacked flat": "Measured from the eastern property boundary."
+      },
+      "ordinance": "026-001",
+      "page": 10,
+      "quote": "60 feet from the eastern property boundary and 10 feet from"
+    },
+    "sideSetbackMin": {
+      "value": {
+        "Stacked flat": 15,
+        "Townhome (rental)": 16,
+        "Townhome (fee simple)": 3,
+        "Retail (from M-2)": "none"
+      },
+      "partNotes": {
+        "Townhome (rental)": "End cap units only. All other units: none.",
+        "Townhome (fee simple)": "Also 20 ft separation between adjacent buildings. All other lots: none."
+      },
+      "ordinance": "026-001",
+      "page": 10,
+      "quote": "Side Yard: 15 feet from front of curb."
+    },
+    "rearSetbackMin": {
+      "value": {
+        "Stacked flat": 15,
+        "Townhome (rental)": "none",
+        "Townhome (fee simple)": "none",
+        "Retail (from M-2)": "none"
+      },
+      "ordinance": "026-001",
+      "page": 11,
+      "quote": "Rear Yard: 15 feet from front of curb."
+    },
+    "lotWidthMin": {
+      "value": {
+        "Stacked flat": "none",
+        "Townhome (rental)": 20,
+        "Townhome (fee simple)": 20,
+        "Retail (from M-2)": "none"
+      },
+      "ordinance": "026-001",
+      "page": 11,
+      "quote": "Minimum Dwelling Unit Width: 20 feet."
+    },
+    "lotWidthMax": {
+      "value": {
+        "Stacked flat": 600,
+        "Townhome (rental)": "none",
+        "Townhome (fee simple)": "none",
+        "Retail (from M-2)": "none"
+      },
+      "ordinance": "026-001",
+      "page": 10,
+      "quote": "Maximum Lot Width: 600 feet."
+    },
+    "lotDepthMin": {
+      "value": {
+        "Stacked flat": "none",
+        "Townhome (rental)": "none",
+        "Townhome (fee simple)": 50,
+        "Retail (from M-2)": "none"
+      },
+      "ordinance": "026-001",
+      "page": 11,
+      "quote": "Minimum Lot Depth: 50 feet."
+    },
+    "unitSizeMin": {
+      "value": {
+        "Stacked flat": 600,
+        "Townhome (rental)": 1500,
+        "Townhome (fee simple)": 1800,
+        "Retail (from M-2)": "none"
+      },
+      "partNotes": {
+        "Townhome (fee simple)": "The Director of Development Services may approve other floor plans that meet 1,800 sq ft and generally follow the development plans."
+      },
+      "ordinance": "026-001",
+      "page": 11,
+      "quote": "Minimum Floor Area Per Dwelling Unit: 600 square feet."
+    },
+    "lotCoverageMax": {
+      "value": 75,
+      "note": "Share of the gross site area covered by buildings.",
+      "ordinance": "026-001",
+      "page": 9,
+      "quote": "Maximum Building Coverage (Overall Site): 75 percent of the gross site area"
+    },
+    "heightMin": {
+      "value": 20,
+      "note": "Retail only. M-2 sets 25 ft; the PD cuts it to 20 ft.",
+      "ordinance": "026-001",
+      "page": 10,
+      "quote": "10. Retail Form Standards: [M-2 Mixed-Use Suburban Corridor, with a reduction in the"
+    },
+    "buildTo": {
+      "value": {
+        "Arterial": {
+          "min": 10,
+          "max": 90
+        },
+        "Collector": {
+          "min": 10,
+          "max": 90
+        },
+        "Local": {
+          "min": 10,
+          "max": 90
+        },
+        "Alley/mews": {
+          "min": 0,
+          "max": 5
+        },
+        "Park/open space": {
+          "min": 0,
+          "max": 5
+        }
+      },
+      "note": "Retail only, from the M-2 district.",
+      "ordinance": "026-001",
+      "page": 10,
+      "quote": "10. Retail Form Standards: [M-2 Mixed-Use Suburban Corridor, with a reduction in the"
+    },
+    "facadeAtBuildToMin": {
+      "value": 80,
+      "note": "Retail only, from the M-2 district.",
+      "ordinance": "026-001",
+      "page": 10,
+      "quote": "10. Retail Form Standards: [M-2 Mixed-Use Suburban Corridor, with a reduction in the"
+    }
+  },
+  "parking": [
+    {
+      "use": "Multifamily (stacked flat)",
+      "requirement": "1 per bedroom",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 1,
+          "unit": "bedroom"
+        }
+      ],
+      "ordinance": "026-001",
+      "page": 12,
+      "quote": "Multifamily (Stacked Flat): 1 space per bedroom."
+    },
+    {
+      "use": "Multifamily (townhome)",
+      "requirement": "2 enclosed and 0.5 surface per dwelling unit",
+      "rates": [
+        {
+          "spaces": 2.5,
+          "per": 1,
+          "unit": "dwelling unit"
+        }
+      ],
+      "ordinance": "026-001",
+      "page": 12,
+      "quote": "Multifamily (Townhome): 2 enclosed spaces per dwelling unit and 0.5"
+    },
+    {
+      "use": "Townhome (fee simple)",
+      "requirement": "2 enclosed and 0.5 surface per dwelling unit",
+      "rates": [
+        {
+          "spaces": 2.5,
+          "per": 1,
+          "unit": "dwelling unit"
+        }
+      ],
+      "ordinance": "026-001",
+      "page": 12,
+      "quote": "Townhome (Fee Simple): 2 enclosed spaces per dwelling unit and 0.5"
+    },
+    {
+      "use": "Office/co-working",
+      "requirement": "3.3 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 300,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "026-001",
+      "page": 12,
+      "quote": "Office/Co-Working: 1 space per 300 square feet of floor area."
+    },
+    {
+      "use": "Personal services",
+      "requirement": "2.5 per 1,000 sq ft GFA",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 400,
+          "unit": "sq ft GFA"
+        }
+      ],
+      "ordinance": "026-001",
+      "page": 12,
+      "quote": "Personal Services: 1 space per 400 sq. ft. GFA"
+    },
+    {
+      "use": "Retail sales (under 15,000 sq ft GFA)",
+      "requirement": "2.5 per 1,000 sq ft GFA",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 400,
+          "unit": "sq ft GFA"
+        }
+      ],
+      "ordinance": "026-001",
+      "page": 12,
+      "quote": "Retail Sales, < 15,000 sq. ft GFA: 1 space per 400 sq. ft. GFA"
+    },
+    {
+      "use": "Recreation facility, indoor",
+      "requirement": "2 per 1,000 sq ft GFA",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 500,
+          "unit": "sq ft GFA"
+        }
+      ],
+      "ordinance": "026-001",
+      "page": 12,
+      "quote": "1 space per 500 sq. ft GFA"
+    },
+    {
+      "use": "Animal grooming services",
+      "requirement": "2 per 1,000 sq ft GFA",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 500,
+          "unit": "sq ft GFA"
+        }
+      ],
+      "ordinance": "026-001",
+      "page": 12,
+      "quote": "Animal Grooming Services: 1 space per 500 sq. ft. GFA"
+    },
+    {
+      "use": "Medical clinic",
+      "requirement": "3.3 per 1,000 sq ft GFA",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 300,
+          "unit": "sq ft GFA"
+        }
+      ],
+      "ordinance": "026-001",
+      "page": 12,
+      "quote": "Medical Clinic: 1 space per 300 sq. ft GFA"
+    },
+    {
+      "use": "Beer and wine sales, off-premises consumption",
+      "requirement": "2.9 per 1,000 sq ft GFA",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 350,
+          "unit": "sq ft GFA"
+        }
+      ],
+      "ordinance": "026-001",
+      "page": 12,
+      "quote": "Beer and Wine Sales, off-premises consumption: 1 space per 350 sq. ft"
+    },
+    {
+      "use": "Microbrewery",
+      "requirement": "2.5 per 1,000 sq ft GFA, outdoor tasting and seating area included",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 400,
+          "unit": "sq ft GFA"
+        }
+      ],
+      "ordinance": "026-001",
+      "page": 12,
+      "quote": "Microbrewery: 1 space per 400 sq. ft. GFA (outdoor tasting/seating area"
+    },
+    {
+      "use": "Restaurant",
+      "requirement": "5.7 per 1,000 sq ft GFA",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 175,
+          "unit": "sq ft GFA"
+        }
+      ],
+      "ordinance": "026-001",
+      "page": 12,
+      "quote": "Restaurant:1 space per 175 sq. ft GFA"
+    },
+    {
+      "use": "Bank or financial institution",
+      "requirement": "2.5 per 1,000 sq ft GFA",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 400,
+          "unit": "sq ft GFA"
+        }
+      ],
+      "ordinance": "026-001",
+      "page": 12,
+      "quote": "Bank or Financial Institution: 1 space per 400 sq. ft. GFA."
+    }
+  ],
+  "sectionNotes": {
+    "dimensions": "Standards are set per building type. Retail follows the UDC M-2 form standards, except a 20 ft minimum height. Fee simple townhomes that front public open space need a 5 ft front setback."
+  },
+  "notes": [
+    {
+      "heading": "Units and phasing",
+      "items": [
+        "A maximum of 182 multifamily dwelling units is allowed: 166 stacked flat and 16 townhome.",
+        "The ordinance title also lists 26 fee simple townhome lots.",
+        "Phasing follows the Exhibit C phasing plan and the terms of the Town's Memorandum of Understanding.",
+        "A signed Master Development Agreement is required before any building permit.",
+        "A homeowner's association with covenants for townhome common areas must be set up at final plat."
+      ]
+    },
+    {
+      "heading": "Setbacks and building form",
+      "items": [
+        "Buildings must stay 150 ft (stacked flat), 120 ft (townhome) or 60 ft (fee simple townhome) from the westernmost boundary of the existing neighborhood.",
+        "Townhome overhangs and balconies may project 5 ft into a setback. Patios and courtyards may extend to within 1 ft of the back of sidewalk.",
+        "Every townhome unit needs a balcony and a ground-floor patio at least 4 ft deep.",
+        "Mechanical equipment goes on the roof, screened from rights-of-way. Townhomes may have screened ground-mounted HVAC units.",
+        "Private yard fencing may be no taller than 4 ft and no more than 50% opaque."
+      ]
+    },
+    {
+      "heading": "Open space and landscape",
+      "items": [
+        "At least 0.70 acres of public open space must be built by the developer and conveyed to the Town, which then maintains it.",
+        "A 10 ft wide trail must extend the Redding Trail to the northern edge of the site.",
+        "At least 20% of the gross site area must be landscaped, including the public open space.",
+        "New canopy trees must be at least 4 caliper inches.",
+        "Healthy existing trees between new buildings and the neighborhood to the west must be kept where possible, with new plantings to screen the site."
+      ]
+    },
+    {
+      "heading": "Streets",
+      "items": [
+        "All streets are private and built to public street specifications, as the PD modifies them.",
+        "Streets have two 12 ft travel lanes, 8 ft curb parking lanes where feasible, 5 ft planting strips, 6 ft sidewalks and a street tree every 40 ft."
+      ]
+    },
+    {
+      "heading": "Sustainability and unit features",
+      "items": [
+        "The multifamily part must earn at least LEED Silver certification.",
+        "At least 15 electric vehicle charging stations are required.",
+        "The developer must fund public art and improve the bus shelter on Midway Road.",
+        "Units may have no linoleum or Formica surfaces, must have granite, stone or better countertops, and must have energy efficient appliances."
+      ]
+    }
+  ],
+  "history": {
+    "026-001": "Restated PD O25-026: 182 multifamily units, townhomes, retail and restaurant uses"
+  }
+}

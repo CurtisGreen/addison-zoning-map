@@ -6,24 +6,27 @@ Last checked against the Town GIS: 2026-11-23.
 
 ## Ordinances with no PDF on the Town GIS
 
-| Ordinance | PD                | Where it is cited                                                                         | Town GIS                      |
-| --------- | ----------------- | ----------------------------------------------------------------------------------------- | ----------------------------- |
-| O24-022   | PD O26-007        | O26-007 lists it as zoning replaced by Addison Junction                                   | No row                        |
-| O24-023   | PD O26-007        | O26-007 lists it as zoning replaced by Addison Junction                                   | No row                        |
-| O24-024   | PD O26-007        | O26-007 lists it as zoning replaced by Addison Junction                                   | No row                        |
-| O20-08    | PD 23-03          | Zoning layer chain (ZONE_HIST); amended by 023-03                                         | No row                        |
-| O20-053   | PD 23-39          | Zoning layer chain; 023-39 amends and restates it in full, so only its history is missing | No row                        |
-| O26-034   | PD 549, PD 89-015 | Zoning layer chain; "380 multifamily dwelling units … waiver of park land dedication"     | Row with description, no link |
+| Ordinance | PD         | Where it is cited                                                                         | Town GIS |
+| --------- | ---------- | ----------------------------------------------------------------------------------------- | -------- |
+| O24-022   | PD O26-007 | O26-007 lists it as zoning replaced by Addison Junction                                   | No row   |
+| O24-023   | PD O26-007 | O26-007 lists it as zoning replaced by Addison Junction                                   | No row   |
+| O24-024   | PD O26-007 | O26-007 lists it as zoning replaced by Addison Junction                                   | No row   |
+| O20-08    | PD 23-03   | Zoning layer chain (ZONE_HIST); amended by 023-03                                         | No row   |
+| O20-053   | PD 23-39   | Zoning layer chain; 023-39 amends and restates it in full, so only its history is missing | No row   |
 
 ## Other documents to find
 
-| Document                                                                 | PD         | Why                                                                      |
-| ------------------------------------------------------------------------ | ---------- | ------------------------------------------------------------------------ |
-| Development plans attached to ordinance 084-010                          | PD 84-010  | The ordinance's only use rule is to follow them; the town PDF lacks them |
-| Attachment "A" and development plans attached to ordinance 083-033       | PD 83-033  | The ordinance's only use rule is to follow them; the town PDF lacks them |
-| Exhibit to ordinance 084-016 (on-street parking on Broadway)             | PD 83-033  | It names the properties and the pro-rata method; the PDF page is blank   |
-| Definitive Agreements with Quadrant Enterprises (QIP), September 9, 2025 | PD O26-007 | O26-007 says they may add development conditions                         |
-| Ordinances 459 and 460                                                   | PD 461     | 078-461 ties its phasing to land zoned by them                           |
+| Document                                                                     | PD         | Why                                                                                                                           |
+| ---------------------------------------------------------------------------- | ---------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Development plans attached to ordinance 084-010                              | PD 84-010  | The ordinance's only use rule is to follow them; the town PDF lacks them                                                      |
+| Attachment "A" and development plans attached to ordinance 083-033           | PD 83-033  | The ordinance's only use rule is to follow them; the town PDF lacks them                                                      |
+| Exhibit to ordinance 084-016 (on-street parking on Broadway)                 | PD 83-033  | It names the properties and the pro-rata method; the PDF page is blank                                                        |
+| Definitive Agreements with Quadrant Enterprises (QIP), September 9, 2025     | PD O26-007 | O26-007 says they may add development conditions                                                                              |
+| Ordinances 459 and 460                                                       | PD 461     | 078-461 ties its phasing to land zoned by them                                                                                |
+| Ordinance for the recent development on the west half of the PD 094-043 site | PD 094-043 | The user saw new building there; no ordinance on the town map covers it                                                       |
+| Conditions 1 to 6 of ordinance 094-043                                       | PD 094-043 | The PDF skips from the legal description (page 2) to condition 7 (page 3); the permit is for 3820 Belt Line Rd, not this site |
+| Exhibit D (building design and materials) to ordinance O26-034               | PD O26-034 | The ordinance cites it on page 10; the PDF stops at Exhibit C                                                                 |
+| Master Development Agreement and Memorandum of Understanding                 | PD O26-001 | O26-001 ties phasing and building permits to them; not in the PDF                                                             |
 
 ## Codes in the zoning layer that match no ordinance
 
@@ -46,6 +49,8 @@ Probably old-style numbers or typos in the town data. Check what each one is.
 
 | Ordinance | PD         | Source                                                                                             |
 | --------- | ---------- | -------------------------------------------------------------------------------------------------- |
+| O26-001   | PD O26-001 | Municode (downloaded by hand); permalink in the PD file                                            |
+| O26-034   | PD O26-034 | Municode (downloaded by hand); permalink in the PD file                                            |
 | O26-022   | PD 23-03   | Municode (downloaded by hand); permalink in the PD file                                            |
 | O26-023   | PD 85-100  | Municode (downloaded by hand); permalink in the PD file                                            |
 | O26-031   | PD 92-037  | Municode (downloaded by hand); permalink in the PD file                                            |

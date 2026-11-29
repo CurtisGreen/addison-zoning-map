@@ -1,0 +1,65 @@
+{
+  "id": "PD O26-034",
+  "ordinances": [
+    {
+      "id": "026-034",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/978d3a2b21822/pdf",
+      "date": "2026-09-08",
+      "description": "Rezone 6.18 acres from PD 549 and PD 89-015 to a new PD for 380 multifamily dwelling units and open space, with a waiver of park land dedication and fees"
+    }
+  ],
+  "name": "Rosewood",
+  "base": "M-3",
+  "purpose": "",
+  "uses": [
+    {
+      "name": "Dwelling, multifamily",
+      "permission": "P",
+      "ordinance": "026-034",
+      "page": 9,
+      "quote": "Multiple-family dwelling."
+    },
+    {
+      "text": "Accessory buildings and uses, including private laundry, utility or storage buildings, carports, swimming pools, fitness centers, sport courts and dog parks",
+      "permission": "A",
+      "ordinance": "026-034",
+      "page": 9,
+      "quote": "Accessory buildings, equipment, and uses customarily incidental to the"
+    }
+  ],
+  "dimensions": {
+    "buildTo": {
+      "value": {
+        "Arterial street or fire lane": { "min": 0, "max": 35 }
+      },
+      "note": "No minimum setbacks are required, except as needed for utilities, electrical infrastructure and access points.",
+      "ordinance": "026-034",
+      "page": 10,
+      "quote": "maximum of 35 feet from the Arterial Street or the fire lane"
+    }
+  },
+  "notes": [
+    {
+      "heading": "Density and open space",
+      "items": [
+        "Maximum density is 380 dwelling units, and the count may rise or fall by up to 5% at building permit by administrative approval.",
+        "Exhibit C satisfies the open space and amenity requirements. Its private open space, dog park and recreational improvements can earn credit under UDC §6.4.7.",
+        "Before a building permit, the developer pays a parkland dedication fee in lieu of $712,880 and a park development fee of $678,034."
+      ]
+    },
+    {
+      "heading": "Site details",
+      "items": [
+        "A perimeter parking lot landscape strip at least 3 ft wide, planted with evergreen shrubs 36 to 42 in. on center, runs along property lines facing other properties and public rights-of-way.",
+        "No landscape strip is needed along Arapaho Road where the bridge embankment gives at least 3 ft of vertical separation from the parking.",
+        "Parking may sit between the front building façade and the street and counts toward the minimum.",
+        "One electric vehicle or EV-ready space is required for every 25 parking spaces, and the spaces may be relocated.",
+        "The project must reach National Green Building Standard Bronze certification, or its substantial equivalent, by certificate of occupancy.",
+        "The 36-inch elm heritage tree (tree 4976) may be removed."
+      ]
+    }
+  ],
+  "history": {
+    "026-034": "Rezoned PD 549 and PD 89-015 land to a PD for 380 multifamily units"
+  }
+}

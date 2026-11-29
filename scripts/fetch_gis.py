@@ -50,6 +50,10 @@ MERGED_ZONES = {
     # Ordinance O26-007 (2026) replaced PD 23-08 with the Addison Junction PD; the town map has not caught up
     "PD 23-08": "PD O26-007",
 }
+# Polygons whose chain lists one of these ordinances belong to the PD it created; the town map still codes them by their old PD
+REZONED_BY = {
+    "O26-034": "PD O26-034",
+}
 # Town polygons cut by a line, by OBJECTID. The half on the left of the line (looking from its start to its end)
 # belongs to the PD whose ordinance code is `left_zone`; the other half keeps its town zone. With `join_to`, the PD half
 # is merged into the town polygon with that OBJECTID instead of standing alone.
@@ -74,6 +78,13 @@ SPLIT_POLYGONS = {
 RECLASSIFIED_ZONES = {
     "PD 84?": "A",
 }
+# PDs the town map has not drawn yet. Each is carved out of the polygon of the PD it replaced, along the lines of the
+# parcels that match `parcels` (parcel layer query), with gaps between parcels closed up to PARCEL_GAP degrees (~4 m).
+# O26-001 restated AMLI Treehouse Phase II (8.02 acres), which the map still draws inside PD 83-039.
+PARCEL_PDS = {
+    "O26-001": {"from_zone": "83-039", "parcels": "CNVYNAME LIKE '%AMLI TREEHOUSE 2%'"},
+}
+PARCEL_GAP = 0.00004
 KEEP_ZONES = {
     "PD O26-007": "Development site between Addison Circle Park and the DART Addison Transit Center; the parks layer's Addison Circle Park shape overlaps it",
 }
@@ -169,6 +180,37 @@ def split_polygons(features):
         sys.exit(f"SPLIT_POLYGONS: no polygon with OBJECTID {sorted(joins)} to join to")
 
 
+def carve_parcel_pds(features):
+    """Yield the polygons, with each PARCEL_PDS site cut out of the polygon it replaced (see there)."""
+    features = list(features)
+    for code, rule in PARCEL_PDS.items():
+        parcels = gis_api.parcels(rule["parcels"], geometry=True, geojson=True)
+        if not parcels:
+            sys.exit(f"PARCEL_PDS: no parcels match {rule['parcels']}")
+        site = unary_union([shape(p["geometry"]).buffer(0) for p in parcels]).buffer(PARCEL_GAP).buffer(-PARCEL_GAP)
+        carved, found = [], False
+        for feature in features:
+            if feature["properties"].get("ZONE_CODE", "").strip() != rule["from_zone"]:
+                carved.append(feature)
+                continue
+            geom = shape(feature["geometry"]).buffer(0)
+            inside, rest = geom.intersection(site), geom.difference(site)
+            if inside.area < MIN_PIECE:
+                carved.append(feature)
+                continue
+            found = True
+            for piece, new_properties in ((rest, {}), (inside, {"ZONE_CODE": code, "ZCODE_TOT": code, "ZONE_HIST": " "})):
+                if piece.area < MIN_PIECE:
+                    continue
+                properties = {**feature["properties"], **new_properties}
+                properties["Shape.STArea()"] = feature["properties"]["Shape.STArea()"] * piece.area / geom.area
+                carved.append({"type": "Feature", "properties": properties, "geometry": mapping(piece)})
+        if not found:
+            sys.exit(f"PARCEL_PDS: no polygon of PD {rule['from_zone']} overlaps the {code} parcels")
+        features = carved
+    return features
+
+
 def place_type_areas(geom, place_types):
     areas = {}
     for name, polygon in place_types:
@@ -236,7 +278,7 @@ def main():
     features, zones, place_type_totals, unmatched = [], {}, {}, set()
     global unmatched_codes
     unmatched_codes = unmatched
-    for feature in split_polygons(gis_api.udc_zoning(geometry=True, geojson=True)):
+    for feature in carve_parcel_pds(split_polygons(gis_api.udc_zoning(geometry=True, geojson=True))):
         record = feature["properties"]
         district = record["ZONE_UDC"].strip()
         chain = [c.strip() for c in zone_chain(record).split("/")
@@ -246,6 +288,9 @@ def main():
         zone_id = district if district != "PD" else f"PD {pd_code or chain[0] + '?'}"
         merged = zone_id in MERGED_ZONES
         zone_id = MERGED_ZONES.get(zone_id, zone_id)
+        for ordinance_code, new_zone_id in REZONED_BY.items():
+            if ordinance_code in chain:
+                zone_id, merged = new_zone_id, True
         if zone_id in RECLASSIFIED_ZONES:
             zone_id = district = RECLASSIFIED_ZONES[zone_id]
 

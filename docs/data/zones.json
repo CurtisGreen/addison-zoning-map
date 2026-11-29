@@ -620,13 +620,36 @@
       "limits": "Max height 16 stories"
     }
   },
+  "PD O26-001": {
+    "kind": "pd",
+    "name": "AMLI Treehouse Phase II",
+    "base": null,
+    "done": true,
+    "acres": 8.0,
+    "mainOrdinance": "026-001",
+    "placeTypes": ["Urban Village"],
+    "file": "PD-O26-001-AMLI-Treehouse-Phase-II.json",
+    "family": "mixed",
+    "popup": {
+      "residential": "1, 5+ units",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Max height 45–60 ft, Front 4–60 ft"
+    }
+  },
   "PD 83-039": {
     "kind": "pd",
     "name": "",
     "base": null,
     "done": false,
     "file": "PD-83-039.json",
-    "acres": 12.3,
+    "acres": 4.3,
     "mainOrdinance": "083-039",
     "placeTypes": ["Urban Village", "Residential Living"]
   },
@@ -671,7 +694,7 @@
     "base": null,
     "done": false,
     "file": "PD-89-015.json",
-    "acres": 10.9,
+    "acres": 9.1,
     "mainOrdinance": "089-015",
     "placeTypes": ["Urban Village"]
   },
@@ -908,6 +931,28 @@
     "mainOrdinance": null,
     "placeTypes": ["High Intensity Urban Center"]
   },
+  "PD O26-034": {
+    "kind": "pd",
+    "name": "Rosewood",
+    "base": "M-3",
+    "done": true,
+    "acres": 6.2,
+    "mainOrdinance": "026-034",
+    "placeTypes": ["Urban Village"],
+    "file": "PD-O26-034-Rosewood.json",
+    "popup": {
+      "residential": "5+ units",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "",
+      "hotel": "S",
+      "daycare": "P",
+      "limits": "Max height 70 ft, Build-to 0–35 ft"
+    }
+  },
   "PD 623": {
     "kind": "pd",
     "name": "",
@@ -1040,16 +1085,6 @@
     "file": "PD-85-026.json",
     "acres": 4.6,
     "mainOrdinance": "085-026",
-    "placeTypes": ["Urban Village"]
-  },
-  "PD 549": {
-    "kind": "pd",
-    "name": "",
-    "base": null,
-    "done": false,
-    "file": "PD-549.json",
-    "acres": 4.4,
-    "mainOrdinance": "079-549",
     "placeTypes": ["Urban Village"]
   },
   "PD 84-021": {
