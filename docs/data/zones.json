@@ -1154,13 +1154,26 @@
   },
   "PD 595": {
     "kind": "pd",
-    "name": "",
+    "name": "The Atrium at Bent Tree",
     "base": null,
-    "done": false,
-    "file": "PD-595.json",
+    "done": true,
+    "family": "commercial",
+    "file": "PD-595-The-Atrium-at-Bent-Tree.json",
     "acres": 3.2,
     "mainOrdinance": "080-595",
-    "placeTypes": ["Aviation and Industry"]
+    "placeTypes": ["Aviation and Industry"],
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "",
+      "hotel": "P",
+      "daycare": "",
+      "limits": "6 stories, 50% lot coverage"
+    }
   },
   "PD 83-010": {
     "kind": "pd",

@@ -1,0 +1,391 @@
+{
+  "id": "PD 595",
+  "ordinances": [
+    {
+      "id": "080-595",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1980/595%20-%201980.pdf",
+      "date": "1980-06-10",
+      "description": "Change zoning from Residential (R-1) to Planned Development (PD)"
+    },
+    {
+      "id": "004-043",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2004/004-043%20-%202004.pdf",
+      "date": "2004-09-14",
+      "description": "Amend NO. 595 to provide for development plans for an office/warehouse building in existing planned development district."
+    }
+  ],
+  "name": "The Atrium at Bent Tree",
+  "family": "commercial",
+  "purpose": "",
+  "pdUsesOnly": true,
+  "uses": [
+    {
+      "text": "Antique shop",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Antique shop;"
+    },
+    {
+      "text": "Art gallery",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "2. Art gallery;"
+    },
+    {
+      "text": "Bakery, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Bakery, retail sales only;"
+    },
+    {
+      "text": "Bank, office, wholesale sales office or sample room, barber and beauty shops",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Bank, office, wholesale sales office or sample room, barber and"
+    },
+    {
+      "text": "Bird and pet shops, retail",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Bird and pet shops, retail;"
+    },
+    {
+      "text": "Book or stationery store",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Book or stationery store;"
+    },
+    {
+      "text": "Cafe with drive-in facilities or curb service",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Cafe with drve-in facilities or curb service;"
+    },
+    {
+      "text": "Cafeteria",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "8. Cafeteria;"
+    },
+    {
+      "text": "Camera shop",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "9. Camera shop;"
+    },
+    {
+      "text": "Candy, cigars and tobaccos, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Candy, cigars and tobaccos, retail sales only;"
+    },
+    {
+      "text": "Caterer and wedding service",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Caterer and wedding service;"
+    },
+    {
+      "text": "Cleaning, dyeing and laundry pick-up station for receiving and delivery of articles to be cleaned",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Cleaning, dyeing and laundry pick-up station for receiving and"
+    },
+    {
+      "text": "Cleaning and pressing shops",
+      "note": "No more than 6,000 sq ft.",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Cleaning and pressing shops having an area of not more than"
+    },
+    {
+      "text": "Curtain cleaning shop",
+      "note": "No more than 6,000 sq ft.",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Curtaincleaningshop havingan area of not more than 6,000"
+    },
+    {
+      "text": "Department store, novelty or variety shop, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Department store, novelty or variety shop, retail sales only;"
+    },
+    {
+      "text": "Drug store, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Drug store, retail sales only;"
+    },
+    {
+      "text": "Film developing and printing",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Film developing and printing;"
+    },
+    {
+      "text": "Fix-it shops, bicycle repairs, saw filing, lawn mower sharpening, retail only",
+      "note": "No outside storage.",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Fix-it shops, bicycle repairs, saw filing, lawn mower sharpening,"
+    },
+    {
+      "text": "Florist, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Florist, retail sales only;"
+    },
+    {
+      "text": "Furniture store, retail only",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Furniturestore,retailonly;"
+    },
+    {
+      "text": "Gasoline filling station",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "21. Gasoline filling station;"
+    },
+    {
+      "text": "Grocery store, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Grocerystore,retailsalesonly;"
+    },
+    {
+      "text": "Hardware, sporting goods, toys, paints, wall paper, clothing, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Hardware, sporting goods, toys, paints, wall paper, clothing,"
+    },
+    {
+      "text": "Household and office furniture, furnishings and appliances, retail",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Household and office furniture, furnishings and appliances,"
+    },
+    {
+      "text": "Hotels and motels",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Hotels and motels;"
+    },
+    {
+      "text": "Jewelry, optical goods, photographic supplies, retail sales",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Jewelry, optical goods, photographic supplies, retail sales;"
+    },
+    {
+      "text": "Letter and mimeograph shop",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Letter and mimeograph shop;"
+    },
+    {
+      "text": "Library, rental",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Library, rental;"
+    },
+    {
+      "text": "Meat market, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Meat market, retail sales only;"
+    },
+    {
+      "text": "Moving picture theater",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Moving picture theater;"
+    },
+    {
+      "text": "Nursery, retail sale of plants and trees",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Nursery, retail sale of plants and trees;"
+    },
+    {
+      "text": "Office building",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "32. Office building;"
+    },
+    {
+      "text": "Photographers or artists studio",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Photographers or artists studio;"
+    },
+    {
+      "text": "Parking lot without public garage or automobile facilities for the parking of passenger cars and trucks of less than one ton capacity only",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Parking lot without public garage or automobile facilities for"
+    },
+    {
+      "text": "Professional offices for architect, attorney, engineer, real estate, doctor, dentist, chiropractor or similar use",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Professional offices for architect, attorney, engineer, real"
+    },
+    {
+      "text": "Public garage, parking, no repairs",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Public garage, parking, no repairs;"
+    },
+    {
+      "text": "Piano and musical instruments, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Piano and musical instruments, retail sales only;"
+    },
+    {
+      "text": "Restaurant without curb or drive-in service",
+      "note": "Service entirely within the building.",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "service to be entirely within the building"
+    },
+    {
+      "text": "Retail store or shop for custom work or the making of articles to be sold for retail on the premises",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 3,
+      "quote": "Retail store or shop for custom work or the making of articles"
+    },
+    {
+      "text": "Seamstress, dressmaker or tailor",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 4,
+      "quote": "Seamstress, dressmaker or tailor;"
+    },
+    {
+      "text": "Shoe repair shop, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 4,
+      "quote": "Shoe repair shop, retail sales only;"
+    },
+    {
+      "text": "Studios: dance, music, drama, health, massage and reducing",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 4,
+      "quote": "Studios, dance, music,"
+    },
+    {
+      "text": "Studio for the display and sale of glass, china, art objects, cloth and draperies",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 4,
+      "quote": "Studio for the display and sale of glass, china,"
+    },
+    {
+      "text": "Taxi stand",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 4,
+      "quote": "44. Taxi Stand;"
+    },
+    {
+      "text": "Wearing apparel, including clothing, shoes, hats, millinery and accessories",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 4,
+      "quote": "Wearing apparel, including clothing, shoes, hats, millinery"
+    },
+    {
+      "text": "Accessory buildings and uses customarily incident to the above uses",
+      "permission": "A",
+      "group": "Permitted uses",
+      "ordinance": "080-595",
+      "page": 4,
+      "quote": "Accessory buildings and uses customarily incident to the above"
+    }
+  ],
+  "dimensions": {
+    "heightMaxStories": {
+      "value": 6,
+      "note": "No structure, including mechanical penthouses and antennas, may exceed the height the FAA allows.",
+      "ordinance": "080-595",
+      "page": 5,
+      "quote": "No building shall exceed six (6) standard stories in height"
+    },
+    "lotCoverageMax": {
+      "value": 50,
+      "note": "Measured on the first floor of the building.",
+      "ordinance": "080-595",
+      "page": 5,
+      "quote": "Maximum land coverage for any use shall be 50% (first floor of"
+    }
+  },
+  "notes": [
+    {
+      "heading": "Building and site",
+      "items": [
+        "Building sides must be faced with face brick, stone, concrete, aluminum, glass, stucco or similar quality face materials.",
+        "Wood veneer over approved structural frame is allowed where the Building Code allows it.",
+        "Wood frame construction of exterior walls is prohibited.",
+        "All public and private utilities must be underground.",
+        "Refuse and refuse containers must be screened from adjacent public streets by a solid fence or wall at least 6 ft high.",
+        "Accessory uses must not keep articles, goods or materials in the open or exposed to public view.",
+        "Driveways, parking areas, access easements and walkways must be illuminated."
+      ]
+    },
+    {
+      "heading": "4300 Excel Parkway (development plans, 2004)",
+      "items": [
+        "The dumpster enclosure must use the same materials as the building, have gates on the front and hold all refuse containers on the site.",
+        "A licensed landscape architect must stamp the plan and add landscaped-percentage calculations before a building permit is issued."
+      ]
+    }
+  ],
+  "history": {
+    "080-595": "Rezoned R-1 land to a PD allowing 46 retail, office and service uses",
+    "004-043": "Approved development plans for an office/warehouse building at 4300 Excel Parkway"
+  }
+}
