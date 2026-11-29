@@ -431,24 +431,30 @@ function renderUses(zoneData, rules, base, standards) {
   );
 }
 
-/** The table's own notes keep the UDC's numbers, so AA's "Minimum of 10 feet" note is 1, as in the table */
+/** The table's own notes are numbered from 1 in the order they appear, whatever their numbers in the UDC table */
 function renderDimensions(zoneData, rules, base) {
   const entries = Object.entries(rules.dimensions);
-  const shownNumbers = new Set(Object.values(rules.noteRefs).flat());
-  const notes = createNotes(Math.max(0, ...shownNumbers)); // other notes continue after the UDC's numbers
+  const shownNumbers = [...new Set(Object.values(rules.noteRefs).flat())].sort(
+    (a, b) => a - b,
+  );
+  const displayNumber = new Map(
+    shownNumbers.map((number, index) => [number, index + 1]),
+  );
+  const notes = createNotes(shownNumbers.length); // other notes continue after the UDC's numbers
   // A dimension's own `note` marks its row, and `partNotes` marks one column of it
   const footnoteFor = (key) =>
-    (rules.noteRefs[key] ? `<sup>${rules.noteRefs[key].join(",")}</sup>` : "") +
+    (rules.noteRefs[key]
+      ? `<sup>${rules.noteRefs[key].map((number) => displayNumber.get(number)).join(",")}</sup>`
+      : "") +
     notes.getFootnoteNumber(rules.review[key]) +
     notes.getFootnoteNumber(rules.dimensions[key]?.note);
   const footnoteForPart = (key, part) =>
     notes.getFootnoteNumber(rules.dimensions[key]?.partNotes?.[part]);
   const heading = `Dimensions${footnoteFor("dimensions")}`;
-  const udcNotes = [...shownNumbers]
-    .sort((a, b) => a - b)
+  const udcNotes = shownNumbers
     .map(
       (number) =>
-        `<p class="muted note"><sup>${number}</sup> “${escapeHtml(rules.tableNotes[number])}”</p>`,
+        `<p class="muted note"><sup>${displayNumber.get(number)}</sup> “${escapeHtml(rules.tableNotes[number])}”</p>`,
     )
     .join("");
   if (!entries.length) {

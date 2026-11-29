@@ -1446,13 +1446,11 @@
       },
       "tableNotes": {
         "1": "The area between the street back-of-curb and the inside edge of the public sidewalk shall be dedicated as public rightof-way or have a public access easement.",
-        "2": "Activated outdoor patio areas serve as an extension of the building façade and may abut the build-to line.",
         "3": "Buildings abutting a property in the R-1, R-2, or R-3 zoning districts shall comply with the neighborhood transition standards in §5.7.6."
       },
       "noteRefs": {
-        "buildTo": [1, 2],
+        "buildTo": [1],
         "sideSetbackMin": [3],
-        "rearSetbackMin": [2],
         "heightMax": [3]
       }
     },
