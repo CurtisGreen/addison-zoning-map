@@ -423,13 +423,26 @@
   },
   "PD 92-037": {
     "kind": "pd",
-    "name": "",
+    "name": "Addison Plaza",
     "base": null,
-    "done": false,
-    "file": "PD-92-037.json",
+    "done": true,
+    "file": "PD-92-037-Addison-Plaza.json",
     "acres": 24.1,
     "mainOrdinance": "092-037",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "S",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "6 stories, Front 25 ft"
+    }
   },
   "PD 83-072": {
     "kind": "pd",
@@ -1251,13 +1264,26 @@
   },
   "PD 85-100": {
     "kind": "pd",
-    "name": "",
+    "name": "Aberdeen",
     "base": null,
-    "done": false,
-    "file": "PD-85-100.json",
+    "done": true,
+    "file": "PD-85-100-Aberdeen.json",
     "acres": 2.6,
     "mainOrdinance": "085-100",
-    "placeTypes": ["High Intensity Urban Center"]
+    "placeTypes": ["High Intensity Urban Center"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "S",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "S",
+      "limits": ""
+    }
   },
   "PD 96-034": {
     "kind": "pd",

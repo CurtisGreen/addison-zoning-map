@@ -1,0 +1,129 @@
+{
+  "id": "PD 85-100",
+  "ordinances": [
+    {
+      "id": "085-100",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-100%20-%201985.pdf",
+      "date": "1985-12-10",
+      "description": "Change the zoning from Industrial to Planned Development"
+    },
+    {
+      "id": "095-035",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1995/095-035%20-%201995.pdf",
+      "date": "1995-08-08",
+      "description": "Amend ORD 085-100 to provide for a parking ratio of one space per 350 sq ft of usable space and delete a requirement for landscaping"
+    },
+    {
+      "id": "026-023",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/92fd860ed3f2c/pdf",
+      "date": "2026-06-09",
+      "description": "Repeal and replace PD 085-100 and 095-035 with amended permitted uses and development standards (Case 1951-Z, Aberdeen)"
+    }
+  ],
+  "name": "Aberdeen",
+  "family": "commercial",
+  "purpose": "",
+  "pdUsesOnly": true,
+  "uses": [
+    {
+      "text": "Office",
+      "group": "Permitted uses",
+      "ordinance": "026-023",
+      "page": 7,
+      "quote": "A. Office B. Recreation facility, indoors"
+    },
+    {
+      "text": "Recreation facility, indoors",
+      "group": "Permitted uses",
+      "ordinance": "026-023",
+      "page": 7,
+      "quote": "B. Recreation facility, indoors"
+    },
+    {
+      "text": "Bank or financial institution",
+      "group": "Permitted uses",
+      "ordinance": "026-023",
+      "page": 7,
+      "quote": "C. Bank or financial institution"
+    },
+    {
+      "text": "Personal services",
+      "group": "Permitted uses",
+      "ordinance": "026-023",
+      "page": 7,
+      "quote": "D. Personal services"
+    },
+    {
+      "text": "Retail sales up to less than 15,000 sq ft",
+      "group": "Permitted uses",
+      "ordinance": "026-023",
+      "page": 7,
+      "quote": "E. Retail sales up to less than 15,000 sq ft"
+    },
+    {
+      "text": "Restaurant",
+      "permission": "S",
+      "note": "Restaurants that operate after 11:00 p.m. need a special use permit under UDC Art. 2.5.1. Amplified sound must be off by 11:00 p.m.",
+      "group": "Special use permit uses",
+      "ordinance": "026-023",
+      "page": 7,
+      "quote": "RESTAURANT UDC Article 4.3.4.J"
+    },
+    {
+      "text": "Daycare center, adult or child",
+      "permission": "S",
+      "note": "Ground floor only. Over 5,000 sq ft GFA needs a special use permit. Where state law requires, the center must stay licensed by the state.",
+      "group": "Special use permit uses",
+      "ordinance": "026-023",
+      "page": 7,
+      "quote": "Daycare facilities shall only be permitted on the ground level floor."
+    },
+    {
+      "text": "School, vocational or trade",
+      "permission": "S",
+      "group": "Special use permit uses",
+      "ordinance": "026-023",
+      "page": 7,
+      "quote": "SCHOOL, VOCATIONAL"
+    },
+    {
+      "text": "Medical clinic",
+      "permission": "S",
+      "note": "Freestanding medical clinics are not permitted. Over 3,000 sq ft GFA needs a special use permit.",
+      "group": "Special use permit uses",
+      "ordinance": "026-023",
+      "page": 7,
+      "quote": "MEDICAL CLINIC"
+    },
+    {
+      "text": "Data center",
+      "permission": "S",
+      "note": "All activities must occur entirely within an enclosed structure, excluding generators.",
+      "group": "Special use permit uses",
+      "ordinance": "026-023",
+      "page": 7,
+      "quote": "UDC Article 4.3.5.A: All activities shall occur entirely within an enclosed structure"
+    }
+  ],
+  "parking": [
+    {
+      "use": "All uses",
+      "requirement": "2.9 per 1,000 sq ft net usable area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 350,
+          "unit": "sq ft net usable area"
+        }
+      ],
+      "ordinance": "026-023",
+      "page": 7,
+      "quote": "set at one space per 350 square feet of"
+    }
+  ],
+  "history": {
+    "085-100": "Rezoned Industrial land to a PD",
+    "095-035": "Set parking at 1 space per 350 sq ft and removed a landscaping requirement",
+    "026-023": "Repealed and replaced the PD with new permitted uses, special uses and parking"
+  }
+}
