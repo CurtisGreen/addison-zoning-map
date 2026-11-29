@@ -2,6 +2,24 @@
   "id": "PD O26-034",
   "ordinances": [
     {
+      "id": "079-549",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1979/549%20-%201979.pdf",
+      "date": "1979-12-11",
+      "description": "Change zoning from Industrial (I-1) to Planned Development (PD)"
+    },
+    {
+      "id": "087-070",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1987/087-070%20-%201987.pdf",
+      "date": "1987-10-27",
+      "description": "Amend by rezoning a 12.586-acre tract from Industrial and Planned Development to Planned Development for restaurant uses and approval of a site development plan."
+    },
+    {
+      "id": "089-015",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1989/089-015%20-%201989.pdf",
+      "date": "1989-06-13",
+      "description": "Amend existing PD ORD 087-070 by deleting all uses, restrictions, and site plans and adding new uses and restrictions."
+    },
+    {
       "id": "026-034",
       "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/978d3a2b21822/pdf",
       "date": "2026-09-08",
@@ -36,6 +54,9 @@
     "The 36-inch elm heritage tree may be removed with the tree mitigation plan."
   ],
   "history": {
+    "079-549": "Rezoned Industrial land to PD for restaurant and hotel uses",
+    "087-070": "Rezoned Industrial and PD land to a PD limited to eleven restaurants",
+    "089-015": "Replaced the restaurant-only uses with retail, office and service uses",
     "026-034": "Rezoned PD 549 and PD 89-015 land to a PD for 380 multifamily units"
   }
 }
