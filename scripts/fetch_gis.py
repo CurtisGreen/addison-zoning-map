@@ -80,9 +80,11 @@ RECLASSIFIED_ZONES = {
 }
 # PDs the town map has not drawn yet. Each is carved out of the polygon of the PD it replaced, along the lines of the
 # parcels that match `parcels` (parcel layer query), with gaps between parcels closed up to PARCEL_GAP degrees (~4 m).
-# O26-001 restated AMLI Treehouse Phase II (8.02 acres), which the map still draws inside PD 83-039.
+# O26-001 restated AMLI Treehouse Phase II (8.02 acres), which the map still draws inside PD 83-039. O25-025 restated Phase I
+# (13.78 acres), which it draws inside PD 387 and PD 83-039.
 PARCEL_PDS = {
-    "O26-001": {"from_zone": "83-039", "parcels": "CNVYNAME LIKE '%AMLI TREEHOUSE 2%'"},
+    "O26-001": {"from_zones": ["83-039"], "parcels": "CNVYNAME LIKE '%AMLI TREEHOUSE 2%'"},
+    "O25-025": {"from_zones": ["387", "83-039"], "parcels": "CNVYNAME = 'AMLI TREEHOUSE'"},
 }
 PARCEL_GAP = 0.00004
 KEEP_ZONES = {
@@ -190,7 +192,7 @@ def carve_parcel_pds(features):
         site = unary_union([shape(p["geometry"]).buffer(0) for p in parcels]).buffer(PARCEL_GAP).buffer(-PARCEL_GAP)
         carved, found = [], False
         for feature in features:
-            if feature["properties"].get("ZONE_CODE", "").strip() != rule["from_zone"]:
+            if feature["properties"].get("ZONE_CODE", "").strip() not in rule["from_zones"]:
                 carved.append(feature)
                 continue
             geom = shape(feature["geometry"]).buffer(0)
@@ -206,7 +208,7 @@ def carve_parcel_pds(features):
                 properties["Shape.STArea()"] = feature["properties"]["Shape.STArea()"] * piece.area / geom.area
                 carved.append({"type": "Feature", "properties": properties, "geometry": mapping(piece)})
         if not found:
-            sys.exit(f"PARCEL_PDS: no polygon of PD {rule['from_zone']} overlaps the {code} parcels")
+            sys.exit(f"PARCEL_PDS: no polygon of PD {rule['from_zones']} overlaps the {code} parcels")
         features = carved
     return features
 

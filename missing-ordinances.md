@@ -12,7 +12,6 @@ Last checked against the Town GIS: 2026-11-23.
 | O24-023   | PD O26-007 | O26-007 lists it as zoning replaced by Addison Junction                                   | No row   |
 | O24-024   | PD O26-007 | O26-007 lists it as zoning replaced by Addison Junction                                   | No row   |
 | 024-35    | PD O26-001 | O26-001 recitals: the original 8.02-acre PD (2024-07-23, Case 1911-Z)                     | No row   |
-| 025-026   | PD O26-001 | O26-001 recitals: amended 024-35 (2025-10-14, Case 1942-Z); O26-001 restates it in full   | No row   |
 | O20-08    | PD 23-03   | Zoning layer chain (ZONE_HIST); amended by 023-03                                         | No row   |
 | O20-053   | PD 23-39   | Zoning layer chain; 023-39 amends and restates it in full, so only its history is missing | No row   |
 
@@ -51,6 +50,8 @@ Probably old-style numbers or typos in the town data. Check what each one is.
 
 | Ordinance | PD         | Source                                                                                             |
 | --------- | ---------- | -------------------------------------------------------------------------------------------------- |
+| O25-025   | PD O25-025 | Municode (downloaded by hand); permalink in the PD file                                            |
+| O25-026   | PD O26-001 | Municode (downloaded by hand); permalink in the PD file                                            |
 | O26-001   | PD O26-001 | Municode (downloaded by hand); permalink in the PD file                                            |
 | O26-034   | PD O26-034 | Municode (downloaded by hand); permalink in the PD file                                            |
 | O26-022   | PD 23-03   | Municode (downloaded by hand); permalink in the PD file                                            |

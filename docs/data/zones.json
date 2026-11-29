@@ -597,6 +597,29 @@
     "mainOrdinance": "016-003",
     "placeTypes": ["Urban Village"]
   },
+  "PD O25-025": {
+    "kind": "pd",
+    "name": "AMLI Treehouse Phase I",
+    "base": null,
+    "done": true,
+    "acres": 13.4,
+    "mainOrdinance": "025-025",
+    "placeTypes": ["Urban Village", "Residential Living"],
+    "file": "PD-O25-025-AMLI-Treehouse-Phase-I.json",
+    "family": "mixed",
+    "popup": {
+      "residential": "1, 5+ units",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Max height 40–65 ft, Front 6–60 ft"
+    }
+  },
   "PD 739": {
     "kind": "pd",
     "name": "The Colonnade",
@@ -649,7 +672,7 @@
     "base": null,
     "done": false,
     "file": "PD-83-039.json",
-    "acres": 4.3,
+    "acres": 2.1,
     "mainOrdinance": "083-039",
     "placeTypes": ["Urban Village", "Residential Living"]
   },
@@ -677,16 +700,6 @@
       "mustFollowPlan": true,
       "limits": "Min height 129 ft, Front 10–30 ft"
     }
-  },
-  "PD 387": {
-    "kind": "pd",
-    "name": "",
-    "base": null,
-    "done": false,
-    "file": "PD-387.json",
-    "acres": 11.3,
-    "mainOrdinance": "078-387",
-    "placeTypes": ["Urban Village", "Residential Living"]
   },
   "PD 89-015": {
     "kind": "pd",

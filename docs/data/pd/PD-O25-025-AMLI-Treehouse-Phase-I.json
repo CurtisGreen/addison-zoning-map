@@ -1,0 +1,381 @@
+{
+  "id": "PD O25-025",
+  "ordinances": [
+    {
+      "id": "078-387",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1978/387%20-%201978.pdf",
+      "date": "1978-05-09",
+      "description": "Change zoning from Commercial (C) to Planned Development with Local Retail (LR) uses"
+    },
+    {
+      "id": "022-25",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2022/O22-25%20-%202022.pdf",
+      "date": "2022-08-09",
+      "description": "Rezoning a 13.78-acre property to a new Planned Development (PD) District to allow for the development of 405 multifamily dwelling units with permitted ground floor retail, restaurant, office, co-working, and live/work uses."
+    },
+    {
+      "id": "025-025",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/8a1a2cfbdeb66/pdf",
+      "date": "2025-10-14",
+      "description": "Amend and restate PD 022-25 for 13.78 acres on the west side of Midway Road: 405 multifamily units, 30 fee simple townhome lots, 14 rental townhomes (AMLI Treehouse Phase I)"
+    }
+  ],
+  "name": "AMLI Treehouse Phase I",
+  "family": "mixed",
+  "purpose": "",
+  "pdUsesOnly": true,
+  "uses": [
+    {
+      "text": "Single-family residence (detached)",
+      "group": "Permitted uses",
+      "ordinance": "025-025",
+      "page": 9,
+      "quote": "A. Single-Family Residence Detached."
+    },
+    {
+      "text": "Townhome",
+      "group": "Permitted uses",
+      "ordinance": "025-025",
+      "page": 9,
+      "quote": "B. Townhome."
+    },
+    {
+      "text": "Condominium",
+      "group": "Permitted uses",
+      "ordinance": "025-025",
+      "page": 9,
+      "quote": "C. Condominium."
+    },
+    {
+      "text": "Multifamily (stacked flat)",
+      "group": "Permitted uses",
+      "ordinance": "025-025",
+      "page": 9,
+      "quote": "D. Multifamily (Stacked Flat)."
+    },
+    {
+      "text": "Multifamily (townhome)",
+      "group": "Permitted uses",
+      "ordinance": "025-025",
+      "page": 9,
+      "quote": "E. Multifamily (Townhome)."
+    },
+    {
+      "text": "Live/work",
+      "note": "The commercial use is limited to professional services such as accountants, architects, attorneys and similar occupations the Zoning Administrator approves. One tenant must occupy both the residential and commercial parts.",
+      "group": "Permitted uses",
+      "ordinance": "025-025",
+      "page": 9,
+      "quote": "F. Live/Work."
+    },
+    {
+      "text": "Office",
+      "group": "Permitted uses",
+      "ordinance": "025-025",
+      "page": 9,
+      "quote": "G. Office. H. Co-Working."
+    },
+    {
+      "text": "Co-working",
+      "group": "Permitted uses",
+      "ordinance": "025-025",
+      "page": 9,
+      "quote": "H. Co-Working."
+    },
+    {
+      "text": "Retail",
+      "group": "Permitted uses",
+      "ordinance": "025-025",
+      "page": 9,
+      "quote": "Retail – as defined in the Residential Subdistrict Use Regulations"
+    },
+    {
+      "text": "Restaurant",
+      "group": "Permitted uses",
+      "ordinance": "025-025",
+      "page": 9,
+      "quote": "J. Restaurant (as defined within the Unified Development Code)."
+    },
+    {
+      "text": "Accessory community, social and recreation facilities and home occupations",
+      "permission": "A",
+      "note": "Home occupations may not employ people outside the residence, alter the structure or add parking demand.",
+      "group": "Permitted uses",
+      "ordinance": "025-025",
+      "page": 9,
+      "quote": "Accessory uses encompassing community, social, and recreation facilities customary"
+    }
+  ],
+  "dimensions": {
+    "heightMax": {
+      "value": {
+        "Stacked flat (wrap building)": {
+          "options": [50, 65]
+        },
+        "Stacked flat (3-story building)": 40,
+        "Townhome (rental)": {
+          "options": [40, 48]
+        },
+        "Townhome (fee simple)": {
+          "options": [40, 48]
+        }
+      },
+      "partNotes": {
+        "Stacked flat (wrap building)": "65 ft on the eastern façade (5 stories), 50 ft on the western façade (4 stories). Up to 50% of the east façade and 35% of the other façades may rise up to 10 ft higher for parapets and architectural features.",
+        "Stacked flat (3-story building)": "Up to 50% of all façades may rise up to 5 ft higher for parapets and architectural features.",
+        "Townhome (rental)": "40 ft for a flat roof, 48 ft for a pitched roof.",
+        "Townhome (fee simple)": "40 ft for a flat roof, 48 ft for a pitched roof."
+      },
+      "ordinance": "025-025",
+      "page": 12,
+      "quote": "Eastern Facade: 5 stories, 65 feet from top of foundation."
+    },
+    "heightMaxStories": {
+      "value": {
+        "Stacked flat (wrap building)": {
+          "options": [4, 5]
+        },
+        "Stacked flat (3-story building)": 3,
+        "Townhome (rental)": 3,
+        "Townhome (fee simple)": 3
+      },
+      "ordinance": "025-025",
+      "page": 12,
+      "quote": "Eastern Facade: 5 stories, 65 feet from top of foundation."
+    },
+    "frontSetbackMin": {
+      "value": {
+        "Stacked flat (wrap building)": 60,
+        "Stacked flat (3-story building)": 50,
+        "Townhome (rental)": 16,
+        "Townhome (fee simple)": 6
+      },
+      "ordinance": "025-025",
+      "page": 12,
+      "quote": "Front Yard: 60 feet from the eastern property boundary and 15 feet from the"
+    },
+    "sideSetbackMin": {
+      "value": {
+        "Stacked flat (wrap building)": 16,
+        "Stacked flat (3-story building)": 70,
+        "Townhome (rental)": 16,
+        "Townhome (fee simple)": 3
+      },
+      "partNotes": {
+        "Townhome (fee simple)": "Also 20 ft separation between adjacent buildings."
+      },
+      "ordinance": "025-025",
+      "page": 12,
+      "quote": "Side Yard: 16 feet from the front of curb."
+    },
+    "rearSetbackMin": {
+      "value": {
+        "Stacked flat (wrap building)": 16,
+        "Stacked flat (3-story building)": 15,
+        "Townhome (rental)": "none",
+        "Townhome (fee simple)": "none"
+      },
+      "ordinance": "025-025",
+      "page": 12,
+      "quote": "Rear Yard: 16 feet from the front of curb."
+    },
+    "lotWidthMin": {
+      "value": {
+        "Stacked flat (wrap building)": "none",
+        "Stacked flat (3-story building)": "none",
+        "Townhome (rental)": 20,
+        "Townhome (fee simple)": 20
+      },
+      "ordinance": "025-025",
+      "page": 14,
+      "quote": "Minimum Dwelling Unit Width: 20 feet."
+    },
+    "lotWidthMax": {
+      "value": {
+        "Stacked flat (wrap building)": 500,
+        "Stacked flat (3-story building)": 350,
+        "Townhome (rental)": "none",
+        "Townhome (fee simple)": "none"
+      },
+      "ordinance": "025-025",
+      "page": 12,
+      "quote": "Maximum Lot Width: 500 feet."
+    },
+    "lotDepthMin": {
+      "value": {
+        "Stacked flat (wrap building)": "none",
+        "Stacked flat (3-story building)": "none",
+        "Townhome (rental)": 40,
+        "Townhome (fee simple)": 50
+      },
+      "ordinance": "025-025",
+      "page": 14,
+      "quote": "Minimum Lot Depth: 50 feet."
+    },
+    "unitSizeMin": {
+      "value": {
+        "Stacked flat (wrap building)": 600,
+        "Stacked flat (3-story building)": 600,
+        "Townhome (rental)": 1900,
+        "Townhome (fee simple)": 1800
+      },
+      "ordinance": "025-025",
+      "page": 14,
+      "quote": "Minimum Floor Area Per Dwelling Unit: 1,900 square feet."
+    },
+    "lotCoverageMax": {
+      "value": 35,
+      "ordinance": "025-025",
+      "page": 9,
+      "quote": "Maximum Building Coverage (Overall Site): 35 percent of the gross site area"
+    }
+  },
+  "parking": [
+    {
+      "use": "Multifamily (stacked flat) and live/work",
+      "requirement": "1 per bedroom",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 1,
+          "unit": "bedroom"
+        }
+      ],
+      "ordinance": "025-025",
+      "page": 15,
+      "quote": "Multifamily (Stacked Flat and Live/Work): 1 space per bedroom."
+    },
+    {
+      "use": "Multifamily (townhome)",
+      "requirement": "2 enclosed and 0.5 surface per dwelling unit",
+      "rates": [
+        {
+          "spaces": 2.5,
+          "per": 1,
+          "unit": "dwelling unit"
+        }
+      ],
+      "ordinance": "025-025",
+      "page": 15,
+      "quote": "Multifamily (Townhome): 2 enclosed spaces per dwelling unit and 0.5 surface"
+    },
+    {
+      "use": "Townhome (fee simple)",
+      "requirement": "2 enclosed and 0.5 surface per dwelling unit",
+      "rates": [
+        {
+          "spaces": 2.5,
+          "per": 1,
+          "unit": "dwelling unit"
+        }
+      ],
+      "ordinance": "025-025",
+      "page": 15,
+      "quote": "Townhome: 2 enclosed spaces per dwelling unit and 0.5 surface parking spaces"
+    },
+    {
+      "use": "Office/co-working",
+      "requirement": "3.3 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 300,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "025-025",
+      "page": 15,
+      "quote": "Office/Co-Working: 1 space per 300 square feet of floor area."
+    },
+    {
+      "use": "Retail",
+      "requirement": "5 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 200,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "025-025",
+      "page": 15,
+      "quote": "Retail: 1 space per 200 square feet of floor area."
+    },
+    {
+      "use": "Restaurant",
+      "requirement": "10 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 100,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "025-025",
+      "page": 15,
+      "quote": "Restaurant: 1 space per 100 square feet of floor area."
+    }
+  ],
+  "notes": [
+    {
+      "heading": "Units and phasing",
+      "items": [
+        "A maximum of 405 stacked flat units and 14 rental townhome units.",
+        "Phasing follows the Exhibit C phasing plan and the terms of the Town's Memorandum of Understanding.",
+        "A signed Master Development Agreement is required before any building permit.",
+        "A homeowner's association with covenants for townhome common areas must be set up at final plat."
+      ]
+    },
+    {
+      "heading": "Site and building design",
+      "items": [
+        "Buildings must stay 150 ft (stacked flat wrap building) or 200 ft (stacked flat 3-story building) from the nearest residential property boundary outside the district.",
+        "Townhome overhangs and balconies may project 5 ft into a setback. Patios and courtyards may extend to within 1 ft of the back of sidewalk.",
+        "80% of exterior-facing units in the wrap building and 90% in the 3-story building need a balcony or ground-floor patio at least 5 ft deep and 50 sq ft. Every townhome unit needs a balcony and a ground-floor patio at least 5 ft deep.",
+        "The wrap building needs at least 7,000 sq ft of ground-floor commercial space in two 3,500 sq ft tenant spaces, 13 ft floor to floor, with a 15 ft clear sidewalk, 50% storefront glazing and permanent outdoor seating at each space.",
+        "One ground-floor commercial space must be built for a restaurant or café, with a grease trap and building ventilation.",
+        "Mechanical equipment goes on the roof, screened from rights-of-way. Townhomes may have screened ground-mounted HVAC units.",
+        "Dumpsters and compactors may not be freestanding.",
+        "Perimeter fencing next to existing neighborhoods may be no taller than 8 ft. Private yard fencing may be no taller than 4 ft and no more than 50% opaque.",
+        "The multifamily part must earn at least LEED Silver certification.",
+        "At least 30 electric vehicle charging stations are required.",
+        "Public art must be provided with the Addison Arbor Foundation.",
+        "Units may have no linoleum or Formica surfaces, must have granite, stone or better countertops, and must have energy efficient appliances."
+      ]
+    },
+    {
+      "heading": "Parking",
+      "items": [
+        "Tandem parking is not allowed for townhomes.",
+        "On-street spaces are reserved for retail, visitors, and occasional resident convenience. Tenants may not park there long term or overnight. This excludes the 31 townhome visitor spaces and 10 dog park spaces",
+        "25 ground-level spaces in the parking structure must stay open to dog park, retail and visitor parking.",
+        "Bicycle parking is 1 space per 10 required off-street spaces, with at least half inside a structure.",
+        "The parking structure must be fully wrapped and screened by the building and have at least two access points on opposite sides."
+      ]
+    },
+    {
+      "heading": "Trail and landscaping",
+      "items": [
+        "At least 3 acres of public open space must be built by the developer and conveyed to the Town, which then maintains it.",
+        "A 10 ft wide trail must extend the Redding Trail to the northern edge of the site.",
+        "The Redding Trail Dog Park must be extended and furnished.",
+        "At least 35% of the gross site area must be landscaped.",
+        "New canopy trees must be at least 4 caliper inches. Trees of 8 caliper inches or more that are mitigated must be replaced inch for inch with trees at least 6 caliper inches.",
+        "Healthy existing trees between new buildings and the neighborhoods to the west and north must be kept where possible, with new plantings to screen the site."
+      ]
+    },
+    {
+      "heading": "Streets",
+      "items": [
+        "All streets are private and built to public street specifications, as the PD modifies them.",
+        "Streets have two 12 ft travel lanes, 8 ft curb parking lanes, 5 ft planting strips, 6 ft sidewalks and a street tree every 40 ft.",
+        "Enhanced paving is required at the retail frontage and key pedestrian features."
+      ]
+    }
+  ],
+  "history": {
+    "078-387": "Rezoned Commercial land to a PD with Local Retail uses",
+    "022-25": "Rezoned the PD for 405 multifamily units, townhomes and ground-floor retail",
+    "025-025": "Restated the PD with 419 multifamily units, townhomes, retail and restaurants"
+  }
+}
