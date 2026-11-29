@@ -1,0 +1,103 @@
+{
+  "id": "PD 85-093",
+  "ordinances": [
+    {
+      "id": "085-093",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-093%20-%201985.pdf",
+      "date": "1985-12-10",
+      "description": "Change the zoning from Commercial and Planned Development to Planned Development"
+    },
+    {
+      "id": "000-016",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2000/000-016%20-%202000.pdf",
+      "date": "2000-05-09",
+      "description": "Change zoning from Planned Development (085-093) to a revised Planned Development district"
+    },
+    {
+      "id": "007-017-1",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2007/007-017-1%20Amending%20Zoning%20-%20Authentix.pdf",
+      "date": "2007-06-26",
+      "description": "Change zoning from Planned Development (000-016) to a revised Planned Development district"
+    }
+  ],
+  "name": "Authentix",
+  "base": "CG",
+  "legacyBase": "Commercial-1 (C-1)",
+  "purpose": "",
+  "uses": [
+    {
+      "name": "Warehouse or wholesale facility",
+      "text": "Distribution and warehouse uses",
+      "permission": "P",
+      "ordinance": "007-017-1",
+      "page": 3,
+      "quote": "all distribution and warehouse uses and light assembly"
+    },
+    {
+      "text": "Light assembly",
+      "permission": "P",
+      "note": "Assembly, packaging and distribution of finished goods; the manufacture of goods and materials is excluded.",
+      "ordinance": "007-017-1",
+      "page": 3,
+      "quote": "light assembly shall be defined as the process and procedures for the assimilation"
+    },
+    {
+      "text": "Light assembly of security taggants, specialty ink systems and nanotechnology",
+      "permission": "P",
+      "note": "Powders must average more than 100 nanometers.",
+      "ordinance": "007-017-1",
+      "page": 4,
+      "quote": "scientific production of security taggants and"
+    }
+  ],
+  "dimensions": {
+    "heightMaxStories": {
+      "value": 3,
+      "note": "Height above that is allowed if set back from street lines 1 ft for each 2 ft of height above each six-story limit. The FAA also limits height.",
+      "ordinance": "007-017-1",
+      "page": 4,
+      "quote": "shall not exceed three (3) standard stories in height"
+    },
+    "sideSetbackMin": {
+      "value": {
+        "Side street of a corner lot": 25
+      },
+      "ordinance": "007-017-1",
+      "page": 4,
+      "quote": "a minimum required side yard of twenty-five (25) feet must"
+    },
+    "masonryAllWallsMin": {
+      "value": 80,
+      "ordinance": "007-017-1",
+      "page": 4,
+      "quote": "At least eighty (80) per cent of the exterior walls of all structures"
+    }
+  },
+  "notes": [
+    {
+      "heading": "Site details",
+      "items": [
+        "Outside sales and commercial promotions are prohibited.",
+        "Long-term outside storage is prohibited, except materials on a construction site.",
+        "Mechanical equipment must not be visible from any public street.",
+        "Refuse containers must be screened from public rights-of-way and sit on a reinforced concrete pad.",
+        "On-site storm water detention is required.",
+        "A 5 ft sidewalk is required along all street frontages.",
+        "Platting requires 4 ft of added right-of-way on Westgrove Drive."
+      ]
+    },
+    {
+      "heading": "Airport",
+      "items": [
+        "The site is within the 70 to 75 Ldn noise contours, so an avigation easement is required.",
+        "Plans must go to the FAA for review before any development.",
+        "A certified acoustical expert must verify 30 dB sound attenuation before a building permit."
+      ]
+    }
+  ],
+  "history": {
+    "085-093": "Rezoned Commercial and PD land to a PD allowing all Commercial uses",
+    "000-016": "Revised the PD for 18.74 acres, adding warehouse, distribution and light assembly uses",
+    "007-017-1": "Added security taggant, specialty ink and nanotechnology light assembly for Authentix"
+  }
+}

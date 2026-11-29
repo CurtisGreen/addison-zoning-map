@@ -2,6 +2,7 @@
 import {
   PERMISSIONS,
   planPermission,
+  SAME_QUANTITY,
   escapeHtml,
   evidenceLink,
   externalLink,
@@ -133,12 +134,6 @@ function dimensionTable(
   });
   return tableOf([header, ...rows]);
 }
-
-/** Dimension fields that measure the same thing in different units, so a change can be shown from one to the other */
-const SAME_QUANTITY = {
-  heightMax: "heightMaxStories",
-  heightMaxStories: "heightMax",
-};
 
 /**
  * "16,000 → 5,750 sq ft": the base value, an arrow, then the new value, with the unit once at the end.

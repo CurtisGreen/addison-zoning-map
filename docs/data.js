@@ -148,6 +148,12 @@ export async function getZoneData(zoneId) {
   };
 }
 
+/** Dimension fields that measure the same thing in different units, so a change can be shown from one to the other */
+export const SAME_QUANTITY = {
+  heightMax: "heightMaxStories",
+  heightMaxStories: "heightMax",
+};
+
 /**
  * The rules that apply to a zone: a district's own, or a PD's rules on top of its base district.
  * A PD starts from its base district, and anything the PD doesn't change falls back to the base
@@ -183,20 +189,25 @@ export function zoneRules({ kind, district, pdData }) {
   for (const name of Object.keys(uses))
     uses[name] = planPermission(pdData, uses[name]);
 
-  // Base district notes are dropped for dimensions the PD sets itself
-  const withoutPdDimensions = (notes = {}) =>
+  // The base's value and notes are dropped for a dimension the PD sets itself, including height in the other unit
+  const replaced = (field) =>
+    field in pdData.dimensions || SAME_QUANTITY[field] in pdData.dimensions;
+  const withoutReplaced = (fields = {}) =>
     Object.fromEntries(
-      Object.entries(notes).filter(([key]) => !(key in pdData.dimensions)),
+      Object.entries(fields).filter(([field]) => !replaced(field)),
     );
   return {
     uses,
-    dimensions: { ...district?.dimensions, ...pdData.dimensions },
+    dimensions: {
+      ...withoutReplaced(district?.dimensions),
+      ...pdData.dimensions,
+    },
     review: {
-      ...withoutPdDimensions(district?.review),
+      ...withoutReplaced(district?.review),
       ...pdData.sectionNotes,
     },
     tableNotes: district?.tableNotes || {},
-    noteRefs: withoutPdDimensions(district?.noteRefs),
+    noteRefs: withoutReplaced(district?.noteRefs),
   };
 }
 

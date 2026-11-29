@@ -307,6 +307,9 @@ def check(pd_id, pd):
         if not valid_value(dimension["value"]):
             errors.append(f"dimensions.{field}: value must be a number, \"none\", {{min, max}}, {{options: [...]}}, or those split by type")
         check_evidence(f"dimensions.{field}", dimension)
+        base_dimensions = base["districts"].get(pd_data.get("base"), {}).get("dimensions", {})
+        if field in base_dimensions and base_dimensions[field]["value"] == dimension["value"]:
+            errors.append(f"dimensions.{field}: same as the {pd_data['base']} base ({dimension['value']!r}), so it is not a change: remove it")
 
     if "mustFollowPlan" in pd_data and not isinstance(pd_data["mustFollowPlan"], bool):
         errors.append("mustFollowPlan must be true or false")

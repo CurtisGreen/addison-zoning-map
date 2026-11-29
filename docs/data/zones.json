@@ -511,13 +511,25 @@
   },
   "PD 85-093": {
     "kind": "pd",
-    "name": "",
-    "base": null,
-    "done": false,
-    "file": "PD-85-093.json",
+    "name": "Authentix",
+    "base": "CG",
+    "done": true,
+    "file": "PD-85-093-Authentix.json",
     "acres": 18.7,
     "mainOrdinance": "085-093",
-    "placeTypes": ["Aviation and Industry"]
+    "placeTypes": ["Aviation and Industry"],
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "P",
+      "hotel": "S",
+      "daycare": "P",
+      "limits": "3 stories, Front 25 ft"
+    }
   },
   "PD O16-028": {
     "kind": "pd",
