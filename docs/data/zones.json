@@ -602,7 +602,7 @@
     "name": "AMLI Treehouse Phase I",
     "base": null,
     "done": true,
-    "acres": 13.4,
+    "acres": 13.5,
     "mainOrdinance": "025-025",
     "placeTypes": ["Urban Village", "Residential Living"],
     "file": "PD-O25-025-AMLI-Treehouse-Phase-I.json",
@@ -672,7 +672,7 @@
     "base": null,
     "done": false,
     "file": "PD-83-039.json",
-    "acres": 2.1,
+    "acres": 1.8,
     "mainOrdinance": "083-039",
     "placeTypes": ["Urban Village", "Residential Living"]
   },
