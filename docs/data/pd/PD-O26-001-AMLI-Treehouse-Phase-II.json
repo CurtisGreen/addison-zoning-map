@@ -145,9 +145,9 @@
         "Retail (from M-2)": 70
       },
       "partNotes": {
-        "Stacked flat": "From top of foundation. Up to 50% of the facades may rise up to 10 ft higher for parapets and architectural features.",
-        "Townhome (rental)": "From top of foundation. 45 ft for a flat roof, 48 ft for a pitched roof.",
-        "Townhome (fee simple)": "From top of foundation. 45 ft for a flat roof, 48 ft for a pitched roof."
+        "Stacked flat": "Up to 50% of the facades may rise up to 10 ft higher for parapets and architectural features.",
+        "Townhome (rental)": "45 ft for a flat roof, 48 ft for a pitched roof.",
+        "Townhome (fee simple)": "45 ft for a flat roof, 48 ft for a pitched roof."
       },
       "ordinance": "026-001",
       "page": 11,
@@ -171,9 +171,6 @@
         "Townhome (fee simple)": 10,
         "Retail (from M-2)": "none"
       },
-      "partNotes": {
-        "Stacked flat": "Measured from the eastern property boundary."
-      },
       "ordinance": "026-001",
       "page": 10,
       "quote": "60 feet from the eastern property boundary and 10 feet from"
@@ -186,8 +183,7 @@
         "Retail (from M-2)": "none"
       },
       "partNotes": {
-        "Townhome (rental)": "End cap units only. All other units: none.",
-        "Townhome (fee simple)": "Also 20 ft separation between adjacent buildings. All other lots: none."
+        "Townhome (fee simple)": "Also 20 ft separation between adjacent buildings."
       },
       "ordinance": "026-001",
       "page": 10,
@@ -244,23 +240,26 @@
         "Townhome (fee simple)": 1800,
         "Retail (from M-2)": "none"
       },
-      "partNotes": {
-        "Townhome (fee simple)": "The Director of Development Services may approve other floor plans that meet 1,800 sq ft and generally follow the development plans."
-      },
       "ordinance": "026-001",
       "page": 11,
       "quote": "Minimum Floor Area Per Dwelling Unit: 600 square feet."
     },
     "lotCoverageMax": {
       "value": 75,
-      "note": "Share of the gross site area covered by buildings.",
       "ordinance": "026-001",
       "page": 9,
       "quote": "Maximum Building Coverage (Overall Site): 75 percent of the gross site area"
     },
     "heightMin": {
-      "value": 20,
-      "note": "Retail only. M-2 sets 25 ft; the PD cuts it to 20 ft.",
+      "value": {
+        "Stacked flat": "none",
+        "Townhome (rental)": "none",
+        "Townhome (fee simple)": "none",
+        "Retail (from M-2)": 20
+      },
+      "partNotes": {
+        "Retail (from M-2)": "PD overrides M-2 min height of 25 ft"
+      },
       "ordinance": "026-001",
       "page": 10,
       "quote": "10. Retail Form Standards: [M-2 Mixed-Use Suburban Corridor, with a reduction in the"
@@ -294,8 +293,12 @@
       "quote": "10. Retail Form Standards: [M-2 Mixed-Use Suburban Corridor, with a reduction in the"
     },
     "facadeAtBuildToMin": {
-      "value": 80,
-      "note": "Retail only, from the M-2 district.",
+      "value": {
+        "Stacked flat": "none",
+        "Townhome (rental)": "none",
+        "Townhome (fee simple)": "none",
+        "Retail (from M-2)": 80
+      },
       "ordinance": "026-001",
       "page": 10,
       "quote": "10. Retail Form Standards: [M-2 Mixed-Use Suburban Corridor, with a reduction in the"
@@ -485,32 +488,33 @@
       "quote": "Bank or Financial Institution: 1 space per 400 sq. ft. GFA."
     }
   ],
-  "sectionNotes": {
-    "dimensions": "Standards are set per building type. Retail follows the UDC M-2 form standards, except a 20 ft minimum height. Fee simple townhomes that front public open space need a 5 ft front setback."
-  },
   "notes": [
     {
       "heading": "Units and phasing",
       "items": [
-        "A maximum of 182 multifamily dwelling units is allowed: 166 stacked flat and 16 townhome.",
-        "The ordinance title also lists 26 fee simple townhome lots.",
+        "A maximum of 166 stacked flats and 16 rental townhomes.",
+        "26 fee simple townhomes.",
         "Phasing follows the Exhibit C phasing plan and the terms of the Town's Memorandum of Understanding.",
         "A signed Master Development Agreement is required before any building permit.",
         "A homeowner's association with covenants for townhome common areas must be set up at final plat."
       ]
     },
     {
-      "heading": "Setbacks and building form",
+      "heading": "Site and building design",
       "items": [
         "Buildings must stay 150 ft (stacked flat), 120 ft (townhome) or 60 ft (fee simple townhome) from the westernmost boundary of the existing neighborhood.",
         "Townhome overhangs and balconies may project 5 ft into a setback. Patios and courtyards may extend to within 1 ft of the back of sidewalk.",
         "Every townhome unit needs a balcony and a ground-floor patio at least 4 ft deep.",
         "Mechanical equipment goes on the roof, screened from rights-of-way. Townhomes may have screened ground-mounted HVAC units.",
-        "Private yard fencing may be no taller than 4 ft and no more than 50% opaque."
+        "Private yard fencing may be no taller than 4 ft and no more than 50% opaque.",
+        "The multifamily part must earn at least LEED Silver certification.",
+        "At least 15 electric vehicle charging stations are required.",
+        "The developer must fund public art and improve the bus shelter on Midway Road.",
+        "Units may have no linoleum or Formica surfaces, must have granite, stone or better countertops, and must have energy efficient appliances."
       ]
     },
     {
-      "heading": "Open space and landscape",
+      "heading": "Landscaping",
       "items": [
         "At least 0.70 acres of public open space must be built by the developer and conveyed to the Town, which then maintains it.",
         "A 10 ft wide trail must extend the Redding Trail to the northern edge of the site.",
@@ -524,15 +528,6 @@
       "items": [
         "All streets are private and built to public street specifications, as the PD modifies them.",
         "Streets have two 12 ft travel lanes, 8 ft curb parking lanes where feasible, 5 ft planting strips, 6 ft sidewalks and a street tree every 40 ft."
-      ]
-    },
-    {
-      "heading": "Sustainability and unit features",
-      "items": [
-        "The multifamily part must earn at least LEED Silver certification.",
-        "At least 15 electric vehicle charging stations are required.",
-        "The developer must fund public art and improve the bus shelter on Midway Road.",
-        "Units may have no linoleum or Formica surfaces, must have granite, stone or better countertops, and must have energy efficient appliances."
       ]
     }
   ],

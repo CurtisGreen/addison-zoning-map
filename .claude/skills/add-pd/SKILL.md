@@ -128,6 +128,8 @@ Rules:
 | BL        | M-2   |     | UC          | M-4                      |
 | PD-TH     | PD-TH |     | P (parking) | varies: say so in a note |
 
+Before writing the file, list every `note`, `partNotes` entry, `sectionNotes` entry and `notes` item, and next to each write one line saying what a reader would get wrong without it. Delete every one you cannot fill in.
+
 ## 5. Check
 
 ```bash
