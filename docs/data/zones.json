@@ -926,13 +926,26 @@
   },
   "PD 96-002": {
     "kind": "pd",
-    "name": "",
+    "name": "Town Lake Townhomes",
     "base": null,
-    "done": false,
-    "file": "PD-96-002.json",
+    "done": true,
+    "file": "PD-96-002-Town-Lake-Townhomes.json",
     "acres": 6.4,
     "mainOrdinance": "096-002",
-    "placeTypes": ["Residential Living", "Urban Village"]
+    "placeTypes": ["Residential Living", "Urban Village"],
+    "family": "residential",
+    "popup": {
+      "residential": "3+ units",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD 566": {
     "kind": "pd",

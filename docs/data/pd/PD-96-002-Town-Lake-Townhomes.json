@@ -1,0 +1,64 @@
+{
+  "id": "PD 96-002",
+  "ordinances": [
+    {
+      "id": "096-002",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1996/096-002%20-%201996.pdf",
+      "date": "1996-01-09",
+      "description": "Amendment to change the zoning from planned development to a planned development district with single family/townhome as an allowed use."
+    },
+    {
+      "id": "097-017",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1997/097-017%20-%201997.pdf",
+      "date": "1997-04-22",
+      "description": "Amend NO. 096-002 to provide for deletion of conditions of approval relating to the reductions of noise level required in the construction of the housing unit and approval relating to the construction of fence."
+    }
+  ],
+  "name": "Town Lake Townhomes",
+  "family": "residential",
+  "purpose": "",
+  "pdUsesOnly": true,
+  "uses": [
+    {
+      "text": "Attached single-family townhomes",
+      "note": "Each townhome unit must be on a separately platted lot.",
+      "group": "Permitted uses",
+      "ordinance": "096-002",
+      "page": 3,
+      "quote": "Attached single-family townhomes, with"
+    }
+  ],
+  "dimensions": {},
+  "notes": [
+    {
+      "heading": "Streets",
+      "items": [
+        "Driveways must be where 350 ft of vehicular sight visibility is provided.",
+        "The minimum centerline street radius is 50 ft."
+      ]
+    },
+    {
+      "heading": "Fences",
+      "items": [
+        "The west fence is 8 ft tall with brick columns 40 ft on center, and is finished on both sides where the neighbors to the west remove their fences.",
+        "The east fence is 8 ft tall, brick columns 40 ft on center with CMU block, the cut face toward the project and double-sided block at the northeast corner. It is landscaped on the west side, and the developer irrigates and maintains the landscaping.",
+        "The developer must send the western neighbors a letter about finishing the fence on both sides, then a second notice with the construction date and fence contractor."
+      ]
+    },
+    {
+      "heading": "Site plan",
+      "items": [
+        "Buildings, fences and large shrubs must keep a minimum setback from the private streets, as staff approves.",
+        "Lights along the western property line must be screened or hooded, and a lighting plan goes to staff before a building permit.",
+        "Landscape plans must show live oak trees along the west property line to the southwest corner, and trees along the east property lines at least every 35 linear feet.",
+        "The property must be replatted into one tract, with additional easements and lot lines provided, before the first building permit.",
+        "The pond must have a fountain and pumped water so a water level is kept in it at all times.",
+        "An acoustical expert must certify a 25 dB noise level reduction before a building permit and again before any certificate of occupancy."
+      ]
+    }
+  ],
+  "history": {
+    "096-002": "Rezoned PD land to a PD for attached single-family townhomes on 6.43 acres",
+    "097-017": "Lowered the noise reduction requirement from 30 to 25 dB and revised fence conditions"
+  }
+}
