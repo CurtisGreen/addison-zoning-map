@@ -332,13 +332,26 @@
   },
   "PD 93-018": {
     "kind": "pd",
-    "name": "",
+    "name": "Addison Town Center",
     "base": null,
-    "done": false,
-    "file": "PD-93-018.json",
-    "acres": 37.8,
+    "done": true,
+    "file": "PD-93-018-Addison-Town-Center.json",
+    "acres": 36.0,
     "mainOrdinance": "093-018",
-    "placeTypes": ["Urban Village", "Residential Living"]
+    "placeTypes": ["Urban Village", "Residential Living"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "S",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD 94-011": {
     "kind": "pd",
@@ -589,13 +602,26 @@
   },
   "PD O16-003": {
     "kind": "pd",
-    "name": "",
+    "name": "Addison Grove",
     "base": null,
-    "done": false,
-    "file": "PD-O16-003.json",
+    "done": true,
+    "file": "PD-O16-003-Addison-Grove.json",
     "acres": 13.5,
     "mainOrdinance": "016-003",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "family": "mixed",
+    "popup": {
+      "residential": "1, 5+ units",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "S",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Max height 60–85 ft"
+    }
   },
   "PD O25-025": {
     "kind": "pd",
@@ -1441,6 +1467,28 @@
     "mainOrdinance": "005-014",
     "placeTypes": ["Urban Village"]
   },
+  "PD O23-48": {
+    "kind": "pd",
+    "name": "Chick-fil-A",
+    "base": "CL",
+    "done": true,
+    "acres": 1.8,
+    "mainOrdinance": "023-48",
+    "placeTypes": ["Urban Village"],
+    "file": "PD-O23-48-Chick-fil-A.json",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "",
+      "hotel": "S",
+      "daycare": "P",
+      "limits": "Max height 35 ft, Front 25 ft"
+    }
+  },
   "PD 83-033": {
     "kind": "pd",
     "name": "Broadway",
@@ -1588,13 +1636,25 @@
   },
   "PD O21-037": {
     "kind": "pd",
-    "name": "",
-    "base": null,
-    "done": false,
-    "file": "PD-O21-037.json",
+    "name": "Frost Bank",
+    "base": "CL",
+    "done": true,
+    "file": "PD-O21-037-Frost-Bank.json",
     "acres": 1.5,
     "mainOrdinance": "021-037",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "",
+      "hotel": "S",
+      "daycare": "P",
+      "limits": "Max height 35 ft, Front 25 ft"
+    }
   },
   "PD 85-050": {
     "kind": "pd",

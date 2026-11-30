@@ -1,0 +1,67 @@
+{
+  "id": "PD O21-037",
+  "ordinances": [
+    {
+      "id": "093-018",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1993/093-018%20-%201993.pdf",
+      "date": "1993-03-09",
+      "description": "Amend PD 092-048, 091-068 & 626 in order to add residential uses"
+    },
+    {
+      "id": "015-030",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2015/O15-030%20111015%20Addison%20Town%20Center%20PD%20Amendment.pdf",
+      "date": "2015-11-10",
+      "description": "Case 1720-Z: Amend O93-018 to revise permitted uses, facade requirements, and parking regulations"
+    },
+    {
+      "id": "020-054",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2020/O20-054%20-%202020.pdf",
+      "date": "2020-11-10",
+      "description": "Rezoning from Planned Development O93-018, amended by O15-030, to Planned Development O20-54 based on belt line (BL) district regulations with modified development standard"
+    },
+    {
+      "id": "021-037",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2021/O21-037%20-%202021.pdf",
+      "date": "2021-10-12",
+      "description": "Restating PD O20-054; providing minimum lot size and cross-access easement requirements"
+    },
+    {
+      "id": "022-27",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2022/O22-27%20-%202022.pdf",
+      "date": "2022-09-13",
+      "description": "Rezoning to a new Planned Development (PD) District with modified Local Retail District standards and granting a special use permit (SUP) for a portion of the property to be used as a drive-through restaurant."
+    },
+    {
+      "id": "023-15",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2023/O23-15%20-%202023.pdf",
+      "date": "2023-03-14",
+      "description": "Amending O22-27 development plan for a bank with drive-thru and associated site improvements"
+    }
+  ],
+  "name": "Frost Bank",
+  "base": "CL",
+  "legacyBase": "Local Retail (LR)",
+  "purpose": "",
+  "uses": [],
+  "dimensions": {
+    "heightMin": {
+      "value": 20,
+      "ordinance": "023-15",
+      "page": 2,
+      "quote": "Minimum Building Height = 20 feet"
+    }
+  },
+  "notes": [
+    "The minimum landscape buffer is 19 ft, because of the existing setback from Belt Line Road.",
+    "No additional driveway connections to Belt Line Road are allowed.",
+    "Directional signage, as the sign ordinance permits, must be provided on site."
+  ],
+  "history": {
+    "093-018": "Revised the Belt Line PD for about 42.5 acres between Marsh Lane and Surveyor Boulevard",
+    "015-030": "Revised permitted uses, certain facade rules and parking for the 40.7-acre center",
+    "020-054": "Rezoned 3820 Belt Line from the larger PD to a PD on Belt Line district standards",
+    "021-037": "Restated the PD with a minimum lot size and cross-access easement requirements",
+    "022-27": "Rezoned to a PD on Local Retail standards and granted a drive-through restaurant permit",
+    "023-15": "Replaced the Local Retail exceptions and adopted a bank with drive-thru plan"
+  }
+}

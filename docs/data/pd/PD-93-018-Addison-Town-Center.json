@@ -1,0 +1,421 @@
+{
+  "id": "PD 93-018",
+  "ordinances": [
+    {
+      "id": "093-018",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1993/093-018%20-%201993.pdf",
+      "date": "1993-03-09",
+      "description": "Amend PD 092-048, 091-068 & 626 in order to add residential uses"
+    },
+    {
+      "id": "004-030",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2004/004-030%20-%202004.pdf",
+      "date": "2004-06-22",
+      "description": "Amend 093-018 to provide for development plans in an existing planned development district"
+    },
+    {
+      "id": "006-016",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2006/006-016.pdf",
+      "date": "2006-04-11",
+      "description": "Amend ORD 093-018 - to provide for development plans in an existing planned development district"
+    },
+    {
+      "id": "011-010",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2011/011-010%20SUP%20Beer_Wine%20Sales%20Kroger.pdf",
+      "date": "2011-02-08",
+      "description": "Amend PD ORD 093-018 to allow sale of beer and wine for off-premises consumption"
+    },
+    {
+      "id": "011-048",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2011/011-048%2C%20amendment%20to%20093-018%2C%20recycling%20container.pdf",
+      "date": "2011-08-09",
+      "description": "SUP for a beverage container recycling facility"
+    },
+    {
+      "id": "015-030",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2015/O15-030%20111015%20Addison%20Town%20Center%20PD%20Amendment.pdf",
+      "date": "2015-11-10",
+      "description": "Case 1720-Z: Amend O93-018 to revise permitted uses, facade requirements, and parking regulations"
+    },
+    {
+      "id": "020-054",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2020/O20-054%20-%202020.pdf",
+      "date": "2020-11-10",
+      "description": "Rezoning from Planned Development O93-018, amended by O15-030, to Planned Development O20-54 based on belt line (BL) district regulations with modified development standard"
+    },
+    {
+      "id": "023-48",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2023/O23-48%20-%202023.pdf",
+      "date": "2023-10-10",
+      "description": "Rezoning property from PD (NO.093-018) to new PD with LR standards and granting SUP for a restaurant with dine-in and drive-through facilities."
+    }
+  ],
+  "name": "Addison Town Center",
+  "family": "commercial",
+  "purpose": "",
+  "pdUsesOnly": true,
+  "uses": [
+    {
+      "text": "Antique shop",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 1,
+      "quote": "Antique shop; Aquarium;"
+    },
+    {
+      "text": "Aquarium",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 1,
+      "quote": "Aquarium; Art gallery;"
+    },
+    {
+      "text": "Art gallery",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 1,
+      "quote": "Art gallery; Automotive goods"
+    },
+    {
+      "text": "Automotive goods, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 1,
+      "quote": "Automotive goods; retail sales only"
+    },
+    {
+      "text": "Automotive service",
+      "note": "Limited to the K-Mart store only.",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 1,
+      "quote": "Automotive service, limited to K-Mart store only."
+    },
+    {
+      "text": "Bakery, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 1,
+      "quote": "Bakery, retail sales only;"
+    },
+    {
+      "text": "Bank, office, wholesale sales office or sample room",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 1,
+      "quote": "Bank, office, wholesale sales office or sample room;"
+    },
+    {
+      "text": "Barber and beauty shops",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 1,
+      "quote": "Barber and beauty shops;"
+    },
+    {
+      "text": "Bird and pet shops, retail",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 1,
+      "quote": "Bird and pet shops retail;"
+    },
+    {
+      "text": "Book or stationery store",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 1,
+      "quote": "Book or stationery store;"
+    },
+    {
+      "text": "Camera shop",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 1,
+      "quote": "Book or stationery store; Camera shop;"
+    },
+    {
+      "text": "Candy, cigars and tobaccos, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Candy, cigars and tobaccos, retail sales only;"
+    },
+    {
+      "text": "Caterer and wedding service, offices only",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Caterer and wedding service, offices only;"
+    },
+    {
+      "text": "Cleaning, dyeing and laundry pick-up station for receiving and delivery of articles to be cleaned",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Cleaning, dyeing and laundry pick-up station for receiving and deliver of"
+    },
+    {
+      "text": "Cleaning and pressing shops",
+      "note": "No more than 6,000 sq ft.",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Cleaning and pressing shops having an area of not more than 6,000 square"
+    },
+    {
+      "text": "Curtain cleaning shop",
+      "note": "No more than 6,000 sq ft.",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Curtain cleaning shop having an area of not more than 6,000 square feet;"
+    },
+    {
+      "text": "Department store, novelty or variety shop, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Department store, novelty or variety shop, retail sales only;"
+    },
+    {
+      "text": "Drug store, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Drug store, retail sales only;"
+    },
+    {
+      "text": "Florist, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Florist, retail sales only;"
+    },
+    {
+      "text": "Furniture store, retail only",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Furniture store, retail only;"
+    },
+    {
+      "text": "Gasoline service station",
+      "permission": "S",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Gasoline Service Station (subject to Special Use Permit approval)"
+    },
+    {
+      "text": "Grocery store, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Grocery store, retail sales only;"
+    },
+    {
+      "text": "Hardware, sporting goods, toys, paints, wallpaper, clothing, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Hardware, sporting goods, toys; paints, wallpaper, clothing, retail sales"
+    },
+    {
+      "text": "Health club",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Health club; Household and office"
+    },
+    {
+      "text": "Household and office furniture, furnishings and appliances, retail",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Household and office furniture, furnishings, and appliances, retail;"
+    },
+    {
+      "text": "Job printing",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Job printing; Jewelry, optical"
+    },
+    {
+      "text": "Jewelry, optical goods, photographic supplies, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Jewelry, optical goods, photographic supplies, retail sales only;"
+    },
+    {
+      "text": "Library, rental",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Library, rental; Massage and"
+    },
+    {
+      "text": "Massage and chiropractor office",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Massage and chiropractor office;"
+    },
+    {
+      "text": "Meat market, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Meat market, retail sales only;"
+    },
+    {
+      "text": "Medical and dental office",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Medical and dental office"
+    },
+    {
+      "text": "Office building",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Office building; Photographers"
+    },
+    {
+      "text": "Photographers or artists studio",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Photographers or artists studio;"
+    },
+    {
+      "text": "Parking lot without public garage or automobile facilities, for passenger cars and trucks of less than one ton capacity only",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Parking lot without public garage or automobile facilities for the parking"
+    },
+    {
+      "text": "Professional offices for architect, attorney, engineer and real estate",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Professional offices for architect, attorney, engineer and real estate;"
+    },
+    {
+      "text": "Piano and musical instruments, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Piano and musical instruments, retail sales only;"
+    },
+    {
+      "text": "Restaurant, with or without sale of alcohol for on-premise consumption",
+      "permission": "S",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Restaurants with or without sale of alcohol for on-premise consumption"
+    },
+    {
+      "text": "Retail store or shop for custom work or the making of articles to be sold for retail on the premises",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Retail store/shop for custom work or the making of articles to be sold for"
+    },
+    {
+      "text": "Seamstress, dressmaker or tailor",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Seamstress, dressmaker or tailor;"
+    },
+    {
+      "text": "Shoe repair shop, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Shoe repair show, retail sales only;"
+    },
+    {
+      "text": "Studios: dance, music, drama, health and reducing",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Studios, dance, music, drama, heath, reducing;"
+    },
+    {
+      "text": "Studio for the display and sale of glass, china, art objects, cloth and draperies",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Studio for the display and sale of glass, china, art objects, cloth and"
+    },
+    {
+      "text": "Taxi stand",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Taxi stand; Washateria,"
+    },
+    {
+      "text": "Washateria with automatic washing machines of the type customarily found in a home",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Washateria, equipped with automatic washing machines"
+    },
+    {
+      "text": "Wearing apparel, including clothing, shoes, hats, millinery and accessories",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Wearing apparel, including clothing, shoes, hats, millinery and"
+    },
+    {
+      "text": "Accessory buildings and uses customarily incident to the above uses",
+      "permission": "A",
+      "group": "Permitted uses",
+      "ordinance": "015-030",
+      "page": 2,
+      "quote": "Accessory building and uses customarily incident to the above uses"
+    }
+  ],
+  "dimensions": {},
+  "parking": [
+    {
+      "use": "Entire center",
+      "requirement": "1,950 spaces total, as shown on the site plan",
+      "ordinance": "015-030",
+      "page": 3,
+      "quote": "Revise the total required parking shown on the site plan to 1,950 spaces."
+    }
+  ],
+  "notes": [
+    "There shall be no southbound access to Marsh Lane from this site.",
+    "If the south side of the shopping center is concrete block or tilt-wall, it must be painted to match the brick on the front and sides.",
+    "Mechanical equipment must be screened by a parapet wall and must not be visible from any public street or residence.",
+    "All buildings must be recessed at least 5 ft below the grade elevation at the north right-of-way line of Beltway Drive.",
+    "Lighting on site must be on poles 30 ft tall or less. At the rear it must be on shielded wall-mounted fixtures or 20 ft poles that direct light away from residences.",
+    "Public parking lot surfaces must be 100% concrete or asphalt, with the City Engineer setting the asphalt depth and type, and interior landscaping must break the length of the parking bays.",
+    "No goods, articles or materials may be kept in the open or exposed to public view.",
+    "No trucks or trailers may be left parked on the site except in the loading dock wells.",
+    "No exterior kiosk uses or can banks are allowed.",
+    "Parking lot sweeping must be finished before midnight.",
+    "The throat of the western entrance should be at least 150 ft long.",
+    "The grocery store must follow the Kroger facade elevation in Appendix A of 015-030."
+  ],
+  "history": {
+    "093-018": "Replaced PD 092-048 with a PD for Addison Town Center retail on 42.5 acres",
+    "004-030": "Approved Bank One development plans at 3790 Belt Line Rd on 1.82 acres",
+    "006-016": "Approved Capital One Bank development plans at 3790 Belt Line Rd",
+    "011-010": "Added off-premises beer and wine sales by special use permit for Kroger at 3770 Belt Line",
+    "011-048": "Added a beverage container recycling facility by special use permit at 3770 Belt Line",
+    "015-030": "Revised the permitted uses, the Kroger facade and total parking to 1,950 spaces",
+    "020-054": "Rezoned 2.03 acres at 3820 Belt Line Rd (Frost Bank) out of the PD",
+    "023-48": "Rezoned 3790 Belt Line Rd (Chick-fil-A) out of the PD into a new PD with Local Retail standards"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "PD O23-48",
+  "ordinances": [
+    {
+      "id": "093-018",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1993/093-018%20-%201993.pdf",
+      "date": "1993-03-09",
+      "description": "Amend PD 092-048, 091-068 & 626 in order to add residential uses"
+    },
+    {
+      "id": "004-030",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2004/004-030%20-%202004.pdf",
+      "date": "2004-06-22",
+      "description": "Amend 093-018 to provide for development plans in an existing planned development district"
+    },
+    {
+      "id": "006-016",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2006/006-016.pdf",
+      "date": "2006-04-11",
+      "description": "Amend ORD 093-018 - to provide for development plans in an existing planned development district"
+    },
+    {
+      "id": "023-48",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2023/O23-48%20-%202023.pdf",
+      "date": "2023-10-10",
+      "description": "Rezoning property from PD (NO.093-018) to new PD with LR standards and granting SUP for a restaurant with dine-in and drive-through facilities."
+    }
+  ],
+  "name": "Chick-fil-A",
+  "base": "CL",
+  "legacyBase": "Local Retail (LR)",
+  "purpose": "",
+  "uses": [
+    {
+      "name": "Drive-through",
+      "permission": "S",
+      "note": "For a restaurant with dine-in and drive-through facilities.",
+      "ordinance": "023-48",
+      "page": 2,
+      "quote": "Special Use Permit for a restaurant with dine- in and drive-through"
+    }
+  ],
+  "dimensions": {},
+  "notes": [
+    "Before a certificate of occupancy, the property must be improved in accordance with the site plan, landscape plan, floor plan and facade plan in Exhibit B."
+  ],
+  "history": {
+    "093-018": "Replaced PD 092-048 with a PD for Addison Town Center retail on 42.5 acres",
+    "004-030": "Approved Bank One development plans for 3790 Belt Line Rd",
+    "006-016": "Approved Capital One Bank development plans for 3790 Belt Line Rd",
+    "023-48": "Rezoned the site out of PD 093-018 to a PD with Local Retail standards and a drive-through restaurant permit"
+  }
+}

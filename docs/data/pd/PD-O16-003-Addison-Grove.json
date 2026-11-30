@@ -1,0 +1,945 @@
+{
+  "id": "PD O16-003",
+  "ordinances": [
+    {
+      "id": "091-066",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1991/091-066%20-%201991.pdf",
+      "date": "1991-11-12",
+      "description": "Amend existing (Ord 446 and 459) PD to provide for additional uses and a new development plan."
+    },
+    {
+      "id": "094-079",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1994/094-079%20-%201994.pdf",
+      "date": "1994-11-29",
+      "description": "Amend SUP 091-066 (and ORD: 446, 459) to provide for additional use: BREWPUB"
+    },
+    {
+      "id": "000-024",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2000/000-024%20-%202000.pdf",
+      "date": "2000-06-13",
+      "description": "Amend ORD 091-066 - revised entry vestibule and changes to building floor plan"
+    },
+    {
+      "id": "016-003",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2016/O16-003%2001262016%20Addison%20Groves%20PD.pdf",
+      "date": "2016-01-26",
+      "description": "Case 1725-Z: Rezone from PD 091-066 to new PD for retail, restaurant, residential and office uses"
+    },
+    {
+      "id": "016-020",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2016/O16-020%20Addison%20Grove%20Block%20B%20Ordinance.pdf",
+      "date": "2016-05-24",
+      "description": "Case 1729-Z: Development Plan Approval for the development of 57 Townhomes"
+    },
+    {
+      "id": "017-033",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2017/O17-033%2012122017%20Development%20Plan%204150%20Belt%20Line%20.pdf",
+      "date": "2017-12-12",
+      "description": "Case 1767-Z: Development Plan Approval for multifamily development within PD O16-003"
+    },
+    {
+      "id": "022-21",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2022/O22-21%20-%202022.pdf",
+      "date": "2022-08-09",
+      "description": "Development plan for Block D of Addison Grove Addition for 54 townhome lots and one open space lot"
+    },
+    {
+      "id": "022-47",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2022/O22-47%20-%202022.pdf",
+      "date": "2022-11-08",
+      "description": "Amend PD district ordinance 016-003 to modify the existing land use regulations to allow an offsite parking lot, to serve 14951 midway road, as a permitted use on a 0.55 acre segment of land"
+    },
+    {
+      "id": "023-16",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2023/O23-16%20-%202023.pdf",
+      "date": "2023-03-14",
+      "description": "Approval of development plan for 34 townhome lots and one open space lot"
+    }
+  ],
+  "uses": [
+    {
+      "text": "Townhouse",
+      "group": "Residential",
+      "ordinance": "016-003",
+      "page": 9,
+      "quote": "Townhouse Condominium Multifamily"
+    },
+    {
+      "text": "Condominium",
+      "group": "Residential",
+      "ordinance": "016-003",
+      "page": 9,
+      "quote": "Condominium Multifamily (with a maximum"
+    },
+    {
+      "text": "Multifamily",
+      "group": "Residential",
+      "note": "Maximum 330 units.",
+      "ordinance": "016-003",
+      "page": 9,
+      "quote": "Multifamily (with a maximum of 330 units)"
+    },
+    {
+      "text": "Live/work",
+      "group": "Residential",
+      "note": "Maximum 25 units, labeled on the approved plans. Commercial use is limited to occupations such as accountants, architects, artisans, attorneys, consultants, engineers, hair stylists, insurance, real estate, travel agents and one-on-one instructors, and the same tenant must occupy both parts.",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Live/Work units shall be limited to a maximum of 25 units"
+    },
+    {
+      "text": "Home office",
+      "group": "Residential",
+      "note": "Up to 3 employees on the ground floor, none on other floors beyond the primary resident.",
+      "ordinance": "016-003",
+      "page": 12,
+      "quote": "means and includes office uses that are performed in a residential dwelling unit"
+    },
+    {
+      "text": "Antique shop",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Antique shop Art gallery"
+    },
+    {
+      "text": "Art gallery",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Art gallery ATM facilities"
+    },
+    {
+      "text": "ATM facilities",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "ATM facilities Bakery"
+    },
+    {
+      "text": "Bakery, retail sales only",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Bakery, retail sales only"
+    },
+    {
+      "text": "Bank without drive-thru",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Bank without drive-thru"
+    },
+    {
+      "text": "Barber and beauty shop",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Barber and beauty shop"
+    },
+    {
+      "text": "Bicycle sales and service",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Bicycle sales and service Book or stationery"
+    },
+    {
+      "text": "Book or stationery store",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Book or stationery store"
+    },
+    {
+      "text": "Business support services",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Business support services"
+    },
+    {
+      "text": "Camera shop",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Camera shop Candy, cigars"
+    },
+    {
+      "text": "Candy, cigars and tobaccos, retail sales only",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Candy, cigars and tobaccos, retail sales only"
+    },
+    {
+      "text": "Caterer and wedding service",
+      "group": "Retail",
+      "note": "Sales office only, no commercial kitchen.",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Caterer and wedding service (sales office only"
+    },
+    {
+      "text": "Cleaning, dyeing and laundry pick-up station",
+      "group": "Retail",
+      "note": "No cleaning, dyeing or laundering work on the premises.",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Cleaning, dyeing and laundry pick-up station for receiving and delivery"
+    },
+    {
+      "text": "Cleaning, dyeing and laundry pick-up station, with work done on the premises",
+      "permission": "S",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Cleaning, dyeing and laundry pick-up station, with cleaning, dyeing and/or"
+    },
+    {
+      "text": "Coffee shop",
+      "group": "Retail",
+      "note": "No seating on premises.",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Coffee shop (no seating on premises)"
+    },
+    {
+      "text": "Convenience store",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Convenience store Cosmetic and beauty"
+    },
+    {
+      "text": "Cosmetic and beauty supplies",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Cosmetic and beauty supplies"
+    },
+    {
+      "text": "Dance studios",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Dance studios Department store"
+    },
+    {
+      "text": "Department store",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Department store"
+    },
+    {
+      "text": "Dental clinic",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Dental Clinic"
+    },
+    {
+      "text": "Donut and pastry shop",
+      "group": "Retail",
+      "note": "No seating on premises.",
+      "ordinance": "016-003",
+      "page": 10,
+      "quote": "Donut and pastry shop (no seating on premises)"
+    },
+    {
+      "text": "Drug store, retail sales only",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Drug store, retail sales only"
+    },
+    {
+      "text": "Electrical goods and fixtures for consumer use",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Electrical goods and fixtures for consumer use"
+    },
+    {
+      "text": "Electronics store",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Electronics store Film developing"
+    },
+    {
+      "text": "Film developing and printing",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Film developing and printing"
+    },
+    {
+      "text": "Financial services",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Financial services Fix-it shops"
+    },
+    {
+      "text": "Fix-it shops, bicycle repair",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Fix-it shops, bicycle repair"
+    },
+    {
+      "text": "Florist, retail sales only",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Florist, retail sales only"
+    },
+    {
+      "text": "Furniture sales, repairs and upholstery",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Furniture sales, repairs and upholstery"
+    },
+    {
+      "text": "Gallery, for the display and sale of artworks",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Gallery, for the display and sale of artworks"
+    },
+    {
+      "text": "Grocery store, retail sales only",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Grocery store - retail sales only"
+    },
+    {
+      "text": "Hardware, sporting goods, toys, hobby, paints, wallpaper, clothing, retail sales only",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Hardware, sporting goods, toys, hobby, paints, wallpaper, clothing,"
+    },
+    {
+      "text": "Health club, private and public",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Health club - private and public"
+    },
+    {
+      "text": "Household and office furniture, furnishings and appliances, retail sales only",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Household and office furniture, furnishings and appliances, retail sales"
+    },
+    {
+      "text": "Jewelry, optical goods, photographic supplies, retail sales only",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Jewelry, optical goods, photographic supplies - retail sales only"
+    },
+    {
+      "text": "Leasing office",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Leasing office Magazine"
+    },
+    {
+      "text": "Magazine store",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Magazine store Meat market"
+    },
+    {
+      "text": "Meat market, retail sales only",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Meat market, retail sales only"
+    },
+    {
+      "text": "Medical and health related uses",
+      "permission": "S",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Medical and health related uses (upon the issuance of a special use permit)"
+    },
+    {
+      "text": "Message and chiropractic offices",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Message and chiropractic offices"
+    },
+    {
+      "text": "Movie DVD and VHS rental and sales",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Movie DVD and VHS rental and sales"
+    },
+    {
+      "text": "Nail salon",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Nail salon Optician and"
+    },
+    {
+      "text": "Optician and optical store",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Optician and optical store"
+    },
+    {
+      "text": "Pet and pet supplies",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Pet and pet supplies"
+    },
+    {
+      "text": "Pet grooming and pet boarding, including overnight pet boarding",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Pet grooming and pet boarding, including overnight pet boarding"
+    },
+    {
+      "text": "Photographer or artist studio",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Photographer or artist studio"
+    },
+    {
+      "text": "Pizza delivery shop",
+      "group": "Retail",
+      "note": "No seating on premises.",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Pizza delivery shop, no seating on premises"
+    },
+    {
+      "text": "Piano and musical instruments",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Piano and musical instruments"
+    },
+    {
+      "text": "Plumbing shop, without warehouse facilities",
+      "group": "Retail",
+      "note": "Storage is allowed for ordinary repairs, not for contracting materials.",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Plumbing shop, without warehouse facilities"
+    },
+    {
+      "text": "Printing, copy shop, and mail reception, retail sales only",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Printing, copy shop, and mail reception, retail sales only"
+    },
+    {
+      "text": "Professional offices for architect, attorney, engineer and real estate",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Professional offices for architect, attorney, engineer and real estate"
+    },
+    {
+      "text": "Public garage, parking, no repairs",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Public garage, parking, no repairs"
+    },
+    {
+      "text": "Public safety facilities",
+      "permission": "S",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Public safety facilities (upon the issuance of a special use permit)"
+    },
+    {
+      "text": "Restaurant",
+      "permission": "S",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Restaurant (upon the issuance of a special use permit)"
+    },
+    {
+      "text": "Sale of alcohol for on-premises consumption in conjunction with a restaurant",
+      "permission": "S",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Sale of alcohol for on-premises consumption in conjunction with a"
+    },
+    {
+      "text": "Sale of beer and wine for off-premises consumption in conjunction with a convenience or grocery store",
+      "permission": "S",
+      "group": "Retail",
+      "note": "Not a store for which beer and wine sales are the primary source of revenue.",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Sale of beer and wine for off-premises consumption in conjunction with a"
+    },
+    {
+      "text": "Seamstress, dressmaker, or tailor",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Seamstress, dressmaker, or tailor"
+    },
+    {
+      "text": "Shoe repair shop, retail sales only",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Shoe repair shop, retail sales only"
+    },
+    {
+      "text": "Studio for the display and sale of glass, china, art objects, cloth and draperies",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Studio for the display and sale of glass, china, art objects, cloth and"
+    },
+    {
+      "text": "Studios, dance, music, drama, martial arts",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 11,
+      "quote": "Studios, dance, music, drama, martial arts"
+    },
+    {
+      "text": "Tailors",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 12,
+      "quote": "Tailors Telephone stores"
+    },
+    {
+      "text": "Telephone stores",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 12,
+      "quote": "Telephone stores Title companies"
+    },
+    {
+      "text": "Title companies",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 12,
+      "quote": "Title companies Transit facilities"
+    },
+    {
+      "text": "Transit facilities",
+      "permission": "S",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 12,
+      "quote": "Transit facilities (upon the issuance of a special use permit)"
+    },
+    {
+      "text": "Travel services",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 12,
+      "quote": "Travel services Wearing apparel"
+    },
+    {
+      "text": "Wearing apparel, including clothing, shoes, hats, millinery and accessories",
+      "group": "Retail",
+      "ordinance": "016-003",
+      "page": 12,
+      "quote": "Wearing apparel, including clothing, shoes, hats, millinery and accessories"
+    },
+    {
+      "text": "Office",
+      "group": "Office and other",
+      "ordinance": "016-003",
+      "page": 12,
+      "quote": "(4). Office. (Defined under article XXX"
+    },
+    {
+      "text": "Civic",
+      "group": "Office and other",
+      "ordinance": "016-003",
+      "page": 12,
+      "quote": "(6). Civic. (Defined under article XXX"
+    },
+    {
+      "text": "Mixed use (with residential)",
+      "group": "Office and other",
+      "note": "Retail is allowed only as part of this use, and free-standing retail is prohibited.",
+      "ordinance": "016-003",
+      "page": 12,
+      "quote": "Mixed use (with residential). (Defined under article XXX"
+    },
+    {
+      "text": "Mixed use (with nonresidential)",
+      "group": "Office and other",
+      "ordinance": "016-003",
+      "page": 12,
+      "quote": "Mixed use (with nonresidential). (Defined under article XXX"
+    },
+    {
+      "text": "Community, social, hobby or laundry facilities for residents",
+      "permission": "A",
+      "group": "Accessory uses",
+      "ordinance": "016-003",
+      "page": 12,
+      "quote": "Community, social, hobby, or laundry facilities for use by occupants"
+    },
+    {
+      "text": "Recreation space and facilities",
+      "permission": "A",
+      "group": "Accessory uses",
+      "ordinance": "016-003",
+      "page": 12,
+      "quote": "(2). Recreation space and facilities."
+    },
+    {
+      "text": "Parking and parking structures",
+      "permission": "A",
+      "group": "Accessory uses",
+      "ordinance": "016-003",
+      "page": 12,
+      "quote": "(3). Parking and parking structures."
+    },
+    {
+      "text": "Other uses customarily incidental and subordinate to permitted and special uses",
+      "permission": "A",
+      "group": "Accessory uses",
+      "ordinance": "016-003",
+      "page": 12,
+      "quote": "Other uses customarily incidental and subordinate to permitted uses"
+    },
+    {
+      "text": "Off-site parking lot",
+      "group": "Off-site parking",
+      "note": "Only on the 0.55 acres at 18 Runyon Road, and only for uses at 14951 Midway Road.",
+      "ordinance": "022-47",
+      "page": 1,
+      "quote": "to provide for offsite parking lot as a permitted use"
+    }
+  ],
+  "pdUsesOnly": true,
+  "family": "mixed",
+  "name": "Addison Grove",
+  "purpose": "",
+  "base": null,
+  "dimensions": {
+    "heightMin": {
+      "value": 23,
+      "note": "23 ft or 2 stories.",
+      "ordinance": "016-003",
+      "page": 13,
+      "quote": "23 feet/2 stories"
+    },
+    "heightMax": {
+      "value": {
+        "Single-family": 60,
+        "Multifamily": 85,
+        "Parking structure": 85,
+        "Detached non-residential": 60
+      },
+      "partNotes": {
+        "Parking structure": "May not exceed the height of the multifamily structures."
+      },
+      "ordinance": "016-003",
+      "page": 13,
+      "quote": "Single-Family maximum height to midpoint of roof = 60"
+    },
+    "sideSetbackMin": {
+      "value": "none",
+      "ordinance": "016-003",
+      "page": 13,
+      "quote": "Side Yard Setback"
+    },
+    "rearSetbackMin": {
+      "value": "none",
+      "ordinance": "016-003",
+      "page": 13,
+      "quote": "Rear Yard Setback"
+    },
+    "unitSizeMin": {
+      "value": {
+        "Efficiency": 450,
+        "One-bedroom": 600,
+        "Two-bedroom": 850,
+        "Three-bedroom": 1000,
+        "Townhouse": 1350,
+        "Live/work": 2000
+      },
+      "ordinance": "016-003",
+      "page": 14,
+      "quote": "Efficiency = 450 SF"
+    },
+    "floorAreaMax": {
+      "value": 30000,
+      "note": "Non-residential floor area, except live/work units.",
+      "ordinance": "016-003",
+      "page": 14,
+      "quote": "With the exception of Live/Work units, maximum ="
+    },
+    "lotCoverageMax": {
+      "value": 95,
+      "note": "Above-grade parking structures count; a porch or arcade fronting a public street does not.",
+      "ordinance": "016-003",
+      "page": 14,
+      "quote": "Maximum Lot Coverage"
+    },
+    "masonryAllWallsMin": {
+      "value": 80,
+      "note": "Townhouses and live/work units, on all exterior walls.",
+      "ordinance": "016-003",
+      "page": 16,
+      "quote": "at least 80 percent of the exterior"
+    },
+    "masonryMin": {
+      "value": 80,
+      "note": "All other buildings, on walls fronting or visible from public streets or public open space.",
+      "ordinance": "016-003",
+      "page": 16,
+      "quote": "For all other buildings (including above grade parking structures) at least 80"
+    }
+  },
+  "parking": [
+    {
+      "use": "General retail",
+      "requirement": "3.3 per 1,000 sq ft gross floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 300,
+          "unit": "sq ft gross floor area"
+        }
+      ],
+      "ordinance": "016-003",
+      "page": 15,
+      "quote": "General retail. (1/300 s.f.) One space per each 300 square feet of gross floor"
+    },
+    {
+      "use": "Furniture store",
+      "requirement": "1 per 1,000 sq ft gross floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 1000,
+          "unit": "sq ft gross floor area"
+        }
+      ],
+      "ordinance": "016-003",
+      "page": 15,
+      "quote": "Furniture store. (1/1,000 s.f.) One space per each 1,000 square feet of gross"
+    },
+    {
+      "use": "Medical or dental clinics",
+      "requirement": "3.3 per 1,000 sq ft gross floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 300,
+          "unit": "sq ft gross floor area"
+        }
+      ],
+      "ordinance": "016-003",
+      "page": 16,
+      "quote": "Medical or dental clinics. (1/300 s.f.) One space per each 300 square feet of"
+    },
+    {
+      "use": "Bank or savings and loans",
+      "requirement": "3.3 per 1,000 sq ft gross floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 300,
+          "unit": "sq ft gross floor area"
+        }
+      ],
+      "ordinance": "016-003",
+      "page": 16,
+      "quote": "Bank or savings and loans. (1/300 s.f.) One space per each 300 square feet of"
+    },
+    {
+      "use": "Office",
+      "requirement": "3.3 per 1,000 sq ft gross floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 300,
+          "unit": "sq ft gross floor area"
+        }
+      ],
+      "ordinance": "016-003",
+      "page": 16,
+      "quote": "Office. (1/300 s.f.) One space per each 300 square feet of gross floor area."
+    },
+    {
+      "use": "Office, 50,000 sq ft or more",
+      "requirement": "2.5 per 1,000 sq ft gross leaseable area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 400,
+          "unit": "sq ft gross leaseable area"
+        }
+      ],
+      "ordinance": "016-003",
+      "page": 16,
+      "quote": "more: (1/400 s.f.). One space per 400 square feet of gross leaseable area."
+    },
+    {
+      "use": "Health club or studio",
+      "requirement": "10 per 1,000 sq ft gross floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 100,
+          "unit": "sq ft gross floor area"
+        }
+      ],
+      "ordinance": "016-003",
+      "page": 16,
+      "quote": "(1/100 s.f.) One space per each 100 square feet of gross floor area."
+    },
+    {
+      "use": "Townhome and live/work",
+      "requirement": "2 per unit, tandem allowed",
+      "rates": [
+        {
+          "spaces": 2,
+          "per": 1,
+          "unit": "unit"
+        }
+      ],
+      "ordinance": "016-003",
+      "page": 16,
+      "quote": "Two (2) spaces/unit. Spaces may be"
+    },
+    {
+      "use": "Multifamily apartments",
+      "requirement": "1 per bedroom",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 1,
+          "unit": "bedroom"
+        }
+      ],
+      "ordinance": "016-003",
+      "page": 16,
+      "quote": "One (1) space/ bedroom."
+    },
+    {
+      "use": "Restaurant",
+      "requirement": "10 per 1,000 sq ft gross floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 100,
+          "unit": "sq ft gross floor area"
+        }
+      ],
+      "ordinance": "016-003",
+      "page": 16,
+      "quote": "Restaurant. (1/100 s.f.) One space per each 100 square feet of gross floor area."
+    }
+  ],
+  "notes": [
+    {
+      "heading": "Whole district",
+      "items": [
+        "Runyon Road between the western property line and Belt Line Road must be upgraded to Town standards and become public right of way.",
+        "Townhouses and live/work units in Block A must keep habitable space at or below 45 DNL, as certified by an acoustical engineer on the plans and again after construction.",
+        "The sanitary sewer line shall be increased to a minimum 10\" line. This includes approximately an additional 230 linear feet of line than is being proposed in the applicant's wastewater study.",
+        "The driveway to 4180 Belt Line Road must be rebuilt to align with the parking structure exit, with any needed work on that property paid by the applicant.",
+        "A short wrought iron or decorative fence or wall must mark the front yards of the townhomes facing Beltway from the public green space.",
+        "At least 25 live/work or townhome units must be under construction before a building permit for the multifamily units or the garage.",
+        "The street on the east side must have retractable bollards at Beltway for public safety access only, and traffic calming devices.",
+        "The multifamily building and parking garage must be LEED certified. Units must have no linoleum or Formica, energy efficient appliances and granite, stone or better countertops.",
+        "Courtyards on the concept plan must have water features, landscaping and art features.",
+        "Buildings fronting each other must be at least 30 ft apart, and the perimeter setback is 10 ft.",
+        "Street build-to lines are as shown on the concept plan and cross sections, and no more than 30 percent of a street frontage may vary from the line.",
+        "A building taller than three stories may be set back above the third floor by up to 10 ft behind the face of the first three floors.",
+        "Buildings on axis with a terminating street or at a street intersection are landmark buildings and need an accentuated entry and unique articulation."
+      ]
+    },
+    {
+      "heading": "Open space and parking",
+      "items": [
+        "The applicant must dedicate public open space at 2 acres per 1,000 residents, then 1.5 acres per 1,000 after 2,250 residents, at 1.5 residents per unit, with at least 1.5 acres.",
+        "The whole property counts as one lot for parking and open space, but each phase must have enough parking for itself.",
+        "Garage ramps may not show on facades facing or visible from streets, steel parking garages and guard cables are prohibited, and an exposed garage may be at most 200 ft long along a street.",
+        "Bicycle parking is required for multifamily and commercial uses."
+      ]
+    },
+    {
+      "heading": "Exterior and landscaping",
+      "items": [
+        "Masonry includes brick, stone, cultured stone, glazing and plate glass, and split face concrete block. A parking structure may use other cladding if the City finds it compatible.",
+        "No more than 15% of each street-facing wall may use accent materials such as metal paneling, tile or fiber cement siding.",
+        "Up to 40% of the cladding on walls that do not front or show to public areas may be stucco or fiber cement on buildings other than townhouses and live/work units.",
+        "Cladding (not glass) uses at most three materials, and aluminum siding, fiberboard or Masonite siding, wood roof shingles and unfinished concrete block are prohibited as primary cladding.",
+        "Wood roof shingles and composite shingles with less than a 50-year life are prohibited as roofing.",
+        "Balcony and patio railings and fences must be wrought iron, steel or glass, and wood fences and chain-link are prohibited.",
+        "Where retail is on the ground floor, at least 70% of the street-facing wall (except live/work) must be clear or tinted, non-reflective glass.",
+        "Dominant building colors must be muted. Black and stark white are allowed only as accents, and fluorescent colors are prohibited.",
+        "Street trees must be at least 4 caliper inches, about 35 ft on center, in a continuous 5 ft wide by 3 ft deep soil trench with root barriers.",
+        "Street lamps go between the trees, with at least 2 foot-candles in pedestrian areas.",
+        "Residential ground floor frontages must be landscaped and irrigated between the sidewalk and the building, and private open space must be landscaped and irrigated.",
+        "Surface parking lots must be screened from adjacent streets, and masonry or landscape screening is required from properties to the west."
+      ]
+    },
+    {
+      "heading": "Block C (34 townhome lots)",
+      "items": [
+        "A replat and air rights easements must be approved and filed before any Block C or Block D building permit.",
+        "The public parks in Blocks B, C and D must be completed and accepted before any Block C building permit."
+      ]
+    },
+    {
+      "heading": "Block D (54 townhome lots)",
+      "items": [
+        "An 8 inch waterline must connect the Magnolia Street and Beltway Drive lines before any Block D building permit.",
+        "The public park in Block A must be completed and accepted before any Block D building permit."
+      ]
+    },
+    {
+      "heading": "18 Runyon Road off-site parking lot",
+      "items": [
+        "No vehicular connection may go to Belt Line Road, Runyon Road or Beltway Drive.",
+        "Expanding the lot needs a development plan, a 3 ft landscape planting strip along Runyon Road and an 8 ft masonry screening wall at the Lot 18X-1 and 18X-2 boundary, built and maintained by the owner."
+      ]
+    }
+  ],
+  "history": {
+    "091-066": "Amended the Sam's Club PD for additional uses and a new development plan",
+    "094-079": "Added a brewpub use",
+    "000-024": "Revised the entry vestibule and building floor plan",
+    "016-003": "Created the PD for retail, restaurant, residential and office uses on 17.4 acres",
+    "016-020": "Approved the Block B townhome plan with public access through the Beltway greenspace",
+    "017-033": "Approved the multifamily development plan",
+    "022-21": "Approved the Block D plan: 54 townhome lots and one open space lot",
+    "022-47": "Allowed an off-site parking lot at 18 Runyon Road serving 14951 Midway Road",
+    "023-16": "Approved the Block C plan: 34 townhome lots and one open space lot"
+  }
+}
