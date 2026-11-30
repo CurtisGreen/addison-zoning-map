@@ -6,14 +6,10 @@ Last checked against the Town GIS: 2026-11-23.
 
 ## Ordinances with no PDF on the Town GIS
 
-| Ordinance | PD         | Where it is cited                                                                         | Town GIS |
-| --------- | ---------- | ----------------------------------------------------------------------------------------- | -------- |
-| O24-022   | PD O26-007 | O26-007 lists it as zoning replaced by Addison Junction                                   | No row   |
-| O24-023   | PD O26-007 | O26-007 lists it as zoning replaced by Addison Junction                                   | No row   |
-| O24-024   | PD O26-007 | O26-007 lists it as zoning replaced by Addison Junction                                   | No row   |
-| 024-35    | PD O26-001 | O26-001 recitals: the original 8.02-acre PD (2024-07-23, Case 1911-Z)                     | No row   |
-| O20-08    | PD 23-03   | Zoning layer chain (ZONE_HIST); amended by 023-03                                         | No row   |
-| O20-053   | PD 23-39   | Zoning layer chain; 023-39 amends and restates it in full, so only its history is missing | No row   |
+| Ordinance | PD       | Where it is cited                                                                         | Town GIS |
+| --------- | -------- | ----------------------------------------------------------------------------------------- | -------- |
+| O20-08    | PD 23-03 | Zoning layer chain (ZONE_HIST); amended by 023-03                                         | No row   |
+| O20-053   | PD 23-39 | Zoning layer chain; 023-39 amends and restates it in full, so only its history is missing | No row   |
 
 ## Other documents to find
 
@@ -50,6 +46,13 @@ Probably old-style numbers or typos in the town data. Check what each one is.
 
 | Ordinance | PD         | Source                                                                                             |
 | --------- | ---------- | -------------------------------------------------------------------------------------------------- |
+| O24-022   | PD O26-007 | Municode (downloaded by hand); permalink in the PD file                                            |
+| O24-023   | PD O26-007 | Municode (downloaded by hand); permalink in the PD file                                            |
+| O24-024   | PD O26-007 | Municode (downloaded by hand); permalink in the PD file                                            |
+| O24-027   | PD 23-39   | Municode (downloaded by hand); permalink in the PD file                                            |
+| O24-028   | PD 007-034 | Municode (downloaded by hand); permalink in the PD file                                            |
+| O24-032   | PD 22-03   | Municode (downloaded by hand); permalink in the PD file                                            |
+| O24-035   | PD O26-001 | Municode (downloaded by hand); permalink in the PD file                                            |
 | O25-025   | PD O25-025 | Municode (downloaded by hand); permalink in the PD file                                            |
 | O25-026   | PD O26-001 | Municode (downloaded by hand); permalink in the PD file                                            |
 | O26-001   | PD O26-001 | Municode (downloaded by hand); permalink in the PD file                                            |

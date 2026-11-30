@@ -2,6 +2,12 @@
   "id": "PD O26-001",
   "ordinances": [
     {
+      "id": "024-035",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/8a4c993c8b2e9/pdf",
+      "date": "2024-07-23",
+      "description": "Rezone 8.02 acres at the southwest corner of Midway Road and Beltway Drive from PD to a new PD: 166 multifamily units, 26 townhome lots, 16 rental townhomes, retail and restaurants"
+    },
+    {
       "id": "025-026",
       "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/8a1a2d6a28767/pdf",
       "date": "2025-10-14",
@@ -538,6 +544,7 @@
     }
   ],
   "history": {
+    "024-035": "Rezoned to a new PD for 166 multifamily units, townhomes, retail and restaurants",
     "025-026": "Restated the original PD with 166 multifamily units, townhomes, retail and restaurants",
     "026-001": "Restated PD O25-026: 182 multifamily units, townhomes, retail and restaurant uses"
   }

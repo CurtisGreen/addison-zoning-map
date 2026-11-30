@@ -16,28 +16,41 @@
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2023/O23-39%20-%202023.pdf",
       "date": "2023-09-12",
       "description": "Restating NO. O20-53 to allow multifamilly residential use witin a 5-story commercial building"
+    },
+    {
+      "id": "024-027",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/8a26b2832808a/pdf",
+      "date": "2024-05-28",
+      "description": "Amend and restate PD O23-39 for 0.57 acres at 4900 Arapaho Road: amended permitted uses and landscape plans to allow indoor automobile storage within a 5-story commercial building"
     }
   ],
   "uses": [
     {
       "name": "Dwelling, multifamily",
       "permission": "none",
-      "ordinance": "023-39",
+      "ordinance": "024-027",
       "page": 2,
       "quote": "All other residential uses, including residential subdistricts, are prohibited"
     },
     {
       "name": "Dwelling, live/work",
       "permission": "none",
-      "ordinance": "023-39",
+      "ordinance": "024-027",
       "page": 2,
       "quote": "All other residential uses, including residential subdistricts, are prohibited"
     },
     {
       "text": "One residential dwelling unit on the fifth floor, for one family",
-      "ordinance": "023-39",
+      "ordinance": "024-027",
       "page": 2,
       "quote": "only one residential dwelling unit that is designed and constructed for occupancy by one family"
+    },
+    {
+      "text": "Indoor automobile storage",
+      "note": "Second floor only, up to 8,854 sq ft.",
+      "ordinance": "024-027",
+      "page": 2,
+      "quote": "The additional use of indoor automobile storage is allowed on the second floor"
     }
   ],
   "dimensions": {},
@@ -92,12 +105,14 @@
     "Development must follow the site plan, landscape plan, floor plan and building elevations in Exhibit B.",
     "No residential use is allowed within the 65 LDN airport noise contour.",
     "Along Edwin Lewis Drive, the building must be at least 3 ft from the edge of the sidewalk.",
-    "The second floor must be built so it can later become a parking garage, and the parking lift to the second floor must meet the Fire Code.",
-    "The site plan shows a 78 ft building (to the mechanical screening), 5 stories, 40% lot coverage, and 44 parking spaces required with 45 provided: 23 in the garage, 18 on the surface and 5 on the street."
+    "The second floor must be built so it can later become a parking garage or indoor vehicle storage, and the parking lift to it must meet the Building and Fire Code.",
+    "Indoor automobile storage must be fully screened and inside the building, and outdoor storage is not allowed.",
+    "The site plan shows a 78 ft building, 5 stories, 40% lot coverage, and 44 parking spaces required with 45 provided. 23 in the garage, 18 on the surface, and 5 on the street."
   ],
   "history": {
     "004-048": "Rezoned 2.8 acres at 4960 Arapaho from C-1 to a PD with restaurant permits",
-    "023-39": "Restated PD 020-53 to allow one fifth-floor dwelling in a 5-story commercial building"
+    "023-39": "Restated PD 020-53 to allow one fifth-floor dwelling in a 5-story commercial building",
+    "024-027": "Restated the PD to allow indoor automobile storage on the second floor"
   },
   "curtisNotes": "This PD also used the transit center's 10% minimum parking reduction (provided: 45 space, required: 49 - 5 = 44), I'm unsure if it's now non-coforming or if the 10% reduction stays with the PD."
 }

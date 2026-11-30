@@ -101,6 +101,12 @@
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2021/O21-045%20-%202021.pdf",
       "date": "2021-12-14",
       "description": "Amending planned development (PD) district ordinance 007-034 (as amended) to approve a revised concept plan and provide for approval of a development plan and waivers to the development standards, including but not limited to, street build-to lines, exte"
+    },
+    {
+      "id": "024-028",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/8a26b4e8497ed/pdf",
+      "date": "2024-05-28",
+      "description": "Amend PD O07-034 to approve a revised concept plan for a multifamily development of 1,144 dwelling units and associated amenity space on 15.2 acres at the terminus of Ponte Avenue, south of Vitruvian Park and west of Bella Lane"
     }
   ],
   "uses": [
@@ -1070,6 +1076,7 @@
     "016-019": "Development plan for apartments and an amenity center on 5.2 acres, with waivers for smaller 1-bedroom units, less masonry, and four materials",
     "018-041": "Development plan for apartments on 6.9 acres, with a waiver for four building materials",
     "021-045": "Revised concept plan and development plan for 85 apartments on 5.1 acres, with waivers for build-to line, materials, and colors",
-    "016-018": "Development plan for a retail center on 11.5 acres, with a waiver for 6 building materials on Building B"
+    "016-018": "Development plan for a retail center on 11.5 acres, with a waiver for 6 building materials on Building B",
+    "024-028": "Revised concept plan: 1,144 multifamily units redistributed across Blocks 301, 302 and 303 on 15.2 acres"
   }
 }

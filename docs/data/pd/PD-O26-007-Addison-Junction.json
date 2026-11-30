@@ -35,6 +35,24 @@
       "description": "Approval of development plan for multifamily residential building with retail/restaurant uses and streetscape improvements."
     },
     {
+      "id": "024-022",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/8a26a2ddb7b8f/pdf",
+      "date": "2024-04-23",
+      "description": "Amend and restate PD O23-08 for 13.7 acres at Addison Road and Festival Way: transit-oriented mixed-use concept plan and standards"
+    },
+    {
+      "id": "024-023",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/8a26a751e8c50/pdf",
+      "date": "2024-04-23",
+      "description": "Amend and restate the PD for Lots 1A, 2 and 5X, Addison Circle Station Phase I: office building, parking structure and streetscape"
+    },
+    {
+      "id": "024-024",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/8a26ab323a035/pdf",
+      "date": "2024-04-23",
+      "description": "Amend and restate the PD for Lot 4, Addison Circle Station Phase I: multifamily building with ground floor retail and restaurant"
+    },
+    {
       "id": "026-007",
       "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/8d2fc8993f793/pdf",
       "date": "2026-02-10",
@@ -79,6 +97,9 @@
     "Solid waste and recycling should be shared where feasible, and dumpsters and compactors may not stand free on the site."
   ],
   "history": {
+    "024-022": "Restated the PD for a transit-oriented mixed-use concept plan on 13.7 acres",
+    "024-023": "Approved an office building, parking structure and streetscape on Lots 1A, 2 and 5X",
+    "024-024": "Approved a multifamily tower with ground floor retail and restaurant on Lot 4",
     "026-007": "Rezoned Commercial General land and four earlier PDs to a new transit-oriented mixed-use PD on an M-4 base"
   }
 }

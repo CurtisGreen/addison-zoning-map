@@ -1,0 +1,60 @@
+{
+  "id": "PD 22-03",
+  "ordinances": [
+    {
+      "id": "077-385",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1978/385%20-%201978.pdf",
+      "date": "1978-05-09",
+      "description": "Change zoning from Commercial (C) and Apartment (A) to Local Retail (LR)"
+    },
+    {
+      "id": "019-022",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2019/O19-022%20-%202019.pdf",
+      "date": "2019-06-11",
+      "description": "Creating planned development district 019-22 based on local retail (LR) district regulations with modified development standards"
+    },
+    {
+      "id": "022-03",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2022/O22-03%20-%202022.pdf",
+      "date": "2022-01-11",
+      "description": "Amend PD (O19-022) , Providing for medical office as a permitted use."
+    },
+    {
+      "id": "024-032",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/8a4c912598df6/pdf",
+      "date": "2024-06-25",
+      "description": "Amend and restate PD 022-3 for 10.88 acres at the southeast corner of Belt Line Road and Montfort Drive, adopting amended development plans (Prestonwood Place)"
+    }
+  ],
+  "name": "Prestonwood Place",
+  "base": "CL",
+  "legacyBase": "Local Retail (LR)",
+  "purpose": "",
+  "uses": [],
+  "dimensions": {},
+  "parking": [
+    {
+      "use": "All uses in the center",
+      "requirement": "5 per 1,000 sq ft",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 200,
+          "unit": "sq ft"
+        }
+      ],
+      "ordinance": "024-032",
+      "page": 2,
+      "quote": "All parking in the center shall be set at a mixed-use development ratio of one"
+    }
+  ],
+  "notes": [
+    "Medical office uses must provide non-emergency services only and be open no more than 18 hours a day."
+  ],
+  "history": {
+    "077-385": "Rezoned Commercial and Apartment land to Local Retail (LR)",
+    "019-022": "Created a PD on Local Retail standards with parking at 1 space per 200 sq ft",
+    "022-03": "Added medical office providing non-emergency services as a permitted use",
+    "024-032": "Added covered parking and screened dumpsters to the development plan"
+  }
+}
