@@ -74,7 +74,7 @@
       "quote": "less than 3 spaces per unit"
     }
   ],
-  "notes": [
+  "otherRequirements": [
     "A lotting plan is part of the Detailed Development Plan; no lot dimensions or unit sizes are set.",
     "Setbacks are guides: 20 ft from the curb to the face of a garage and 10 ft from the curb to the face of other buildings.",
     "Minimum distance between adjacent buildings: 8 ft with no windows, 10 ft with windows on one wall, 20 ft with windows on both walls.",

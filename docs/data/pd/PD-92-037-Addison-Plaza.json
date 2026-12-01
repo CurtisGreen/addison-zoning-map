@@ -556,7 +556,7 @@
     "uses": "Uses listed are for the whole PD. The Triangle Bowl and Remington Addison Plaza tracts differ (see other requirements).",
     "parking": "The Remington Addison Plaza tract (the retail strip) follows the UDC instead."
   },
-  "notes": [
+  "otherRequirements": [
     {
       "heading": "Site details",
       "items": [

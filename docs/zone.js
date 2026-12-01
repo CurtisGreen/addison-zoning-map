@@ -254,7 +254,7 @@ function renderParking(zoneData, rules, base) {
 
 /** A PD's general conditions from the ordinance, one per line */
 function renderNotes(zoneData) {
-  const items = zoneData.pdData?.notes || [];
+  const items = zoneData.pdData?.otherRequirements || [];
   if (!items.length) return "";
   const line = (item) =>
     typeof item === "string"

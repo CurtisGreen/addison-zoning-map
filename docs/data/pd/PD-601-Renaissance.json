@@ -180,7 +180,7 @@
   "sectionNotes": {
     "parking": "Net floor area is gross floor area less air shafts, elevator shafts, stairwells, mechanical rooms, electrical and telephone rooms, and storage rooms. Retail and restaurant ratios do not apply to facilities inside a hotel, and a hotel needs no spaces for malls, atriums, patios, lobbies, circulation areas, incidental retail, bars or restaurants."
   },
-  "notes": [
+  "otherRequirements": [
     "Structures below ground, steps, walks, driveways, parking areas, curbing, planters, walls, fences and hedges up to 4 ft high, landscaping, guardhouses and exterior lighting are exempt from the setbacks.",
     "All building sides must be faced with face brick, stone, concrete, aluminum, glass or similar quality face materials.",
     "Wood frame construction of exterior walls is prohibited.",
