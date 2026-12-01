@@ -67,4 +67,4 @@ Do not commit or push.
 
 ## Shell notes
 
-Keep Python out of bash heredocs when it contains backticks or apostrophes; write it to a file in `tmp/` and run it, or use the Edit tool. Use `chr()` for non-ASCII characters in one-line commands.
+Keep Python out of bash heredocs when it contains backticks or apostrophes; write it to a file in `tmp/` and run it, or use the Edit tool. Use `chr()` for non-ASCII characters in one-line commands. When writing JSON, geojson or other repo files from Python, open them with `newline="\n"` so they stay LF on Windows, and tell each fork the same.
