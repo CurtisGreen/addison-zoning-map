@@ -1173,13 +1173,25 @@
   },
   "PD 626": {
     "kind": "pd",
-    "name": "",
-    "base": null,
-    "done": false,
-    "file": "PD-626.json",
+    "name": "Exxon",
+    "base": "CL",
+    "done": true,
+    "file": "PD-626-Exxon.json",
     "acres": 4.1,
     "mainOrdinance": "080-626",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "S",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Max height 2.5–12 stories"
+    }
   },
   "PD 91-066": {
     "kind": "pd",

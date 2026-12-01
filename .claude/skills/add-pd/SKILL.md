@@ -31,7 +31,6 @@ python scripts/gis_api.py                                                       
 - `ZCODE_TOT` is the polygon's ordinance chain but is cut off at 36 characters. `ZONE_HIST` is the full chain only where the town filled it in (PD 23-03 does; most PDs have blank, `*` or free text). Fetch both. If either names an ordinance that `zones.json` lacks for the PD, tell the user and look it up with `ordinances`. Ids are zero-padded or prefixed with `O` ('096-003', 'O26-022'): search with `LIKE '%23-03%'`.
 - An ordinance in `ZONE_HIST` with no `ordinances` row has no PDF on the town map (for example `O20-08`). Say so in the report and add it to `missing-ordinances.md`; do not guess a URL.
 - A row with no `HYPERLINK` or `DESCRIPTIO` is new and unpublished. Do not add it to the chain.
-- Individual restaurant or alcohol SUP ordinances at an address are per-tenant permits, not PD changes. Mention them in a note only when the PD lists that use as a special use.
 
 ## 2. Fetch
 
@@ -41,7 +40,7 @@ python scripts/pd.py fetch "PD 461"
 
 It downloads each ordinance in the PD's chain to `pdfs/<id>/`, writes page text to `pdfs/<id>/<ordinance>/pNNN.txt` (OCR for scanned pages, marked `[OCR]`), into the ignored `pdfs/` folder. It never writes under `docs/data`; add the rules to the PD's file in `docs/data/pd/` yourself. If an ordinance has no URL, tell the user; do not search the web for it unless they ask. Add every ordinance or attachment you need but cannot get (no PDF, an exhibit missing from the PDF, a document the ordinance relies on) to `missing-ordinances.md`, with the PD and where it is cited; move it to "Found" when the user supplies it.
 
-After the chain it lists the town-map ordinances whose point lies inside the PD's polygon but that the chain lacks. The zoning layer's chain is often incomplete, and these points are the only link to the land. Read each one and decide whether it belongs: an amendment or a site plan for the PD does, and so does an earlier or later ordinance that sets the PD's uses or standards; a per-tenant permit does not (see the SUP rule above). Add the ones that belong to the PD's `ordinances` in `zones.json` (id, url, date and description from `gis_api.py ordinances`) and read them with the rest; if the PD is made of several separate ordinances for different lots, say so in the report. Tell the user which you added and which you left out, and why.
+After the chain it lists the town-map ordinances whose point lies inside the PD's polygon but that the chain lacks. The zoning layer's chain is often incomplete, and these points are the only link to the land. Open and read every one before deciding, because a title or file name can hide an amendment (011-062, titled a beer and wine permit, restates PD 626's use list). One belongs if it amends or restates the PD, is a site plan for it, or sets its uses or standards; a permit for a single tenant (restaurant, alcohol, gasoline station) does not. Add the ones that belong to the PD's `ordinances` (id, url, date and description from `gis_api.py ordinances`) and read them with the rest; if the PD is made of separate ordinances for different lots, say so. Tell the user which you added and which you skipped, and why.
 
 ## 3. Read
 
