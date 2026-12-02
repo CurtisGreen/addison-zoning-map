@@ -1,0 +1,168 @@
+{
+  "id": "PD 83-039",
+  "ordinances": [
+    {
+      "id": "083-039",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1983/083-039%20-%201983.pdf",
+      "date": "1983-06-14",
+      "description": "Final approval in an existing PD to add and existing motel and provide additional restaurant space"
+    },
+    {
+      "id": "022-08",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2022/O22-08%20-%202022.pdf",
+      "date": "2022-03-08",
+      "description": "Amend by rezoning from Planned Development (PD) District to a new Planned Development (PD) District to allow a townhome development comprised of 31 townhome lots and associated open space and common area lots."
+    },
+    {
+      "id": "022-39",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2022/O22-39%20-%202022.pdf",
+      "date": "2022-10-11",
+      "description": "Rezoning a 1.804-acre property to allow a townhome development comprised of 31 townhome lots and associated public open space and common area lots."
+    }
+  ],
+  "name": "Addison Reserve Townhomes",
+  "family": "residential",
+  "base": null,
+  "purpose": "",
+  "pdUsesOnly": true,
+  "uses": [
+    {
+      "text": "Single-family residence, detached",
+      "group": "Permitted uses",
+      "ordinance": "022-08",
+      "page": 7,
+      "quote": "Single-Family Residence Detached."
+    },
+    {
+      "text": "Townhome",
+      "group": "Permitted uses",
+      "ordinance": "022-08",
+      "page": 7,
+      "quote": "B. Townhome."
+    },
+    {
+      "text": "Community, social, and recreation facilities customary to single-family residential development",
+      "permission": "A",
+      "group": "Accessory uses",
+      "note": "Home occupations are allowed if they employ no one outside the residence, change no structure and add no parking demand.",
+      "ordinance": "022-08",
+      "page": 7,
+      "quote": "Accessory uses encompassing community, social, and recreation facilities customary"
+    }
+  ],
+  "dimensions": {
+    "lotAreaMin": {
+      "value": "none",
+      "ordinance": "022-08",
+      "page": 7,
+      "quote": "Minimum Lot Area: None."
+    },
+    "lotWidthMin": {
+      "value": 20,
+      "ordinance": "022-08",
+      "page": 7,
+      "quote": "Minimum Lot Width: 20 feet."
+    },
+    "lotDepthMin": {
+      "value": "none",
+      "ordinance": "022-08",
+      "page": 7,
+      "quote": "Minimum Lot Depth: None."
+    },
+    "frontSetbackMin": {
+      "value": {
+        "Lots fronting Beltway Drive": 5,
+        "Lots facing public open space": 10,
+        "All other lots": "none"
+      },
+      "partNotes": {
+        "Lots facing public open space": "Also 65 ft from the western subdivision boundary."
+      },
+      "ordinance": "022-08",
+      "page": 7,
+      "quote": "Lots facing public open space: 10 feet / 65 feet from western subdivision"
+    },
+    "sideSetbackMin": {
+      "value": {
+        "Lots fronting Beltway Drive": 5,
+        "All other lots": "none"
+      },
+      "ordinance": "022-08",
+      "page": 7,
+      "quote": "B. Side Yard:"
+    },
+    "rearSetbackMin": {
+      "value": "none",
+      "ordinance": "022-08",
+      "page": 7,
+      "quote": "C. Rear Yard: None."
+    },
+    "heightMax": {
+      "value": 45,
+      "ordinance": "022-08",
+      "page": 7,
+      "quote": "Maximum Building Height: 3 stories / 45 feet from grade to peak."
+    },
+    "heightMaxStories": {
+      "value": 3,
+      "ordinance": "022-08",
+      "page": 7,
+      "quote": "Maximum Building Height: 3 stories / 45 feet from grade to peak."
+    },
+    "lotCoverageMax": {
+      "value": 100,
+      "ordinance": "022-08",
+      "page": 7,
+      "quote": "Maximum Lot Coverage: 100 percent."
+    },
+    "unitSizeMin": {
+      "value": 1400,
+      "ordinance": "022-08",
+      "page": 7,
+      "quote": "Minimum Floor Area Per Dwelling Unit: 1,400 square feet."
+    }
+  },
+  "parking": [
+    {
+      "use": "Dwelling unit, enclosed",
+      "requirement": "2 enclosed spaces per dwelling unit",
+      "rates": [
+        {
+          "spaces": 2,
+          "per": 1,
+          "unit": "dwelling unit"
+        }
+      ],
+      "ordinance": "022-08",
+      "page": 7,
+      "quote": "2 enclosed spaces per dwelling unit and 0.5 surface"
+    },
+    {
+      "use": "Dwelling unit, surface",
+      "requirement": "0.5 surface spaces per dwelling unit",
+      "rates": [
+        {
+          "spaces": 0.5,
+          "per": 1,
+          "unit": "dwelling unit"
+        }
+      ],
+      "ordinance": "022-08",
+      "page": 7,
+      "quote": "2 enclosed spaces per dwelling unit and 0.5 surface"
+    }
+  ],
+  "otherRequirements": [
+    "No more than 31 dwelling units.",
+    "Landscape at least 20 percent of the gross site area.",
+    "Plant at least 9 canopy trees, and one tree per dwelling unit.",
+    "Private yard fences: 4 ft high at most, no more than 50 percent opaque, ornamental iron.",
+    "Mount mechanical equipment on the roof and screen it from all rights-of-way.",
+    "Temporary perimeter fence and access gates must be removed within 10 years of the first final plat filing, unless the Town agrees to an alternative."
+  ],
+  "history": {
+    "083-039": "Added 60 motel rooms and two restaurants (9,300 sq ft) to the Ordinance 477 site plan",
+    "022-08": "Replaced motel PD with townhome PD: 31 units, 3 stories and 45 ft, 2.5 parking per unit",
+    "022-39": "Approved the development plan for 31 townhome lots"
+  }
+}

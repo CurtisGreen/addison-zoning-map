@@ -694,13 +694,26 @@
   },
   "PD 83-039": {
     "kind": "pd",
-    "name": "",
+    "name": "Addison Reserve Townhomes",
     "base": null,
-    "done": false,
-    "file": "PD-83-039.json",
+    "done": true,
+    "family": "residential",
+    "file": "PD-83-039-Addison-Reserve-Townhomes.json",
     "acres": 1.8,
     "mainOrdinance": "083-039",
-    "placeTypes": ["Urban Village", "Residential Living"]
+    "placeTypes": ["Urban Village", "Residential Living"],
+    "popup": {
+      "residential": "1 unit",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Max height 45 ft, Front varies"
+    }
   },
   "PD O20-47": {
     "kind": "pd",
@@ -1208,13 +1221,26 @@
   },
   "PD 91-066": {
     "kind": "pd",
-    "name": "",
+    "name": "Nate's Seafood",
     "base": null,
-    "done": false,
-    "file": "PD-91-066.json",
+    "family": "commercial",
+    "done": true,
+    "file": "PD-91-066-Nate-s-Seafood.json",
     "acres": 4.1,
     "mainOrdinance": "091-066",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "S",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Max height 35 ft"
+    }
   },
   "PD 658": {
     "kind": "pd",

@@ -28,7 +28,7 @@ python scripts/gis_api.py                                                       
 ```
 
 - `ZCODE_TOT` is the polygon's ordinance chain but is cut off at 36 characters. `ZONE_HIST` is the full chain only where the town filled it in (PD 23-03 does; most PDs have blank, `*` or free text). Fetch both. If either names an ordinance that `zones.json` lacks for the PD, tell the user and look it up with `ordinances`. Ids are zero-padded or prefixed with `O` ('096-003', 'O26-022'): search with `LIKE '%23-03%'`.
-- An ordinance in `ZONE_HIST` with no `ordinances` row has no PDF on the town map (for example `O20-08`). Say so in the report and add it to `missing-ordinances.md`; do not guess a URL.
+- An ordinance in `ZONE_HIST` or cited by another ordinance with no `ordinances` row (for example `O20-08`, or 446, which 091-066 amends) may still have a PDF on the town server, because the layer is incomplete. Search the layer by id, description and link first. As a last resort, guess the URL: `https://gis.addisontx.gov/GIS_Documents/Ordinances/<year>/<number> - <year>.pdf`, with the spaces as `%20` (`1978/446%20-%201978.pdf`). Use the bare number for old ordinances (446, not 078-446) and the full id for newer ones (`O22-48`); take the year from the ordinance's date or its id prefix (`078` is 1978). Test each guess with `curl -sI` and a 200 status, and try both id spellings. If a guess works, download it into `pdfs/<id>/`, check that its number and date match, and tell the user the URL came from a guess and not from the town map. If none work, say so in the report and add it to `missing-ordinances.md`. Never guess a year or number that no document cites.
 - A row with no `HYPERLINK` or `DESCRIPTIO` is new and unpublished. Do not add it to the chain.
 
 ## 2. Fetch
