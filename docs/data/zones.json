@@ -1172,13 +1172,26 @@
   },
   "PD 496": {
     "kind": "pd",
-    "name": "",
+    "name": "Town Hall Square",
     "base": null,
-    "done": false,
-    "file": "PD-496.json",
+    "done": true,
+    "file": "PD-496-Town-Hall-Square.json",
     "acres": 4.9,
     "mainOrdinance": "079-496",
-    "placeTypes": ["Urban Village", "Residential Living"]
+    "placeTypes": ["Urban Village", "Residential Living"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Max height 25–35 ft"
+    }
   },
   "PD 85-026": {
     "kind": "pd",

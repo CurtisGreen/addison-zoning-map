@@ -1,0 +1,401 @@
+{
+  "id": "PD 496",
+  "name": "Town Hall Square",
+  "family": "commercial",
+  "base": null,
+  "purpose": "",
+  "pdUsesOnly": true,
+  "ordinances": [
+    {
+      "id": "079-496",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1979/496%20-%201979.pdf",
+      "date": "1979-04-24",
+      "description": "Change zoning from Residential (R-1) to Planned Development (PD)"
+    }
+  ],
+  "uses": [
+    {
+      "text": "Antique shop",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "Antique shop; 2. Aquarium"
+    },
+    {
+      "text": "Aquarium",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "2. Aquarium; 3. Art"
+    },
+    {
+      "text": "Art gallery",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "3. Art gallery; 4. Bakery"
+    },
+    {
+      "text": "Bakery, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "Bakery, retail sales only;"
+    },
+    {
+      "text": "Bank, office wholesale sales office or sample room, barber or beauty shops",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "Bank, office wholesale sales office or sample room"
+    },
+    {
+      "text": "Bird and pet shops, retail",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "Bird and pet shops, retail;"
+    },
+    {
+      "text": "Book or stationery store",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "Book or stationery store;"
+    },
+    {
+      "text": "Cafeteria",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "8. Cafeteria;"
+    },
+    {
+      "text": "Camera shop",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "9. Camera shop;"
+    },
+    {
+      "text": "Candy, cigars and tobaccos, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "Candy, cigars and tobaccos, retail sales only"
+    },
+    {
+      "text": "Caterer and wedding service",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "Caterer and wedding service;"
+    },
+    {
+      "text": "Cleaning, dyeing and laundry pick-up station",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "Cleaning, dyeing and laundry pick-up station for"
+    },
+    {
+      "text": "Cleaning and pressing shops (6,000 sq ft maximum)",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "Cleaning and pressing shops having an area of not"
+    },
+    {
+      "text": "Curtain cleaning shop (6,000 sq ft maximum)",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "Curtain cleaning shop having an area of not more"
+    },
+    {
+      "text": "Department store, novelty or variety shop, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "Department store, novelty or variety shop, retail"
+    },
+    {
+      "text": "Drug store, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "Drug store, retail sales only;"
+    },
+    {
+      "text": "Florist, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "Florist, retail sales only;"
+    },
+    {
+      "text": "Furniture store, retail only",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "Furniture store, retail only;"
+    },
+    {
+      "text": "Grocery store, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "Grocery store, retail sales only;"
+    },
+    {
+      "text": "Hardware, sporting goods, toys, paints, wall paper, clothing, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "Hardware, sporting goods, toys, paints, wall paper,"
+    },
+    {
+      "text": "Household and office furniture, furnishings and appliances, retail",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "Household and office furniture, furnishings and appliances"
+    },
+    {
+      "text": "Job printing",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "Job printing;"
+    },
+    {
+      "text": "Jewelry, optical goods, photographic supplies, retail sales only (6,000 sq ft maximum)",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 2,
+      "quote": "Jewelry, optical goods, photographic supplies, retail sales"
+    },
+    {
+      "text": "Letter and mimeograph shop",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "Letter and mimeograph shop;"
+    },
+    {
+      "text": "Library, retail",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "Library, retail;"
+    },
+    {
+      "text": "Moving picture theater",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "Moving picture theater;"
+    },
+    {
+      "text": "Nursery, retail sale of plants and trees",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "Nursery, retail sale of plants and trees;"
+    },
+    {
+      "text": "Office building",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "Office building;"
+    },
+    {
+      "text": "Photographers or artists studio",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "Photographers or artists studio;"
+    },
+    {
+      "text": "Parking lot without public garage (passenger cars and trucks under 1 ton)",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "Parking lot without public garage or automobile facilities"
+    },
+    {
+      "text": "Professional offices for architect, attorney, engineer and real estate",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "Professional offices for architect, attorney, engineer"
+    },
+    {
+      "text": "Public garage, parking, no repairs",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "Public garage, parking, no repairs;"
+    },
+    {
+      "text": "Piano and musical instruments, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "Piano and musical instruments, retail sales only;"
+    },
+    {
+      "text": "Restaurant without curb or drive-in service",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "Restaurant without curb or dirve-in service"
+    },
+    {
+      "text": "Retail store or shop for custom work or the making of articles sold at retail on the premises",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "Retail store or shop for custom work or the making of"
+    },
+    {
+      "text": "Seamstress, dressmaker or tailor",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "Seamstress, dressmaker or tailor;"
+    },
+    {
+      "text": "Shoe repair shop, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "Shoe repair shop, retail sales only"
+    },
+    {
+      "text": "Studio for the display and sale of glass, china, art objects, cloth and draperies",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "Studio for the display and sale of glass, china, art objects"
+    },
+    {
+      "text": "Taxi stand",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "39. Taxi stand;"
+    },
+    {
+      "text": "Wearing apparel, including clothing, shoes, hats, millinery and accessories",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "Wearing apparel, including clothing, shoes, hats, millinery"
+    },
+    {
+      "text": "Accessory buildings and uses customarily incident to the above uses",
+      "permission": "A",
+      "group": "Permitted uses",
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "Accessory buildings and uses customarily incident to the"
+    }
+  ],
+  "dimensions": {
+    "heightMax": {
+      "value": {
+        "Within 100 ft of a residential area": 25,
+        "All other buildings": 35
+      },
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "No building shall exceed two stories or thirty-five (35)"
+    },
+    "heightMaxStories": {
+      "value": {
+        "Within 100 ft of a residential area": 1,
+        "All other buildings": 2
+      },
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "No building shall exceed two stories or thirty-five (35)"
+    },
+    "masonryAllWallsMin": {
+      "value": 80,
+      "ordinance": "079-496",
+      "page": 4,
+      "quote": "At least eighty percent (80%) of the exterior walls of"
+    }
+  },
+  "parking": [
+    {
+      "use": "General retail",
+      "requirement": "5 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 200,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "All general retail businesses shall provide off-street"
+    },
+    {
+      "use": "Food and refreshments sold and consumed on the premises",
+      "requirement": "10 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 100,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "sumption on the premises of food and refreshments"
+    },
+    {
+      "use": "Motion picture theaters",
+      "requirement": "1 per 4 seats",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 4,
+          "unit": "seats"
+        }
+      ],
+      "basis": "maximum occupancy load",
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "at a ratio of one space for each four (4) seats based"
+    },
+    {
+      "use": "All other businesses",
+      "requirement": "3.3 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 300,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "079-496",
+      "page": 3,
+      "quote": "each three hundred (300) feet of floor area"
+    }
+  ],
+  "otherRequirements": [
+    "Front and side walls must be brick or stone veneer, tilt wall or stucco; wood-frame exterior walls are prohibited, but wood veneer is allowed.",
+    "Refuse and refuse containers must be screened from public streets by a solid fence or wall at least 6 feet high.",
+    "Mechanical equipment must be screened so it does not disturb occupants of adjoining buildings or residences.",
+    "Lighting is required along all driveways, emergency access easements and parking areas.",
+    "Accessory uses may not allow goods or materials to be kept in the open or exposed to public view."
+  ],
+  "history": {
+    "079-496": "Rezones R-1 land to Planned Development for retail and office uses, with height and parking rules"
+  }
+}

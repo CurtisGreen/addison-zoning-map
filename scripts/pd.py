@@ -1,17 +1,24 @@
 """Helper for adding one Planned Development (PD). Used by the add-pd skill.
 
-  python scripts/pd.py fetch "PD 461"   download ordinances and extract page text (OCR if scanned) into pdfs/; also lists
-                                        town-map ordinance points inside the PD that are not in its chain
+  python scripts/pd.py fetch "PD 461"   download ordinances, extract page text (OCR if scanned) and 300 dpi page images
+                                        into pdfs/; also reads the town-map ordinances inside the PD that are not in its chain
+  python scripts/pd.py view "PD 461" 078-461 3 70 35
+                                        300 dpi crops around the numbers 70 and 35 on page 3, to read digits by eye
   python scripts/pd.py check "PD 461"   validate docs/data/pd/<id>.json and say what zones.json should hold
+  python scripts/pd.py apply "PD 461"   after a clean check: update the PD's zones.json entry, rename its file, add its
+                                        popup, set the footer date and run Prettier
 
 Needs pdftotext, pdftoppm (poppler) and tesseract, checked on startup. Stdlib only otherwise.
 """
+import datetime
 import difflib
 import json
 import re
 import shutil
 import subprocess
 import sys
+import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -88,6 +95,15 @@ def has_split_acreage(text):
     return bool(SPLIT_ACREAGE.search(text)) and not re.search(r"\d\.\d+\s+acres?\b", text, re.IGNORECASE)
 
 
+def page_image(pdf, number, folder):
+    """300 dpi image of one page, kept next to its text: the resolution the skill requires to read digits by eye."""
+    image = folder / f"p{number:03d}.png"
+    if not image.exists():
+        run("pdftoppm", "-r", "300", "-gray", "-png", "-singlefile", "-f", str(number), "-l", str(number),
+            str(pdf), str(image.with_suffix("")))
+    return image
+
+
 def page_texts(pdf):
     """Text of each page, cached in pdfs/<pd>/<ordinance>/pNNN.txt. Pages with no text layer, or a garbled one,
     are OCR'd.
@@ -105,11 +121,7 @@ def page_texts(pdf):
             text = run("pdftotext", "-enc", "UTF-8", "-layout", "-f", str(number), "-l", str(number), str(pdf), "-")
             garbled = sum(text.count(character) for character in GARBLED_CHARACTERS) >= GARBLED_THRESHOLD
             if len(text.strip()) < 40 or garbled or has_split_acreage(text):  # scanned page, or a poor text layer
-                image = folder / f"p{number:03d}"
-                run("pdftoppm", "-r", "300", "-gray", "-png", "-singlefile", "-f", str(number), "-l", str(number),
-                    str(pdf), str(image))
-                text = "[OCR]\n" + run("tesseract", f"{image}.png", "-")
-                Path(f"{image}.png").unlink(missing_ok=True)
+                text = "[OCR]\n" + run("tesseract", str(page_image(pdf, number, folder)), "-")
             write_text(text_file, text)
         text = read_text(text_file)
         texts.append(text)
@@ -200,6 +212,23 @@ def ordinances_on_map(pd_id, ordinances):
     return found
 
 
+def download(url, pdf):
+    """Save a town PDF and return the url that worked, or None. The town map's year folder is sometimes off by one,
+    so a 404 is retried with the year one later and one earlier."""
+    year = re.search(r"/Ordinances/(\d{4})/", url)
+    neighbours = [url.replace(year[1], str(int(year[1]) + step)) for step in (1, -1)] if year else []
+    for candidate in [url] + neighbours:
+        request = urllib.request.Request(urllib.parse.quote(candidate, safe=":/,%"), headers={"User-Agent": "Mozilla/5.0"})
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                pdf.write_bytes(response.read())
+            return candidate
+        except urllib.error.HTTPError as error:
+            if error.code != 404:
+                raise
+    return None
+
+
 def fetch(pd_id, pd):
     pd_file = DATA / "pd" / pd["file"]
     ordinances = read_json(pd_file)["ordinances"]
@@ -212,10 +241,15 @@ def fetch(pd_id, pd):
             if not ordinance.get("url"):
                 print(f"  {ordinance['id']}: NO URL - add one in the PD file or find it on agendas.addisontx.gov")
                 continue
-            request = urllib.request.Request(ordinance["url"], headers={"User-Agent": "Mozilla/5.0"})
-            with urllib.request.urlopen(request, timeout=60) as response:
-                pdf.write_bytes(response.read())
+            working_url = download(ordinance["url"], pdf)
+            if not working_url:
+                print(f"  {ordinance['id']}: NOT FOUND at {ordinance['url']} or in the neighbouring year folders")
+                continue
+            if working_url != ordinance["url"]:
+                print(f"  {ordinance['id']}: the town link is dead; the PDF is at {working_url} - put that url in the PD file")
         texts, ocr_pages, text_folder = page_texts(pdf)
+        for number in range(1, len(texts) + 1):
+            page_image(pdf, number, text_folder)
         ocr_note = f"  OCR pages {ocr_pages}" if ocr_pages else ""
         flagged = flag_numbers(pdf, texts, text_folder)
         ocr_note += f"  {flagged} numbers to check (numbers.txt)" if flagged else ""
@@ -225,8 +259,21 @@ def fetch(pd_id, pd):
     extra = ordinances_on_map(pd_id, ordinances)
     if extra:
         print("\nOrdinances the town map places inside this PD that are not in its chain (read them; some may be per-tenant permits):")
+        main_id = pd["mainOrdinance"]
+        names = {main_id, main_id.split("-")[-1].lstrip("0")}  # "078-459" and "459"
+        names_this_pd = re.compile(r"\b(?:" + "|".join(re.escape(name) for name in names if len(name) >= 3) + r")\b")
         for row in extra:
-            print(f"  {row['ORD_ID'].strip()}  {(row['DESCRIPTIO'] or '').strip()[:110]}  [{(row['ADDRESS'] or '').strip()}]  {row['HYPERLINK'] or 'no link'}")
+            ordinance_id, link = row["ORD_ID"].strip(), row["HYPERLINK"]
+            print(f"  {ordinance_id}  {(row['DESCRIPTIO'] or '').strip()[:110]}  [{(row['ADDRESS'] or '').strip()}]  {link or 'no link'}")
+            pdf = folder / f"{ordinance_id}.pdf"
+            if link and not pdf.exists() and not download(link, pdf):
+                print("     not downloadable: open the link by hand")
+                continue
+            text = " ".join(run("pdftotext", "-layout", str(pdf), "-").split()) if pdf.exists() else ""
+            section = re.search(r"SECTION\s*1\b.{0,300}", text, re.IGNORECASE)
+            print(f"     Section 1: {section[0] if section else text[:300] or '(no text layer: open the PDF)'}")
+            if names_this_pd.search(text):
+                print(f"     NAMES THIS PD ({main_id}): read it, it may amend the PD")
     print(f"\nData file {pd_file.relative_to(ROOT)}: add the rules to it from the schema in the add-pd skill. Nothing under docs/data was changed.")
 
 
@@ -280,6 +327,13 @@ def check(pd_id, pd):
         if pdf.exists():
             pages_by_ordinance[ordinance_id] = page_texts(pdf)[0]
     errors, warnings = [], []
+    flagged_numbers = set()  # (ordinance, page, number) that the text layer and OCR read differently
+    for ordinance_id in pages_by_ordinance:
+        report = PDFS / file_slug(pd_id) / ordinance_id / "numbers.txt"
+        for line in read_text(report).splitlines() if report.exists() else []:
+            match = re.match(r"p(\d+)\s+(\S+)\s+read by", line)
+            if match:
+                flagged_numbers.add((ordinance_id, int(match[1]), match[2]))
 
     def check_evidence(label, entry):
         """Every value needs an ordinance, a page in it, and a quote found on that page."""
@@ -296,7 +350,16 @@ def check(pd_id, pd):
         if len(normalize(quote)) < MIN_QUOTE_LENGTH:
             return errors.append(f"{label}: quote too short ({quote!r}); use at least {MIN_QUOTE_LENGTH} characters")
         if not quote_on_page(quote, pages[page - 1]):
-            errors.append(f"{label}: quote not found on {ordinance_id} p.{page}: {quote[:80]!r}")
+            page_text, quote_text = normalize(pages[page - 1]), normalize(quote)
+            match = difflib.SequenceMatcher(None, page_text, quote_text, autojunk=False).find_longest_match(
+                0, len(page_text), 0, len(quote_text))
+            nearest = page_text[max(0, match.a - match.b): match.a - match.b + len(quote_text) + 20]
+            return errors.append(f"{label}: quote not found on {ordinance_id} p.{page}: {quote[:80]!r}\n"
+                                 f"       the page text nearest to it reads: {nearest!r}")
+        for number in NUMBER.findall(quote):
+            if (ordinance_id, page, number) in flagged_numbers:
+                warnings.append(f"VERIFY {label}: {number} on {ordinance_id} p.{page} is read differently by the text layer "
+                                f"and OCR; look at it with pd.py view")
 
     purpose = pd_data.get("purpose", "")
     if purpose:
@@ -369,28 +432,70 @@ def check(pd_id, pd):
     if pd_data.get("family") not in families | {None}:
         print(f"ERROR family must be one of {sorted(families)}")
         sys.exit(1)
+    for key, value in zone_updates(pd, pd_data).items():
+        print(f"UPDATE zones.json entry for {pd_id}: set {key} to {value!r} (now {pd.get(key)!r})")
+    print(f"OK - {pd_id} has no errors. Nothing under docs/data was changed; `apply` makes the updates above.")
+
+
+def zone_updates(pd, pd_data):
+    """The zones.json fields that change now that the PD's file is filled in."""
     wanted = {"done": True, "name": pd_data.get("name", ""), "base": pd_data.get("base")}
     if pd_data.get("family"):
         wanted["family"] = pd_data["family"]
-    expected_file = pd_file_name(pd_id, pd_data.get("name"))
-    if pd_data.get("name") and pd["file"] != expected_file:
-        wanted["file"] = expected_file
-    for key, value in wanted.items():
-        if pd.get(key) != value:
-            print(f"UPDATE zones.json entry for {pd_id}: set {key} to {value!r} (now {pd.get(key)!r})")
-    if "file" in wanted and pd["file"] != wanted["file"]:
-        print(f"RENAME docs/data/pd/{pd['file']} to docs/data/pd/{wanted['file']} (use git mv)")
-    print(f"OK - {pd_id} has no errors. Nothing under docs/data was changed.")
+    if pd_data.get("name"):
+        wanted["file"] = pd_file_name(pd_data["id"], pd_data["name"])
+    return {key: value for key, value in wanted.items() if pd.get(key) != value}
+
+
+def apply(pd_id, pd, zones):
+    """Do what `check` lists: update the zones.json entry, rename the PD's file to match its name, add its popup,
+    set the footer date and format. Running /add-pd is the user's permission for exactly these edits."""
+    check(pd_id, pd)  # stops on any error
+    updates = zone_updates(pd, read_json(DATA / "pd" / pd["file"]))
+    if "file" in updates:
+        (DATA / "pd" / pd["file"]).rename(DATA / "pd" / updates["file"])
+    pd.update(updates)
+    write_text(DATA / "zones.json", json.dumps(zones, indent=2, ensure_ascii=False) + "\n")
+    index = ROOT / "docs" / "index.html"
+    write_text(index, re.sub(r"Data as of \d{4}-\d{2}-\d{2}", f"Data as of {datetime.date.today()}", read_text(index)))
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "build_popups.py")], check=True)
+    npm = shutil.which("npm")
+    if npm:
+        subprocess.run([npm, "run", "format"], cwd=ROOT, check=True, capture_output=True)
+    print(f"Applied: {updates or 'zones.json already up to date'}. Popup added, footer date set"
+          f"{'' if npm else '; npm not found, run `npm run format` yourself'}.")
+
+
+def view(pd_id, ordinance_id, page, numbers):
+    """Print the path of the page's 300 dpi image and of a crop around each place where OCR finds one of the numbers."""
+    pdf = PDFS / file_slug(pd_id) / f"{ordinance_id}.pdf"
+    folder = pdf.with_suffix("")
+    image = page_image(pdf, page, folder)
+    print(image)
+    words = [row.split("\t") for row in run("tesseract", str(image), "-", "tsv").splitlines()[1:]]
+    for number in numbers:
+        hits = [w for w in words if len(w) == 12 and number in w[11]]
+        for count, word in enumerate(hits, 1):
+            left, top = int(word[6]), int(word[7])
+            crop = folder / f"p{page:03d}-{number}-{count}.png"
+            run("pdftoppm", "-r", "300", "-gray", "-png", "-singlefile", "-f", str(page), "-l", str(page),
+                "-x", str(max(0, left - 500)), "-y", str(max(0, top - 100)), "-W", "1100", "-H", "250",
+                str(pdf), str(crop.with_suffix("")))
+            print(f"{number}: {crop}")
+        if not hits:
+            print(f"{number}: OCR does not find it on this page; read the full image")
 
 
 def main():
     if hasattr(sys.stdout, "reconfigure"):  # Windows consoles default to a legacy code page
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-    if len(sys.argv) != 3 or sys.argv[1] not in ("fetch", "check"):
+    if len(sys.argv) < 3:
+        sys.exit(__doc__)
+    command, pd_id, *view_arguments = sys.argv[1:]
+    if not ((command in ("fetch", "check", "apply") and not view_arguments) or (command == "view" and len(view_arguments) >= 3)):
         sys.exit(__doc__)
     for tool in REQUIRED_TOOLS:  # checked first: a missing tool would otherwise fail partway through
         require(tool)
-    command, pd_id = sys.argv[1], sys.argv[2]
     zones = read_json(DATA / "zones.json")
     pd = zones.get(pd_id)
     if not pd or pd["kind"] != "pd":
@@ -399,6 +504,11 @@ def main():
         sys.exit(f"{pd_id!r} is not a PD in zones.json. Close matches: {close or 'none'}")
     if command == "fetch":
         fetch(pd_id, pd)
+    elif command == "view":
+        ordinance_id, page, *numbers = view_arguments
+        view(pd_id, ordinance_id, int(page), numbers)
+    elif command == "apply":
+        apply(pd_id, pd, zones)
     else:
         check(pd_id, pd)
 

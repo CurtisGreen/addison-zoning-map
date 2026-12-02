@@ -37,23 +37,23 @@ python scripts/gis_api.py                                                       
 python scripts/pd.py fetch "PD 461"
 ```
 
-It downloads each ordinance in the PD's chain to `pdfs/<id>/`, writes page text to `pdfs/<id>/<ordinance>/pNNN.txt` (OCR for scanned pages, marked `[OCR]`), into the ignored `pdfs/` folder. If an ordinance has no URL, tell the user; do not search the web for it unless they ask. Add every ordinance or attachment you need but cannot get (no PDF, an exhibit missing from the PDF, a document the ordinance relies on) to `missing-ordinances.md`, with the PD and where it is cited; move it to "Found" when the user supplies it.
+It downloads each ordinance in the PD's chain to `pdfs/<id>/`, writes page text to `pdfs/<id>/<ordinance>/pNNN.txt` (OCR for scanned pages, marked `[OCR]`), into the ignored `pdfs/` folder. A dead town link is retried one year either side; when that works, `fetch` prints the working URL, so put it in the PD file. If an ordinance has no URL, tell the user; do not search the web for it unless they ask. Add every ordinance or attachment you need but cannot get (no PDF, an exhibit missing from the PDF, a document the ordinance relies on) to `missing-ordinances.md`, with the PD and where it is cited; move it to "Found" when the user supplies it.
 
-After the chain it lists the town-map ordinances whose point lies inside the PD's polygon but that the chain lacks. The zoning layer's chain is often incomplete, and these points are the only link to the land. Open and read every one before deciding, because a title or file name can hide an amendment (011-062, titled a beer and wine permit, restates PD 626's use list). One belongs if it amends or restates the PD, is a site plan for it, or sets its uses or standards; a permit for a single tenant (restaurant, alcohol, gasoline station) does not. Add the ones that belong to the PD's `ordinances` (id, url, date and description from `gis_api.py ordinances`) and read them with the rest; if the PD is made of separate ordinances for different lots, say so. Tell the user which you added and which you skipped, and why.
+After the chain it lists the town-map ordinances whose point lies inside the PD's polygon but that the chain lacks. The zoning layer's chain is often incomplete, and these points are the only link to the land. `fetch` downloads each one, prints its Section 1, and flags `NAMES THIS PD` when its text cites the PD's ordinance; read every flagged one in full. Open and read every one before deciding, because a title or file name can hide an amendment (011-062, titled a beer and wine permit, restates PD 626's use list). One belongs if it amends or restates the PD, is a site plan for it, or sets its uses or standards; a permit for a single tenant (restaurant, alcohol, gasoline station) does not. Add the ones that belong to the PD's `ordinances` (id, url, date and description from `gis_api.py ordinances`) and read them with the rest; if the PD is made of separate ordinances for different lots, say so. Tell the user which you added and which you skipped, and why.
 
 ## 3. Read
 
 - Read every ordinance, oldest first. A later ordinance amends earlier ones; the latest wording wins.
 - Some ordinances in the chain are the zoning before the PD existed (for example, an old apartment rezoning). Ignore their standards.
 - Read the page text files. OCR drops lines silently (tables, page bottoms) and misreads digits, so for every page you take a value from, compare the text with the PDF page itself (Read tool on the PDF with `pages`).
-- Verify every number you take. `fetch` reads each page's numbers three ways (text layer, OCR at 200 and 300 dpi) and lists the ones that differ in `pdfs/<id>/<ordinance>/numbers.txt`. View each listed number, and every number you put in the PD file, on the page image at 300 dpi. 1/7/2, 0/O, 3/8 and 5/6 are easy to confuse. If you cannot read a number with certainty, leave it out and list it in the report under "Numbers to check" (ordinance, page, each reading). Never call a number clear from the text alone.
+- Verify every number you take. `fetch` reads each page's numbers three ways (text layer, OCR at 200 and 300 dpi) and lists the ones that differ in `pdfs/<id>/<ordinance>/numbers.txt`. View each listed number, and every number you put in the PD file, at 300 dpi: `fetch` saves each page as `pNNN.png` (Read it), and `pd.py view "PD 461" <ordinance> <page> <number>...` crops around each number. Do not render pages at any other resolution. State in the report which numbers you viewed this way. 1/7/2, 0/O, 3/8 and 5/6 are easy to confuse. If you cannot read a number with certainty, leave it out and list it in the report under "Numbers to check" (ordinance, page, each reading). Never call a number clear from the text alone.
 - Exhibits (site plans, development standards tables) are often at the end. Read them.
 
 ## 4. Fill in the PD's file in `docs/data/pd/`
 
 Every PD already has a file named in the `file` field of its `zones.json` entry (such as `PD-461-Midway-Meadows.json`). Keep its `id` and `ordinances` and add the rest below. The file is named `<id>-<name>.json`: the id with spaces as `-` and `?` removed, then `-`, then the name with each run of other characters as `-` (`PD 461`, "Midway Meadows" -> `PD-461-Midway-Meadows.json`). When the PD gets a `name` (see `name` below), rename the file to that with `git mv` and update `file` in `zones.json`. With no name, keep the file name as it is.
 
-Scripts never write to `docs/data`. If you generate the JSON with a script, write it to `tmp/<id>/` (ignored by git), then write the PD's file in `docs/data/pd/` yourself using that as the reference. Temporary files go in `tmp/` or `pdfs/` inside the repo, never the system scratchpad.
+Scripts may create new files in `docs/data` but must not overwrite or modify existing ones without the user's permission. Running `/add-pd` is that permission for `pd.py apply` only (the PD's `zones.json` entry, its file rename, popup and footer date). If you generate the JSON with a script, write it to `tmp/<id>/` (ignored by git), then write the PD's file in `docs/data/pd/` yourself using that as the reference. Temporary files go in `tmp/` or `pdfs/` inside the repo, never the system scratchpad.
 
 ```json
 {
@@ -134,11 +134,15 @@ Before writing the file, list every `note`, `partNotes` entry, `sectionNotes` en
 python scripts/pd.py check "PD 461"
 ```
 
-Fix every `ERROR` and run again. The script never edits `docs/data`. On a clean run it prints any `UPDATE zones.json` lines (`done`, `name`, `base`, and `file` when the PD has a name); make those edits yourself so the map colors the PD by base and the site loads its details. When it prints a `RENAME` line, run that `git mv` before the checks below, then run the check again.
+Fix every `ERROR` and run again. `check` changes nothing. Handle every `VERIFY` line: view the number with `python scripts/pd.py view "PD 461" <ordinance> <page> <number>` (300 dpi crops next to the page image) and fix the quote or value. A quote that is not found prints the nearest page text; copy from it.
 
-Then run `python scripts/build_popups.py` to add the PD's map-popup summary (`popup` in `zones.json`). It only fills zones that have none, so hand edits are kept. Check the values against the ordinance and edit them in `zones.json` where the uses don't map cleanly to UDC names.
+On a clean run, apply the updates it lists:
 
-Finally, set the "Data as of" date in the footer of `docs/index.html` to today's date (`YYYY-MM-DD`), so visitors can see when the data last changed.
+```bash
+python scripts/pd.py apply "PD 461"
+```
+
+It sets `done`, `name`, `base`, `family` and `file` in `zones.json`, renames the PD file to match the name, adds the popup (`build_popups.py`, only for zones with none), sets the footer date in `docs/index.html` and runs Prettier. Check the popup against the ordinance and hand-edit it in `zones.json` where the uses don't map cleanly to UDC names.
 
 ## 6. Report
 
@@ -153,4 +157,4 @@ Tell the user, in a few lines:
 
 Remind them the file is a draft to check against the PDFs. Do not commit or push.
 
-Then ask once, as the last thing you say: keep the name "X" (file `PD-<id>-X.json`) or rename it? If none, ask whether they want to give one. On a new name, update `name` in the PD file and in `zones.json`, `git mv` the file, update `file`, and run `check` again.
+Then ask once, as the last thing you say: keep the name "X" (file `PD-<id>-X.json`) or rename it? If none, ask whether they want to give one. On a new name, update `name` in the PD file and run `apply` again; it renames the file.

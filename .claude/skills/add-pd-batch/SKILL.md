@@ -51,7 +51,7 @@ An ordinance that only adds history to a PD (no new rules) needs no fork.
 
 ## 6. Apply the results
 
-For every PD touched, apply what the forks reported: `zones.json` (`done`, `name`, `base`, `family`, `file`), the rename (`git mv` if tracked, `mv` if not), the popup (`python scripts/build_popups.py`, then hand-fix), the footer date in `docs/index.html`, and `npm run format`. Rerun `python scripts/pd.py check` on each PD. Open each new or changed page in the preview and check the console.
+For every PD touched, run `python scripts/pd.py apply "<PD>"` (`zones.json`, file rename, popup, footer date, Prettier), then hand-fix the popup where needed. Open each new or changed page in the preview and check the console.
 
 ## 7. Report
 
