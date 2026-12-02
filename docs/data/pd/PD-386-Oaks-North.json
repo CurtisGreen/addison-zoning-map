@@ -1,0 +1,181 @@
+{
+  "id": "PD 386",
+  "name": "Oaks North",
+  "family": "mixed",
+  "base": null,
+  "purpose": "",
+  "pdUsesOnly": true,
+  "ordinances": [
+    {
+      "id": "077-386",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1978/386%20-%201978.pdf",
+      "date": "1978-05-09",
+      "description": "Change zoning from Residential (R-1) to Planned Development (PD)"
+    }
+  ],
+  "uses": [
+    {
+      "text": "Professional, administrative and general offices where services are provided only and no goods are sold on the premises (doctors, dentists, attorneys, architects, engineers, insurance, real estate, bank, research laboratories, government agencies and similar)",
+      "group": "Tract 1",
+      "ordinance": "077-386",
+      "page": 2,
+      "quote": "tive, and general offices where services are provided"
+    },
+    {
+      "text": "Barber and/or beauty shops",
+      "group": "Tract 1 related uses",
+      "ordinance": "077-386",
+      "page": 3,
+      "quote": "Barber and/or beauty shops; drafting and/or"
+    },
+    {
+      "text": "Drafting and/or reproduction services",
+      "group": "Tract 1 related uses",
+      "ordinance": "077-386",
+      "page": 3,
+      "quote": "reproduction services; medical and/or dental"
+    },
+    {
+      "text": "Medical and/or dental laboratory",
+      "group": "Tract 1 related uses",
+      "ordinance": "077-386",
+      "page": 3,
+      "quote": "reproduction services; medical and/or dental"
+    },
+    {
+      "text": "Prescription pharmacy",
+      "group": "Tract 1 related uses",
+      "ordinance": "077-386",
+      "page": 3,
+      "quote": "laboratory, prescription pharmacy, restaurant"
+    },
+    {
+      "text": "Restaurant and/or coffee shop, excluding drive-in window service",
+      "group": "Tract 1 related uses",
+      "ordinance": "077-386",
+      "page": 3,
+      "quote": "and/or coffee shop, excluding drive-in window"
+    },
+    {
+      "text": "Secretarial and/or telephone service",
+      "group": "Tract 1 related uses",
+      "ordinance": "077-386",
+      "page": 3,
+      "quote": "service; secretarial and/or telephone service;"
+    },
+    {
+      "text": "Tobacco, candy, newspaper and magazine counter",
+      "group": "Tract 1 related uses",
+      "ordinance": "077-386",
+      "page": 3,
+      "quote": "tobacco, candy, newspaper and magazine counter;"
+    },
+    {
+      "text": "Specialty shop",
+      "group": "Tract 1 related uses",
+      "ordinance": "077-386",
+      "page": 3,
+      "quote": "and specialty shop."
+    },
+    {
+      "text": "Single-family residence",
+      "group": "Tract 2",
+      "ordinance": "077-386",
+      "page": 3,
+      "quote": "Single-family residence and uses"
+    },
+    {
+      "text": "Home occupations engaged in by occupants of the dwelling, as a secondary use only",
+      "group": "Tract 2",
+      "ordinance": "077-386",
+      "page": 3,
+      "quote": "occupations engaged in by occupants of the dwelling",
+      "permission": "A"
+    }
+  ],
+  "dimensions": {
+    "heightMaxStories": {
+      "value": 2.5,
+      "ordinance": "077-386",
+      "page": 2,
+      "quote": "No building shall exceed two and one-half"
+    },
+    "livingAreaMin": {
+      "value": {
+        "Tract 2": 2000
+      },
+      "note": "A dwelling of 1,800 sq ft is allowed if it is a custom-designed home on a lot under contract to, or owned by, the person who will live in it",
+      "ordinance": "077-386",
+      "page": 4,
+      "quote": "minimum living area of 2,000"
+    },
+    "masonryAllWallsMin": {
+      "value": {
+        "Tract 1": 80,
+        "Tract 2": 50
+      },
+      "partNotes": {
+        "Tract 2": "Section 3(e), page 4: \"At least fifty percent (50%) of the exterior walls of all structures shall be of masonry construction\""
+      },
+      "ordinance": "077-386",
+      "page": 3,
+      "quote": "At least eighty percent (80%) of the exterior walls"
+    }
+  },
+  "parking": [
+    {
+      "use": "Tract 1, all businesses",
+      "requirement": "3.3 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 300,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "077-386",
+      "page": 3,
+      "quote": "300 square of floor area"
+    },
+    {
+      "use": "Tract 2, each dwelling unit",
+      "requirement": "2 per dwelling unit",
+      "rates": [
+        {
+          "spaces": 2,
+          "per": 1,
+          "unit": "dwelling unit"
+        }
+      ],
+      "ordinance": "077-386",
+      "page": 4,
+      "quote": "accomodate at least two (2) automobiles for each"
+    }
+  ],
+  "sectionNotes": {
+    "uses": "Tract 1 related uses are allowed only inside office buildings or office centers over 5,000 sq ft, integrated within and clearly incidental to a primary use, and total at most 10% of the building area",
+    "parking": "The ordinance says \"300 square of floor area\" for Tract 1; read here as square feet"
+  },
+  "otherRequirements": [
+    {
+      "heading": "Tract 1",
+      "items": [
+        "A solid screening fence at least 6 feet high must separate Tract 1 from Tract 2, within 10 feet of the Tract 1 boundary.",
+        "Signs must be parapet wall, marquis, ground monument or flat wall type; pole signs are not allowed.",
+        "Structures with loading docks are not allowed.",
+        "Front and side walls must be brick or stone veneer, tilt wall or stucco; wood-frame exterior walls are prohibited, but wood veneer over masonry is allowed.",
+        "Refuse and refuse containers must be screened from view of adjacent public streets."
+      ]
+    },
+    {
+      "heading": "Tract 2",
+      "items": [
+        "Building lines on the attached preliminary plat are minimum requirements.",
+        "No supporting member of a garage may be in the required front yard."
+      ]
+    }
+  ],
+  "history": {
+    "077-386": "Rezones apartment and R-1 land to Planned Development: offices on Tract 1, houses on Tract 2"
+  }
+}

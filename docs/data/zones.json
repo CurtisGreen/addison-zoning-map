@@ -426,13 +426,26 @@
   },
   "PD 386": {
     "kind": "pd",
-    "name": "",
+    "name": "Oaks North",
     "base": null,
-    "done": false,
-    "file": "PD-386.json",
+    "done": true,
+    "file": "PD-386-Oaks-North.json",
     "acres": 25.7,
     "mainOrdinance": "077-386",
-    "placeTypes": ["Residential Living", "Urban Village"]
+    "placeTypes": ["Residential Living", "Urban Village"],
+    "family": "mixed",
+    "popup": {
+      "residential": "1 unit",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Max height 2.5 stories"
+    }
   },
   "PD 92-037": {
     "kind": "pd",
@@ -1811,13 +1824,26 @@
   },
   "PD 459": {
     "kind": "pd",
-    "name": "",
+    "name": "Raising Cane's",
     "base": null,
-    "done": false,
-    "file": "PD-459.json",
+    "done": true,
+    "file": "PD-459-Raising-Cane-s.json",
     "acres": 0.9,
     "mainOrdinance": "078-459",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Max height 25–35 ft"
+    }
   },
   "PD 91-025": {
     "kind": "pd",
