@@ -1,0 +1,430 @@
+{
+  "id": "PD 85-003",
+  "name": "Forum",
+  "family": "commercial",
+  "pdUsesOnly": true,
+  "purpose": "",
+  "ordinances": [
+    {
+      "id": "078-460",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1978/460%20-%201978.pdf",
+      "date": "1978-12-12",
+      "description": "Change zoning from Residential to Planned Development"
+    },
+    {
+      "id": "085-003",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-003%20-%201985.pdf",
+      "date": "1985-01-08",
+      "description": "Amend ORD No.460 to the site plan to increase the amount of restaurant space"
+    }
+  ],
+  "uses": [
+    {
+      "text": "Antique shop",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "Antique shop;"
+    },
+    {
+      "text": "Aquarium",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "2. Aquarium; 3. Art gallery"
+    },
+    {
+      "text": "Art gallery",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "3. Art gallery; 4. Bakery"
+    },
+    {
+      "text": "Bakery, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "Bakery, retail sales only"
+    },
+    {
+      "text": "Bank, office, wholesale sales office or sample room, barber or beauty shops",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "Bank, office, wholesale sales office or sample room"
+    },
+    {
+      "text": "Bird and pet shops, retail",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "Bird and pet shops, retail"
+    },
+    {
+      "text": "Book or stationery store",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "Book or stationery store"
+    },
+    {
+      "text": "Cafeteria",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "8. Cafeteria; 9. Camera shop"
+    },
+    {
+      "text": "Camera shop",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "9. Camera shop; 10. Candy"
+    },
+    {
+      "text": "Candy, cigars and tobaccos, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "Candy, cigars and tobaccos, retail sales only"
+    },
+    {
+      "text": "Caterer and wedding service",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "Caterer and wedding service"
+    },
+    {
+      "text": "Cleaning, dyeing and laundry pick-up station for receiving and delivery of articles to be cleaned",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "Cleaning, dyeing and laundry pick-up station for receiving"
+    },
+    {
+      "text": "Cleaning and pressing shops of not more than 6,000 sq ft",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "Cleaning and pressing shops having an area of not"
+    },
+    {
+      "text": "Curtain cleaning shop of not more than 6,000 sq ft",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "Curtain cleaning shop having an area of not more than"
+    },
+    {
+      "text": "Department store, novelty or variety shop, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "Department store, novelty or variety shop, retail sales"
+    },
+    {
+      "text": "Drug store, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "Drug store, retail sales only"
+    },
+    {
+      "text": "Florist, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "Florist, retail sales only"
+    },
+    {
+      "text": "Furniture store, retail only",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "Furniture store, retail only"
+    },
+    {
+      "text": "Grocery store, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "Grocery store, retail sales only"
+    },
+    {
+      "text": "Hardware, sporting goods, toys, paints, wall paper, clothing, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "Hardware, sporting goods, toys, paints, wall paper,"
+    },
+    {
+      "text": "Household and office furniture, furnishings and appliances, retail",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "Household and office furniture, furnishings and appliances,"
+    },
+    {
+      "text": "Job printing",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "Job printing;"
+    },
+    {
+      "text": "Jewelry, optical goods, photographic supplies, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 3,
+      "quote": "Jewelry, optical goods, photographic supplies, retail"
+    },
+    {
+      "text": "Letter and mimeograph shop",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Letter and mimeograph shop"
+    },
+    {
+      "text": "Library, retail",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Library, retail;"
+    },
+    {
+      "text": "Meat market, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Meat market, retail sales only"
+    },
+    {
+      "text": "Moving picture theater",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Moving picture theater"
+    },
+    {
+      "text": "Nursery, retail sale of plants and trees",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Nursery, retail sale of plants and trees"
+    },
+    {
+      "text": "Office building",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Office building;"
+    },
+    {
+      "text": "Photographers or artists studio",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Photographers or artists studio"
+    },
+    {
+      "text": "Parking lot without public garage or automobile facilities for passenger cars and trucks under 1 ton",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Parking lot without public garage or automobile facilities"
+    },
+    {
+      "text": "Professional offices for architect, attorney, engineer and real estate",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Professional offices for architect, attorney, engineer"
+    },
+    {
+      "text": "Public garage, parking, no repairs",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Public garage, parking, no repairs"
+    },
+    {
+      "text": "Piano and musical instruments, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Piano and musical instruments, retail sales only"
+    },
+    {
+      "text": "Restaurant without curb or drive-in service (service entirely within the building)",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Restaurant without curb or drive-in service"
+    },
+    {
+      "text": "Retail store or shop for custom work or the making of articles sold at retail on the premises",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Retail store or shop for custom work or the making of"
+    },
+    {
+      "text": "Seamstress, dressmaker or tailor",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Seamstress, dressmaker or tailor"
+    },
+    {
+      "text": "Shoe repair shop, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Shoe repair shop, retail sales only"
+    },
+    {
+      "text": "Studios: dance, music, drama, health, massage and reducing",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Studios, dance, music, drama, health, massage, and"
+    },
+    {
+      "text": "Studio for the display and sale of glass, china, art objects, cloth and draperies",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Studio for the display and sale of glass, china, art"
+    },
+    {
+      "text": "Taxi stand",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Taxi stand; 42. Washateria"
+    },
+    {
+      "text": "Washateria with automatic home-type washing machines",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Washateria, equipped with automatic washing machines of"
+    },
+    {
+      "text": "Wearing apparel, including clothing, shoes, hats, millinery and accessories",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Wearing apparel, including clothing, shoes, hats, millinery"
+    },
+    {
+      "text": "Accessory buildings and uses customarily incident to the above uses",
+      "permission": "A",
+      "group": "Permitted uses",
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "Accessory buildings and uses customarily incident to the"
+    }
+  ],
+  "dimensions": {
+    "heightMax": {
+      "value": {
+        "General": 35,
+        "Within 100 ft of a residential area": 25
+      },
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "No building shall exceed two stories of thirty-five"
+    },
+    "heightMaxStories": {
+      "value": {
+        "General": 2,
+        "Within 100 ft of a residential area": 1
+      },
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "exceed one story or twenty-five (25) feet in height"
+    },
+    "masonryAllWallsMin": {
+      "value": 80,
+      "ordinance": "078-460",
+      "page": 5,
+      "quote": "percent (80%) of the exterior walls"
+    }
+  },
+  "parking": [
+    {
+      "use": "General retail",
+      "requirement": "5 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 200,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "space for each 200 square feet of floor area"
+    },
+    {
+      "use": "Food and refreshments consumed on the premises",
+      "requirement": "10 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 100,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "sale and consumption on the premises of food and refreshments"
+    },
+    {
+      "use": "Motion picture theaters",
+      "requirement": "1 per 4 seats",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 4,
+          "unit": "seats"
+        }
+      ],
+      "basis": "maximum occupancy load",
+      "ordinance": "078-460",
+      "page": 5,
+      "quote": "one space for each four (4) seats based on maximum occupancy load"
+    },
+    {
+      "use": "All other businesses",
+      "requirement": "3.3 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 300,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "078-460",
+      "page": 5,
+      "quote": "one space for each three hundred (300) feet of floor area"
+    }
+  ],
+  "otherRequirements": [
+    "Front and side walls must be brick or stone veneer, tilt wall or stucco; wood-frame exterior walls are prohibited, though wood veneer over masonry is allowed.",
+    "Outside lighting must not create annoyance, nuisance or hazard.",
+    "Lighting is required along all driveways, emergency access easements and parking areas.",
+    "Mechanical equipment must be located and screened so it does not interfere with neighbors.",
+    "Refuse and refuse containers must be screened from public streets by a solid fence or wall at least 6 ft high.",
+    "No accessory use may be built to keep articles, goods or materials in the open or in public view.",
+    "A solid masonry screening wall at least 8 ft high is required between retail and residential areas."
+  ],
+  "history": {
+    "078-460": "Rezoned residential land to Planned Development No. 5 for a retail and office use list on 31.6 acres",
+    "085-003": "Amended site plan to raise restaurant space from 10,242 to 16,134 sq ft"
+  }
+}

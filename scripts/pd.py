@@ -118,6 +118,41 @@ def page_texts(pdf):
     return texts, ocr_pages, folder
 
 
+NUMBER = re.compile(r"\d(?:[\d,.]*\d)?")
+CHECK_DPIS = ("200", "300")  # tesseract reads some damaged digits differently at different resolutions
+
+
+def ocr_page(pdf, number, dpi, folder):
+    image = folder / f"n{number:03d}"
+    run("pdftoppm", "-r", dpi, "-gray", "-png", "-singlefile", "-f", str(number), "-l", str(number), str(pdf), str(image))
+    text = run("tesseract", f"{image}.png", "-")
+    Path(f"{image}.png").unlink(missing_ok=True)
+    return text
+
+
+def number_readings(text):
+    flat = " ".join(text.split())
+    return {m.group(): flat[max(0, m.start() - 30): m.end() + 10] for m in NUMBER.finditer(flat)
+            if not (len(m.group()) < 3 and re.match(r"\.\s+[A-Za-z0-9]", flat[m.end(): m.end() + 3]))}  # skip list markers
+
+
+def flag_numbers(pdf, texts, folder):
+    """Numbers the text layer and two OCR runs do not all read the same way, written to numbers.txt."""
+    report = folder / "numbers.txt"
+    if not report.exists():
+        lines = []
+        for number, layer in enumerate(texts, 1):
+            sources = {"text": number_readings(layer)}
+            sources.update({dpi: number_readings(ocr_page(pdf, number, dpi, folder)) for dpi in CHECK_DPIS})
+            for token in sorted({t for found in sources.values() for t in found}):
+                if sum(token in found for found in sources.values()) < len(sources):
+                    seen = [name for name, found in sources.items() if token in found]
+                    context = next(found[token] for found in sources.values() if token in found)
+                    lines.append(f"p{number:03d}  {token}  read by {'+'.join(seen)} only  ...{context}")
+        write_text(report, "\n".join(lines) + "\n" if lines else "none\n")
+    return len(read_text(report).splitlines()) if read_text(report) != "none\n" else 0
+
+
 MAP_TOLERANCE = 0.00005  # degrees (~5 m): a point on or just outside the polygon edge still counts
 
 
@@ -182,6 +217,8 @@ def fetch(pd_id, pd):
                 pdf.write_bytes(response.read())
         texts, ocr_pages, text_folder = page_texts(pdf)
         ocr_note = f"  OCR pages {ocr_pages}" if ocr_pages else ""
+        flagged = flag_numbers(pdf, texts, text_folder)
+        ocr_note += f"  {flagged} numbers to check (numbers.txt)" if flagged else ""
         print(f"  {ordinance['id']}  {ordinance['date']}  {len(texts)} pages{ocr_note}\n"
               f"     {ordinance['description'][:140]}\n"
               f"     text: {text_folder.relative_to(ROOT)}/pNNN.txt   pdf: {pdf.relative_to(ROOT)}")

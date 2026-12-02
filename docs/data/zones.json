@@ -859,13 +859,26 @@
   },
   "PD 85-003": {
     "kind": "pd",
-    "name": "",
+    "name": "Forum",
     "base": null,
-    "done": false,
-    "file": "PD-85-003.json",
+    "family": "commercial",
+    "done": true,
+    "file": "PD-85-003-Forum.json",
     "acres": 8.1,
     "mainOrdinance": "085-003",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Max height 25–35 ft"
+    }
   },
   "PD 96-032": {
     "kind": "pd",
