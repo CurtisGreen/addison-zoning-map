@@ -38,6 +38,12 @@
       "description": "Case 1648-Z: Rezone existing PD (096-003, 096-028, 002-001, 005-024) to new PD 012-002"
     },
     {
+      "id": "020-08",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/23ef41eee4170/pdf",
+      "date": "2020-03-10",
+      "description": "Amend ordinance 012-002 for 31.61 acres at 5100 Belt Line Rd: new site plan, mixed-use parking ratio and valet parking rules"
+    },
+    {
       "id": "023-03",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2023/O23-03%20-%202023.pdf",
       "date": "2023-01-10",
@@ -576,6 +582,7 @@
     "002-001": "Created a 7.3-acre Mixed Use Parcel allowing apartments and condominiums; the rest stayed retail",
     "005-024": "Approved a three-tower condominium plan for Lot 1A (2.7 acres)",
     "012-002": "Rezoned to a new retail, office and civic PD; residential no longer listed",
+    "020-08": "Replaced the site plan; added a mixed-use parking ratio and valet parking rules",
     "023-03": "Approved a new Block 900 office and retail building and revised site plan",
     "026-022": "Restated all PD rules in one ordinance; added escape room as a permitted use"
   }

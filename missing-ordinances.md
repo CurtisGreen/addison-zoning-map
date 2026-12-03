@@ -6,11 +6,8 @@ Last checked against the Town GIS: 2026-12-01.
 
 ## Ordinances with no PDF on the Town GIS
 
-| Ordinance | PD       | Where it is cited                                                                                              | Town GIS |
-| --------- | -------- | -------------------------------------------------------------------------------------------------------------- | -------- |
-| O20-08    | PD 23-03 | Zoning layer chain (ZONE_HIST); amended by 023-03                                                              | No row   |
-| O20-053   | PD 23-39 | Zoning layer chain; 023-39 amends and restates it in full, so only its history is missing                      | No row   |
-| 092-058   | PD 23-38 | Zoning layer chain of PD 23-38 (460/92-058/94-084/...); also may bear on the part of 460 that became PD 85-003 | No row   |
+| Ordinance | PD  | Where it is cited | Town GIS |
+| --------- | --- | ----------------- | -------- |
 
 ## Other documents to find
 
@@ -62,6 +59,9 @@ Probably old-style numbers or typos in the town data. Check what each one is.
 | O26-001   | PD O26-001 | Municode (downloaded by hand); permalink in the PD file                                            |
 | O26-034   | PD O26-034 | Municode (downloaded by hand); permalink in the PD file                                            |
 | O26-022   | PD 23-03   | Municode (downloaded by hand); permalink in the PD file                                            |
+| O20-08    | PD 23-03   | Municode link (not on the town GIS); link in the PD file                                           |
+| O20-53    | PD 23-39   | Municode link (not on the town GIS); link in the PD file                                           |
+| 092-058   | PD 92-058  | Municode link (not on the town GIS); link in the PD file                                           |
 | O26-023   | PD 85-100  | Municode (downloaded by hand); permalink in the PD file                                            |
 | O26-031   | PD 92-037  | Municode (downloaded by hand); permalink in the PD file                                            |
 | O26-007   | PD O26-007 | Municode MuniDocs (downloaded by hand); not on the Town GIS, no 2026 folder on its document server |

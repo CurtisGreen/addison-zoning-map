@@ -911,7 +911,7 @@
       "residentialPermit": "",
       "adu": "",
       "retail": "P",
-      "restaurant": "P",
+      "restaurant": "S",
       "office": "P",
       "industry": "",
       "hotel": "",
@@ -1336,13 +1336,26 @@
   },
   "PD 92-058": {
     "kind": "pd",
-    "name": "",
+    "name": "Hilton Garden Inn",
     "base": null,
-    "done": false,
-    "file": "PD-92-058.json",
+    "done": true,
+    "file": "PD-92-058-Hilton-Garden-Inn.json",
     "acres": 3.7,
     "mainOrdinance": null,
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "S",
+      "office": "P",
+      "industry": "",
+      "hotel": "S",
+      "daycare": "",
+      "limits": "Max height 35 ft"
+    }
   },
   "PD 92-020": {
     "kind": "pd",

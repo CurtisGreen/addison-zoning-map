@@ -12,6 +12,12 @@
       "description": "Change the zone from C-1 to PD, SUP for restaurant & sale of alcoholic beverages on premises consumption only"
     },
     {
+      "id": "020-53",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/30c1f76b40c8c/pdf",
+      "date": "2020-11-10",
+      "description": "Rezone 0.57 acre at 4901 Arapaho Rd from PD 004-048 to a new PD on Urban Center standards for a 5-story commercial building"
+    },
+    {
       "id": "023-39",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2023/O23-39%20-%202023.pdf",
       "date": "2023-09-12",
@@ -111,6 +117,7 @@
   ],
   "history": {
     "004-048": "Rezoned 2.8 acres at 4960 Arapaho from C-1 to a PD with restaurant permits",
+    "020-53": "Split 0.57 acre off PD 004-048; Urban Center standards, no residential, 10% parking reduction",
     "023-39": "Restated PD 020-53 to allow one fifth-floor dwelling in a 5-story commercial building",
     "024-027": "Restated the PD to allow indoor automobile storage on the second floor"
   },

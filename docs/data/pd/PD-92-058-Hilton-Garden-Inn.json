@@ -1,0 +1,593 @@
+{
+  "id": "PD 92-058",
+  "name": "Hilton Garden Inn",
+  "base": null,
+  "family": "commercial",
+  "pdUsesOnly": true,
+  "purpose": "",
+  "uses": [
+    {
+      "text": "Antique shop",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Antique shop;"
+    },
+    {
+      "text": "Aquarium",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Aquarium;\nArt gallery"
+    },
+    {
+      "text": "Art gallery",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Aquarium;\nArt gallery\nBakery"
+    },
+    {
+      "text": "Bakery, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Bakery, retail sales only;"
+    },
+    {
+      "text": "Bank, office, wholesale sales office or sample room, barber and beauty shops",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Bank, office, wholesale sales office or sample room, barber"
+    },
+    {
+      "text": "Bird and pet shops, retail",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Bird and pet shops retail;"
+    },
+    {
+      "text": "Book or stationery store",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Book or stationery store;"
+    },
+    {
+      "text": "Brewpub",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 1,
+      "quote": "Brewpub, (subject to approval of a Special Use Permit)",
+      "permission": "S"
+    },
+    {
+      "text": "Cafeteria",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Cafeteria;\nCamera shop"
+    },
+    {
+      "text": "Camera shop",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Camera shop;\nCandy, cigars"
+    },
+    {
+      "text": "Candy, cigars and tobaccos, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Candy, cigars and tobaccos, retail sales only;"
+    },
+    {
+      "text": "Caterer and wedding service",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Caterer and wedding service;"
+    },
+    {
+      "text": "Cleaning, dyeing and laundry pick-up station",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Cleaning, dyeing and laundry pick-up station for receiving"
+    },
+    {
+      "text": "Cleaning and pressing shops of not more than 6,000 sq ft",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Cleaning and pressing shops having an area of not more than"
+    },
+    {
+      "text": "Curtain cleaning shop of not more than 6,000 sq ft",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Curtain cleaning shop having an area of not more than 6,000"
+    },
+    {
+      "text": "Department store, novelty or variety shop, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Department store, novelty or variety shop, retail sales"
+    },
+    {
+      "text": "Drug store, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Drug store, retail sales only;"
+    },
+    {
+      "text": "Florist, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Florist, retail sales only;"
+    },
+    {
+      "text": "Furniture store, retail only",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Furniture store, retail only;"
+    },
+    {
+      "text": "Grocery store, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Grocery store, retail sales only;"
+    },
+    {
+      "text": "Hardware, sporting goods, toys, paints, wallpaper, clothing, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Hardware, sporting goods, toys, paints, wallpaper, clothing,"
+    },
+    {
+      "text": "Household and office furniture, furnishings and appliances, retail",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Household and office furniture, furnishings, and appliances,"
+    },
+    {
+      "text": "Job printing",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Job printing;"
+    },
+    {
+      "text": "Jewelry, optical goods, photographic supplies, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Jewelry, optical goods, photographic supplies, retail sales"
+    },
+    {
+      "text": "Letter and mimeograph shop",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Letter and mimeograph shop;"
+    },
+    {
+      "text": "Library, rental",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Library, rental;"
+    },
+    {
+      "text": "Meat market, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Meat market, retail sales only;"
+    },
+    {
+      "text": "Moving picture theater",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Moving Picture Theater (subject to a Special Use Permit)",
+      "permission": "S"
+    },
+    {
+      "text": "Nursery, retail sale of plants and trees",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Nursery, retail sale of plants and trees;"
+    },
+    {
+      "text": "Office building",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Office building;"
+    },
+    {
+      "text": "Photographer's or artist's studio",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Photographers or artists studio;"
+    },
+    {
+      "text": "Parking lot without public garage, for passenger cars and trucks under one ton",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Parking lot without public garage or automobile facilities"
+    },
+    {
+      "text": "Professional offices for architect, attorney, engineer and real estate",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Professional offices for architect, attorney engineer and"
+    },
+    {
+      "text": "Public garage, parking, no repairs",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Public garage, parking, no repairs;"
+    },
+    {
+      "text": "Piano and musical instruments, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 2,
+      "quote": "Piano and musical instruments, retail sales only;"
+    },
+    {
+      "text": "Restaurant without curb or drive-in service",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 3,
+      "quote": "Restaurant without curb or drive-in service (service to be",
+      "permission": "S"
+    },
+    {
+      "text": "Retail store or shop for custom work or making of articles sold at retail on the premises",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 3,
+      "quote": "Retail store/shop for custom work or the making of articles"
+    },
+    {
+      "text": "Seamstress, dressmaker or tailor",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 3,
+      "quote": "Seamstress, dressmaker or tailor;"
+    },
+    {
+      "text": "Shoe repair shop, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 3,
+      "quote": "Shoe repair shop, retail sales only;"
+    },
+    {
+      "text": "Studios for dance, music, drama, health and reducing",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 3,
+      "quote": "Studios for dance, music, drama, health, and reducing;"
+    },
+    {
+      "text": "Studio for the display and sale of glass, china, art objects, cloth and draperies",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 3,
+      "quote": "Studio for the display and sale of glass, china, art"
+    },
+    {
+      "text": "Taxi stand",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 3,
+      "quote": "Taxi stand;\nWashateria"
+    },
+    {
+      "text": "Washateria",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 3,
+      "quote": "Washateria, equipped with automatic washing machines of the"
+    },
+    {
+      "text": "Wearing apparel, including clothing, shoes, hats, millinery and accessories",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 3,
+      "quote": "Wearing apparel, including clothing, shoes, hats, millinery,"
+    },
+    {
+      "text": "Accessory buildings and uses customarily incident to the above uses",
+      "group": "Permitted uses",
+      "ordinance": "094-084",
+      "page": 3,
+      "quote": "Accessory buildings and uses customarily incident to the",
+      "permission": "A"
+    },
+    {
+      "text": "Hotel",
+      "group": "Permitted uses",
+      "permission": "S",
+      "ordinance": "097-030",
+      "page": 2,
+      "quote": "to a hotel, a special use permit to a restaurant, and a special use permit for the sale of"
+    },
+    {
+      "text": "Restaurant with on-premises alcohol sales",
+      "group": "Permitted uses",
+      "permission": "S",
+      "ordinance": "097-030",
+      "page": 5,
+      "quote": "That the sale of alcoholic beverages under this special use permit shall be permitted in restaurants."
+    }
+  ],
+  "dimensions": {
+    "heightMax": {
+      "value": 35,
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "No building shall exceed two stories of thirty-five (35) feet in height.",
+      "note": "Within 100 feet of a residential area: 1 story or 25 feet"
+    },
+    "heightMaxStories": {
+      "value": 2,
+      "ordinance": "078-460",
+      "page": 4,
+      "quote": "No building shall exceed two stories of thirty-five (35) feet in height."
+    },
+    "masonryAllWallsMin": {
+      "value": 80,
+      "ordinance": "092-058",
+      "page": 3,
+      "quote": "At least eighty percent (80%) of the exterior walls of all"
+    }
+  },
+  "parking": [
+    {
+      "use": "General retail",
+      "requirement": "5 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 200,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "092-058",
+      "page": 2,
+      "quote": "General retail: (1/200 s.f.)One space per each two"
+    },
+    {
+      "use": "Furniture store",
+      "requirement": "1 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 1000,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "092-058",
+      "page": 2,
+      "quote": "One space per each one\nthousand square feet of floor area"
+    },
+    {
+      "use": "Medical or dental offices",
+      "requirement": "5 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 200,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "092-058",
+      "page": 2,
+      "quote": "Medical or Dental offices: (1-200 s.f.) One space per"
+    },
+    {
+      "use": "Banks or savings and loans",
+      "requirement": "3.3 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 300,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "092-058",
+      "page": 2,
+      "quote": "Banks or Savings and Loans: (1/300 s.f.) One space per"
+    },
+    {
+      "use": "Office",
+      "requirement": "3.3 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 300,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "092-058",
+      "page": 2,
+      "quote": "Office: (1/300 s.f.) One space per each three hundred"
+    },
+    {
+      "use": "Motion picture theater",
+      "requirement": "1 per 4 seats",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 4,
+          "unit": "seats"
+        }
+      ],
+      "ordinance": "092-058",
+      "page": 2,
+      "quote": "Motion Picture Theater: (1/4 seats) One space per each",
+      "basis": "maximum occupancy load"
+    },
+    {
+      "use": "Free-standing restaurant",
+      "requirement": "14.3 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 70,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "092-058",
+      "page": 2,
+      "quote": "Restaurants: (1.70 s.f.) One space for seventy"
+    },
+    {
+      "use": "Restaurants in a mixed-use development under 30,000 sq ft with over 40% restaurant floor area",
+      "requirement": "14.3 per 1,000 sq ft gross restaurant floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 70,
+          "unit": "sq ft gross restaurant floor area"
+        }
+      ],
+      "ordinance": "092-058",
+      "page": 2,
+      "quote": "the parking for the restaurant uses shall be"
+    },
+    {
+      "use": "Free-standing restaurant in a mixed-use development with deed restriction or covenant for shared parking",
+      "requirement": "10 per 1,000 sq ft gross floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 100,
+          "unit": "sq ft gross floor area"
+        }
+      ],
+      "ordinance": "092-058",
+      "page": 2,
+      "quote": "space for every one hundred"
+    },
+    {
+      "use": "Free-standing restaurant in a mixed-use development with no shared-parking right",
+      "requirement": "14.3 per 1,000 sq ft gross floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 70,
+          "unit": "sq ft gross floor area"
+        }
+      ],
+      "ordinance": "092-058",
+      "page": 3,
+      "quote": "(i) parking space for every seventy (70) square"
+    }
+  ],
+  "otherRequirements": [
+    {
+      "heading": "Building",
+      "items": [
+        "Front and side walls are brick or stone veneer.",
+        "Mechanical equipment is built, placed and screened so it does not disturb neighbors.",
+        "Outside lighting is aimed to avoid nuisances or hazards; driveways, emergency access easements and parking areas are lit."
+      ]
+    },
+    {
+      "heading": "Site",
+      "items": [
+        "Yards, setbacks, parking, service and recreation areas are landscaped and kept up.",
+        "Refuse and refuse containers are screened from public streets by a solid fence or wall at least 6 feet high.",
+        "No accessory use may keep goods or materials in the open or in public view.",
+        "A solid masonry screening wall at least 8 feet high stands between retail and residential areas.",
+        "Loading space of 10 by 25 feet is required for each 20,000 sq ft of floor space, or part of it, above 3,000 sq ft."
+      ]
+    },
+    {
+      "heading": "Parking lot on Lot 2R, Block 1, Belt Line Centre (095-031)",
+      "items": [
+        "A wall at least 7 feet high, brick or gridded tilt-wall concrete panels, joins the Sam's wall to the Levitz wall.",
+        "Pecan Square Homeowners' Association approves the wall color; the City Engineer approves the final wall design.",
+        "Staff approves the parking lot lighting plan before a building permit."
+      ]
+    },
+    {
+      "heading": "Hilton Garden Inn site (097-030)",
+      "items": [
+        "The dumpster enclosure is the same brick as the building.",
+        "Mechanical equipment is screened by a parapet or a screen that fits the building.",
+        "Staff approves the exterior lighting plan and the grease trap location.",
+        "No employee smoking area on the south end of the building.",
+        "Signs may not use \"Bar\", \"Tavern\" or a similar word."
+      ]
+    }
+  ],
+  "ordinances": [
+    {
+      "id": "078-460",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1978/460%20-%201978.pdf",
+      "date": "1978-12-12",
+      "description": "Change zoning from Residential to Planned Development"
+    },
+    {
+      "id": "086-012",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1986/086-012%20-%201986.pdf",
+      "date": "1986-02-11",
+      "description": "Amend ordinance 460 section 3(a) to approve a final plan for T. F. Stone Company, with special conditions"
+    },
+    {
+      "id": "092-058",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/2503bcf947378/pdf",
+      "date": "1992-09-08",
+      "description": "Amend ordinance 460, section 3 paragraphs (d) and (f): restaurant parking ratios and exterior finish materials"
+    },
+    {
+      "id": "094-084",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1994/094-084%20-%201994.pdf",
+      "date": "1994-12-13",
+      "description": "Amend ordinance 460 section 2 permitted uses: brewpub, moving picture theater and restaurant by special use permit"
+    },
+    {
+      "id": "095-031",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1995/095-031%20-%201995.pdf",
+      "date": "1995-06-27",
+      "description": "Approval of development plans for a parking lot in a PD district No.460 (ORD: 092-058)"
+    },
+    {
+      "id": "097-030",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1997/097-030%20-%201997.pdf",
+      "date": "1997-08-12",
+      "description": "Special use permit for hotel, restaurant & sale of alcohol for on-premises consumption"
+    }
+  ],
+  "history": {
+    "078-460": "Rezoned residential land to Planned Development No. 5 for a retail and office use list on 31.6 acres",
+    "086-012": "Approved a final plan for T. F. Stone Company with landscaping, wall and signal-cost conditions; repealed by 092-058",
+    "092-058": "Added more specific minimum parking ratios and an exterior wall rule; repealed 086-012",
+    "094-084": "Rewrote the use list; added brewpub, and theater and restaurant need special use permits",
+    "095-031": "Approved parking lot plans on Lot 2R, Block 1 with a 7-foot wall and lighting review",
+    "097-030": "Special use permits for a hotel, restaurant and alcohol sales on 2.212 acres (Hilton Garden Inn)"
+  }
+}
