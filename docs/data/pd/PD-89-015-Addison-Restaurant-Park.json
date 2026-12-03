@@ -1,0 +1,636 @@
+{
+  "id": "PD 89-015",
+  "ordinances": [
+    {
+      "id": "087-070",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1987/087-070%20-%201987.pdf",
+      "date": "1987-10-27",
+      "description": "Amend by rezoning a 12.586-acre tract from Industrial and Planned Development to Planned Development for restaurant uses and approval of a site development plan."
+    },
+    {
+      "id": "089-015",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1989/089-015%20-%201989.pdf",
+      "date": "1989-06-13",
+      "description": "Amend existing PD ORD 087-070 by deleting all uses, restrictions, and site plans and adding new uses and restrictions."
+    },
+    {
+      "id": "089-016",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1989/089-016%20-%201989.pdf",
+      "date": "1989-06-13",
+      "description": "Amendment to  ORD 087-070, 089-015 (Approving final development plans.)"
+    },
+    {
+      "id": "089-017",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1989/089-017%20-%201989.pdf",
+      "date": "1989-06-13",
+      "description": "Approve final development plans, and grant a SUP for a restaurant and the sale of alcoholic beverages for on-premises consumption."
+    },
+    {
+      "id": "096-052",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1996/096-052%20-%201996.pdf",
+      "date": "1996-10-08",
+      "description": "Amend ORD 089-015 to approve development plans for a hotel in a PD district"
+    },
+    {
+      "id": "021-011",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2021/O21-011%20-%202021.pdf",
+      "date": "2021-04-13",
+      "description": "Amend section 1 and to grant a special use permit for a brewpub and restaurant, and for the sale of alcoholic beverages"
+    }
+  ],
+  "name": "Addison Restaurant Park",
+  "base": null,
+  "family": "commercial",
+  "pdUsesOnly": true,
+  "purpose": "",
+  "uses": [
+    {
+      "text": "Antique shop",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "Antique shop\n2. Aquarium"
+    },
+    {
+      "text": "Aquarium",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "Aquarium\n3. Art Gallery"
+    },
+    {
+      "text": "Art Gallery",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "3. Art Gallery"
+    },
+    {
+      "text": "Auto seat covers, covering",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "4. Auto seat covers, covering"
+    },
+    {
+      "text": "Baker, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "5. Baker, retail sales only"
+    },
+    {
+      "text": "Bank, office, wholesale sales office or sample room",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "6. Bank, office, wholesale sales office or sample room"
+    },
+    {
+      "text": "Barber and Beauty shop",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "7. Barber and Beauty shop"
+    },
+    {
+      "text": "Bird and Pet shops, retail",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "8. Bird and Pet shops, retail"
+    },
+    {
+      "text": "Book or Stationery store",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "9. Book or Stationery store"
+    },
+    {
+      "text": "Bowling Alley - if air-conditioned and soundproofed",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "i0. Bowling Alley - if air-conditioned and soundproofed"
+    },
+    {
+      "text": "Camera shop",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "11. Camera shop"
+    },
+    {
+      "text": "Candy, cigars and tobaccos, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "12. Candy, cigars and tobaccos, retail sales only"
+    },
+    {
+      "text": "Caterer and wedding service",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "13. Caterer and wedding service"
+    },
+    {
+      "text": "Cleaning, dyeing and laundry pick-up station for receiving and delivery of articles to be cleaned, dyed and laundered, but no actual work to be done on premises",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "14. Cleaning, dyeing and laundry pick-up station for"
+    },
+    {
+      "text": "Cleaning and pressing shops having an area of not more than 6,000 square feet",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "15. Cleaning and pressing shops having an area of not more"
+    },
+    {
+      "text": "Curtain cleaning shop having an area of not more than 6,000 square feet",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "16. Curtain cleaning shop having an area of not more than"
+    },
+    {
+      "text": "Department store, novelty or variety shop, retail sales",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "17. Department store, novelty or variety shop, retail sales"
+    },
+    {
+      "text": "Drug store, retail sales",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "18. Drug store, retail sales"
+    },
+    {
+      "text": "Electrical goods, retail sales",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "19. Electrical goods, retail sales"
+    },
+    {
+      "text": "Electrical repairing - domestic equipment and autos, retail sales",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "20. Electrical repairing - domestic equipment and autos,"
+    },
+    {
+      "text": "Electric substation",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "21. Electric substation"
+    },
+    {
+      "text": "Exterminating company, retail",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "22. Exterminating company, retail"
+    },
+    {
+      "text": "Film developing and printing",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "23. Film developing and printing"
+    },
+    {
+      "text": "Fix-it shops, bicycle repairs, saw filing, lawn mower sharpening, retail only but without outside storage",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "24. Fix-it shops, bicycle repairs, saw filing, lawn mower"
+    },
+    {
+      "text": "Florist, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "25. Florist, retail sales only"
+    },
+    {
+      "text": "Furniture repairs and upholstering, retail sales only and where all storage and display is within the building",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "26. Furniture repairs and upholstering, retail sales only"
+    },
+    {
+      "text": "Frozen food lockers, retail",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "27. Frozen food lockers, retail"
+    },
+    {
+      "text": "Grocery store, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "28. Grocery store, retail sales only"
+    },
+    {
+      "text": "Hardware, sporting goods, toys, paints, wallpaper, clothing, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "29. Hardware, sporting goods, toys, paints, wallpaper,"
+    },
+    {
+      "text": "Hotel/motel",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "30. Hotel/motel"
+    },
+    {
+      "text": "Household and office furniture, furnishings and appliances, retail",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "31. Household and office furniture, furnishings and"
+    },
+    {
+      "text": "Ice delivery station",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "32. Ice delivery station"
+    },
+    {
+      "text": "Job printing",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "33. Job printing"
+    },
+    {
+      "text": "Jewelry, optical goods, photographic supplies",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 2,
+      "quote": "34. Jewelry, optical goods, photographic supplies"
+    },
+    {
+      "text": "Letter and mimeograph shop",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "35. Letter and mimeograph shop"
+    },
+    {
+      "text": "Library, rental",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "36. Library, rental"
+    },
+    {
+      "text": "Meat market, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "37. Meat market, retail sales only"
+    },
+    {
+      "text": "Mortuary",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "38. Mortuary"
+    },
+    {
+      "text": "Office building",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "39. Office building"
+    },
+    {
+      "text": "Parking lot without public garage or automobile facilities for the parking of passenger cars and trucks of less than one (I) ton capacity only",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "40. Parking lot without public garage or automobile"
+    },
+    {
+      "text": "Photographers or artists studio",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "41. Photographers or artists studio"
+    },
+    {
+      "text": "Professional offices for architect, attorney, engineer and real estate",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "42. Professional offices for architect, attorney, engineer"
+    },
+    {
+      "text": "Public garage, parking, no repairs",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "43. Public garage, parking, no repairs"
+    },
+    {
+      "text": "Piano and musical instruments, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "44. Piano and musical instruments, retail sales only"
+    },
+    {
+      "text": "Plumbing shop, retail sales only, without warehouse facilities (to include storage for ordinary repairs, but not storage for materials for contracting work)",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "45. Plumbing shop, retail sales only, without warehouse"
+    },
+    {
+      "text": "Retail store or shop for custom work or the making of articles to be sold for retail on the premises",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "46. Retail store or shop for custom work or the making of"
+    },
+    {
+      "text": "Seamstress, dressmaker or tailor",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "47. Seamstress, dressmaker or tailor"
+    },
+    {
+      "text": "Seed store",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "48. Seed store"
+    },
+    {
+      "text": "Shoe repair shop, retail sales only",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "49. Shoe repair shop, retail sales only"
+    },
+    {
+      "text": "Studios, dance, music, drama, health, and reducing",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "50. Studios, dance, music, drama, health, and reducing"
+    },
+    {
+      "text": "Studio for the display and sale of glass, china, art objects, cloth and draperies",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "51. Studio for the display and sale of glass, china, art"
+    },
+    {
+      "text": "Taxi stand",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "52. Taxi stand"
+    },
+    {
+      "text": "Washateria, equipped with automatic washing machines of the type customarily found in a home and where the customers may personally supervise the washing and handling of their laundry",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "53. Washateria, equipped with automatic washing machines of"
+    },
+    {
+      "text": "Wearing apparel, including clothing, shoes, hats, millinery and accessories",
+      "group": "Permitted uses",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "54. Wearing apparel, including clothing, shoes, hats,"
+    },
+    {
+      "text": "Brewpub",
+      "permission": "S",
+      "group": "Permitted uses",
+      "note": "Lot 2, Addison Oaks Addition only; limited to the 10,088 sq ft area on the site plan, with 60% of gross revenue from food",
+      "ordinance": "021-011",
+      "page": 1,
+      "quote": "allowed use for Lot 2 of the Addison Oaks Addition, through a Special Use Permit"
+    }
+  ],
+  "dimensions": {
+    "heightMax": {
+      "value": 45,
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "No building shall exceed forty-five (45) feet in height."
+    },
+    "frontSetbackMin": {
+      "value": 25,
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "less than twenty-five (25) feet."
+    },
+    "sideSetbackMin": {
+      "value": 10,
+      "note": "Required on a side street only",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "There shall be a side yard of ten (i0) feet required on a"
+    },
+    "rearSetbackMin": {
+      "value": "none",
+      "ordinance": "089-015",
+      "page": 3,
+      "quote": "There shall be no rear yard depth required."
+    },
+    "masonryAllWallsMin": {
+      "value": 80,
+      "note": "Front and side walls must be brick or stone veneer",
+      "ordinance": "089-015",
+      "page": 5,
+      "quote": "exterior walls of all structures shall be of masonry"
+    }
+  },
+  "parking": [
+    {
+      "use": "General retail",
+      "requirement": "5 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 200,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "089-015",
+      "page": 4,
+      "quote": "General Retail: (1/200 sq ft)."
+    },
+    {
+      "use": "Furniture store",
+      "requirement": "1 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 1000,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "089-015",
+      "page": 4,
+      "quote": "thousand square feet of floor area."
+    },
+    {
+      "use": "Medical or dental clinic",
+      "requirement": "5 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 200,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "089-015",
+      "page": 4,
+      "quote": "Medical or Dental clinics: (1/200 sq ft)."
+    },
+    {
+      "use": "Bank or savings and loan",
+      "requirement": "3.3 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 300,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "089-015",
+      "page": 4,
+      "quote": "Banks or Savings & Loans: (1/300 sq ft)."
+    },
+    {
+      "use": "Office",
+      "requirement": "3.3 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 300,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "089-015",
+      "page": 4,
+      "quote": "Office: One space per each three hundred square feet of"
+    },
+    {
+      "use": "Motion picture theatre",
+      "requirement": "1 per 4 seats",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 4,
+          "unit": "seats"
+        }
+      ],
+      "basis": "maximum occupancy load",
+      "ordinance": "089-015",
+      "page": 4,
+      "quote": "Motion Picture Theatre: (1/4 seats)."
+    },
+    {
+      "use": "Free-standing restaurant",
+      "requirement": "14.3 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 70,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "089-015",
+      "page": 4,
+      "quote": "Restaurants: (1/70 sq ft)."
+    },
+    {
+      "use": "Free-standing restaurant in a mixed-use development with deed restrictions or covenants",
+      "requirement": "10 per 1,000 sq ft gross floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 100,
+          "unit": "sq ft gross floor area"
+        }
+      ],
+      "ordinance": "089-015",
+      "page": 5,
+      "quote": "one hundred (100) square feet of gross floor area if the"
+    },
+    {
+      "use": "Bowling alley",
+      "requirement": "5 per alley",
+      "rates": [
+        {
+          "spaces": 5,
+          "per": 1,
+          "unit": "alley"
+        }
+      ],
+      "ordinance": "089-015",
+      "page": 5,
+      "quote": "Bowling Alleys: (5/1 alley)."
+    }
+  ],
+  "sectionNotes": {
+    "parking": "A free-standing restaurant in a mixed-use development needs 1 space per 70 sq ft unless deed restrictions or covenants let it use all the on-site parking; then 1 per 100 sq ft."
+  },
+  "otherRequirements": [
+    {
+      "heading": "Site",
+      "items": [
+        "Refuse containers are screened from all public right-of-way and set on a reinforced concrete pad.",
+        "Ice boxes, ice machines and vending machines go inside the principal building or behind a screening wall.",
+        "Mechanical equipment is screened and not visible from any public street.",
+        "Retail and service buildings provide a 10 by 25 ft loading space for each 20,000 sq ft of floor space over 3,000 sq ft.",
+        "A building more than 100 ft from a public street needs a 24-ft-wide clear emergency access easement within 30 ft of it."
+      ]
+    },
+    {
+      "heading": "Outside sales",
+      "items": [
+        "Outside sales and promotions need a permit, for 14 days a year and at most two permits per business a year, within 10 ft of the building.",
+        "Special event sales may use tents with a permit requested at least 10 days before the event."
+      ]
+    },
+    {
+      "heading": "Hotel tract on Arapaho Road (096-052)",
+      "items": [
+        "The hotel provides a 30 dB noise level reduction, certified by an acoustical expert, because it lies on the 70 Ldn noise contour.",
+        "The developer confirms with the FAA that the building stays out of the airport's protected surfaces.",
+        "An avigation easement is required."
+      ]
+    }
+  ],
+  "history": {
+    "087-070": "Rezoned 12.586 acres to PD for up to eleven restaurants; later replaced by 089-015",
+    "089-015": "Replaced all uses and standards with a retail use list, 45 ft height and parking ratios",
+    "089-016": "Approved final development plans for the 3.339-acre Homewood Suites hotel tract",
+    "089-017": "Approved final development plans and a restaurant special use permit on 1.751 acres",
+    "096-052": "Approved development plans for a hotel on 4.7985 acres along Arapaho Road",
+    "021-011": "Allowed a brewpub by special use permit on Lot 2 of Addison Oaks"
+  }
+}

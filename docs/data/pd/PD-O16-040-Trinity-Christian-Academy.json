@@ -11,6 +11,12 @@
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2016/O16-040%20TCA%20PD.pdf",
       "date": "2016-10-11",
       "description": "Case 1738-Z: Rezone R-1 (66) to PD (O16-040) for private school with modified development standards"
+    },
+    {
+      "id": "021-13",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/36d981f21c388/pdf",
+      "date": "2021-04-13",
+      "description": "Development plan for the Trinity Christian Academy Middle School Addition, 19.3 acres at 17001 Addison Rd"
     }
   ],
   "uses": [
@@ -125,6 +131,7 @@
     }
   ],
   "history": {
-    "016-040": "Rezoned 41.13 acres from R-1 to a private school PD, 1,574 students"
+    "016-040": "Rezoned 41.13 acres from R-1 to a private school PD, 1,574 students",
+    "021-13": "Approved development plan for the Middle School Addition"
   }
 }

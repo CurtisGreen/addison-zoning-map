@@ -38,6 +38,12 @@
       "description": "Case 1767-Z: Development Plan Approval for multifamily development within PD O16-003"
     },
     {
+      "id": "021-10",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/36d981c163794/pdf",
+      "date": "2021-04-13",
+      "description": "Development plan for Block A of Addison Grove, 17.4 acres south of Belt Line Rd"
+    },
+    {
       "id": "022-21",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2022/O22-21%20-%202022.pdf",
       "date": "2022-08-09",
@@ -940,6 +946,7 @@
     "017-033": "Approved the multifamily development plan",
     "022-21": "Approved the Block D plan: 54 townhome lots and one open space lot",
     "022-47": "Allowed an off-site parking lot at 18 Runyon Road serving 14951 Midway Road",
-    "023-16": "Approved the Block C plan: 34 townhome lots and one open space lot"
+    "023-16": "Approved the Block C plan: 34 townhome lots and one open space lot",
+    "021-10": "Approved the Block A development plan"
   }
 }

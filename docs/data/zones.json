@@ -755,13 +755,26 @@
   },
   "PD 89-015": {
     "kind": "pd",
-    "name": "",
+    "name": "Addison Restaurant Park",
     "base": null,
-    "done": false,
-    "file": "PD-89-015.json",
+    "done": true,
+    "file": "PD-89-015-Addison-Restaurant-Park.json",
     "acres": 9.1,
     "mainOrdinance": "089-015",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "S",
+      "office": "P",
+      "industry": "",
+      "hotel": "P",
+      "daycare": "",
+      "limits": "Max height 45 ft, Front 25 ft"
+    }
   },
   "PD 95-054?": {
     "kind": "pd",
