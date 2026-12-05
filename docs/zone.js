@@ -205,7 +205,8 @@ function renderPdRules(zoneData, base) {
     dimensionTable(group, { zoneData, base, baseDimensions, labelSingle }),
   );
   if (!useTable && !dimensionTables.length) return "";
-  const heading = pd.base ? "Changes from base" : "Other uses and rules";
+  const defaultTitle = pd.base ? "Changes from base" : "Other uses and rules";
+  const heading = escapeHtml(pd.customTitle ?? defaultTitle);
   return `<h2>${heading}</h2>${useTable}${dimensionTables.join("")}`;
 }
 

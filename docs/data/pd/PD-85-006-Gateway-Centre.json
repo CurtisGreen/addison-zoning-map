@@ -1,0 +1,139 @@
+{
+  "id": "PD 85-006",
+  "ordinances": [
+    {
+      "id": "085-006",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-006%20-%201985.pdf",
+      "date": "1985-02-12",
+      "description": "Change zoning from Commercial (C) to Planned Development (PD)"
+    },
+    {
+      "id": "O26-043",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/9bad8923c5124/pdf",
+      "date": "2026-11-10",
+      "description": "Amend PD 085-006 permitted uses to allow for CG uses as defined in the UDC Art. 4.2.7"
+    },
+    {
+      "id": "O26-044",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/9bad8943fc2cd/pdf",
+      "date": "2026-11-10",
+      "description": "Amend PD 085-006 permitted uses and development standards to allow for additional uses."
+    }
+  ],
+  "name": "Gateway Centre",
+  "family": "commercial",
+  "base": "CG",
+  "purpose": "",
+  "customTitle": "Changes from base (Tract 1 only)",
+  "uses": [
+    {
+      "name": "Medical clinic",
+      "permission": "none",
+      "onlyBlocks": ["Tract 1"],
+      "note": "Tract 1 only",
+      "ordinance": "O26-044",
+      "page": 6,
+      "quote": "All uses in the Commercial General (CG) zoning district, except for medical clinic"
+    },
+    {
+      "name": "School, vocational or trade",
+      "permission": "P",
+      "onlyBlocks": ["Tract 1"],
+      "note": "Tract 1 only",
+      "ordinance": "O26-044",
+      "page": 6,
+      "quote": "School, vocational or trade (Defined in Article 7.2: Use-Related Definitions)"
+    },
+    {
+      "name": "Contractor’s office",
+      "permission": "P",
+      "onlyBlocks": ["Tract 1"],
+      "note": "Tract 1 only",
+      "ordinance": "O26-044",
+      "page": 6,
+      "quote": "Contractor’s office (Defined in Article 7.2: Use-Related Definitions)"
+    },
+    {
+      "text": "Dental, orthodontic, optometric, ophthalmologic and audiology services",
+      "group": "Medical and Wellness Services",
+      "permission": "P",
+      "onlyBlocks": ["Tract 1"],
+      "note": "Tract 1 only",
+      "ordinance": "O26-044",
+      "page": 6,
+      "quote": "Dental, Orthodontic, Optometric, Ophthalmologic, and Audiology Services"
+    },
+    {
+      "text": "Therapeutic and rehabilitation services",
+      "group": "Medical and Wellness Services",
+      "permission": "P",
+      "onlyBlocks": ["Tract 1"],
+      "note": "Tract 1 only",
+      "ordinance": "O26-044",
+      "page": 6,
+      "quote": "Therapeutic and Rehabilitation Services"
+    },
+    {
+      "text": "Medical specialty practice",
+      "group": "Medical and Wellness Services",
+      "permission": "P",
+      "onlyBlocks": ["Tract 1"],
+      "note": "Tract 1 only",
+      "ordinance": "O26-044",
+      "page": 6,
+      "quote": "A facility providing specialized outpatient medical services"
+    },
+    {
+      "text": "Pain and sleep medicine services",
+      "group": "Medical and Wellness Services",
+      "permission": "P",
+      "onlyBlocks": ["Tract 1"],
+      "note": "Tract 1 only",
+      "ordinance": "O26-044",
+      "page": 7,
+      "quote": "Pain and Sleep Medicine Services"
+    },
+    {
+      "text": "Behavioral health and nutrition services",
+      "group": "Medical and Wellness Services",
+      "permission": "P",
+      "onlyBlocks": ["Tract 1"],
+      "note": "Tract 1 only",
+      "ordinance": "O26-044",
+      "page": 7,
+      "quote": "Behavioral Health and Nutrition Services"
+    },
+    {
+      "text": "Diagnostic and occupational health services",
+      "group": "Medical and Wellness Services",
+      "permission": "P",
+      "onlyBlocks": ["Tract 1"],
+      "note": "Tract 1 only",
+      "ordinance": "O26-044",
+      "page": 7,
+      "quote": "Diagnostic and Occupational Health Services"
+    },
+    {
+      "text": "Beauty and medical spa services",
+      "group": "Medical and Wellness Services",
+      "permission": "P",
+      "onlyBlocks": ["Tract 1"],
+      "note": "Tract 1 only",
+      "ordinance": "O26-044",
+      "page": 7,
+      "quote": "Beauty and Medical Spa Services"
+    }
+  ],
+  "otherRequirements": [
+    "Tract 1 is 4801-4849 Keller Springs Road, modified in O26-044. Tract 2 is 4851 Keller Springs Road modified in O26-043.",
+    "Medical and wellness services are outpatient only. No hospitals, surgical centers, emergency care, or overnight stays.",
+    "Screen all trash dumpsters with a 6-foot solid wall, including doors.",
+    "Follow the Landscape Department recommendations in Exhibit A to the 1985 ordinance."
+  ],
+  "history": {
+    "085-006": "Rezoned from Commercial to PD for office, warehouse, showroom and restaurant uses",
+    "O26-043": "Tract 2 (4851 Keller Springs Rd): allowed all CG uses",
+    "O26-044": "Tract 1 (4801-4849 Keller Springs Rd): added medical, school and contractor uses; removed medical clinic"
+  },
+  "dimensions": {}
+}

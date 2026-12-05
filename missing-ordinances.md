@@ -47,6 +47,8 @@ Probably old-style numbers or typos in the town data. Check what each one is.
 
 | Ordinance | PD         | Source                                                                                             |
 | --------- | ---------- | -------------------------------------------------------------------------------------------------- |
+| O26-043   | PD 85-006  | Municode (supplied by the user); permalink in the PD file                                          |
+| O26-044   | PD 85-006  | Municode (supplied by the user); permalink in the PD file                                          |
 | O24-022   | PD O26-007 | Municode (downloaded by hand); permalink in the PD file                                            |
 | O24-023   | PD O26-007 | Municode (downloaded by hand); permalink in the PD file                                            |
 | O24-024   | PD O26-007 | Municode (downloaded by hand); permalink in the PD file                                            |

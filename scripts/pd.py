@@ -414,6 +414,9 @@ def check(pd_id, pd):
     if "mustFollowPlan" in pd_data and not isinstance(pd_data["mustFollowPlan"], bool):
         errors.append("mustFollowPlan must be true or false")
 
+    if "customTitle" in pd_data and not (isinstance(pd_data["customTitle"], str) and pd_data["customTitle"].strip()):
+        errors.append("customTitle must be a non-empty string")
+
     for warning in warnings:
         print("WARN  ", warning)
     for error in errors:
