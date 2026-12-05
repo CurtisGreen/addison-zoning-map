@@ -1,0 +1,46 @@
+{
+  "id": "PD 688",
+  "originalName": "Hanover Park",
+  "name": "Hanover Park",
+  "base": null,
+  "family": "commercial",
+  "mustFollowPlan": true,
+  "purpose": "",
+  "uses": [
+    {
+      "text": "Office",
+      "group": "Office",
+      "ordinance": "097-013",
+      "page": 4,
+      "quote": "the development plans which are attached hereto and made a part hereof"
+    }
+  ],
+  "dimensions": {},
+  "sectionNotes": {
+    "uses": "The ordinance lists no uses. Office comes from the attached site plan, which labels the towers as office buildings."
+  },
+  "otherRequirements": [
+    "All storm water must be detained on site.",
+    "The City of Dallas must approve driveway locations along Dallas Parkway.",
+    "A drainage and utility plan showing the phasing of storm drainage and utilities must be approved before any construction permit.",
+    "The plat must dedicate 12 feet of right-of-way along Addison Road."
+  ],
+  "history": {
+    "081-688": "Rezoned all land east of Addison Road from I-1 industrial to C commercial",
+    "097-013": "Created a PD on 17.691 acres; 11.6 acres later became Addison Road Senior Living"
+  },
+  "ordinances": [
+    {
+      "id": "081-688",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1981/688%20-%201981.pdf",
+      "date": "1981-07-28",
+      "description": "Change zoning from Industrial (I-1) to Commercial"
+    },
+    {
+      "id": "097-013",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1997/097-013%20-%201997.pdf",
+      "date": "1997-04-08",
+      "description": "Change zoning from PD (ORD 083-017 & 085-056) and C-1 to Planned Development"
+    }
+  ]
+}

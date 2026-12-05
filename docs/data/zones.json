@@ -1114,13 +1114,27 @@
   },
   "PD 688": {
     "kind": "pd",
-    "name": "",
+    "name": "Hanover Park",
     "base": null,
-    "done": false,
-    "file": "PD-688.json",
+    "done": true,
+    "file": "PD-688-Hanover-Park.json",
     "acres": 5.7,
     "mainOrdinance": "081-688",
-    "placeTypes": ["High Intensity Urban Center"]
+    "placeTypes": ["High Intensity Urban Center"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "P*",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "mustFollowPlan": true,
+      "limits": ""
+    }
   },
   "PD 01-002": {
     "kind": "pd",
