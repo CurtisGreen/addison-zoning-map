@@ -48,7 +48,11 @@ function renderHeading(zoneData) {
   const purpose = zoneData.purpose
     ? `<p>“${escapeHtml(zoneData.purpose)}”</p>`
     : "";
-  return `<h1>${escapeHtml(zoneTitle(zoneData))}</h1>${purpose}`;
+  const original =
+    zoneData.originalName && zoneData.originalName !== zoneData.name
+      ? `<p class="muted original-name">Originally ${escapeHtml(zoneData.originalName)}</p>`
+      : "";
+  return `<h1>${escapeHtml(zoneTitle(zoneData))}</h1>${original}${purpose}`;
 }
 
 function renderFacts(zoneData, base) {

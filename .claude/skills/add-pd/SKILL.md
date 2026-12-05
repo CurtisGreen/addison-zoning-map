@@ -58,6 +58,7 @@ Scripts may create new files in `docs/data` but must not overwrite or modify exi
 ```json
 {
   "id": "PD 461",
+  "originalName": "Brookhaven Club",
   "name": "Brookhaven Club",
   "base": "CL",
   "purpose": "",
@@ -112,7 +113,8 @@ Rules:
 - **`acres` in `zones.json`** = the area of the PD's polygon on the town map, which is the value already there; leave it unchanged. Compare it with the acreage in the latest ordinance that states one, rounded to 0.1 (31.608 -> 31.6). When the two differ, say so in the step 6 report, with both numbers. Do not change `acres` to match the ordinance, and add no note for it.
 - **`curtisNotes`** = the user's own commentary, shown above Allowed uses. Never write or change one, even to flag a missing exhibit or an undecided base: put that in the report, and log missing documents in `missing-ordinances.md`. Only the user, in so many words, may ask for one.
 - **`history`** (optional) = a short description per ordinance, keyed by ordinance id, for the "History" list at the bottom of the page. Without it the page shows the town map's own description of the ordinance. Write what the ordinance did, in under 15 words, leading with its most substantive change (height or parking only when that was the change). No trailing period on a single sentence.
-- **`name`** = the development name the ordinance uses, if any. If it uses none, pick the name the development is commonly known by, looking only in the ordinances themselves (plan and exhibit titles, the applicant's business name, the town map's descriptions and addresses); do not search the web for it unless the user asks. Say in the report where the name came from. If you find none, use `""`.
+- **`originalName`** = the development name the PD's own ordinance uses, if any. If it uses none, pick the name the development was known by when the PD was created, looking only in the ordinances themselves (plan and exhibit titles, the applicant's business name, the town map's descriptions and addresses); do not search the web for it unless the user asks. Say in the report where the name came from. If you find none, use `""`. The site shows it as "Originally ..." under the title when it differs from `name`.
+- **`name`** = the development's current name. Only the user knows it: when they have not given one, set it to `originalName`. Never replace a `name` the user set. The PD's file is named from `name`.
 - **`purpose`** = the ordinance's own purpose or intent sentence, word for word (the site shows it in quotation marks). Shorten only by cutting words and marking the cut with `…`. Use `""` if the ordinance states none. The checker looks for it in the ordinance text.
 - Plain short text in neutral terms (house, townhouse, apartment, condominium), except inside quotes. No marketing words.
 

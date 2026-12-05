@@ -135,6 +135,7 @@ export async function getZoneData(zoneId) {
     zoneId,
     kind: "pd",
     name: pdData?.name || zone.name,
+    originalName: pdData?.originalName,
     purpose: pdData?.purpose,
     base: pdData?.base,
     sources: pdFile.ordinances.map((ordinance) => ({
