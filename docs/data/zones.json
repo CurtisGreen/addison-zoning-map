@@ -449,10 +449,10 @@
   },
   "PD 92-037": {
     "kind": "pd",
-    "name": "Addison Plaza",
+    "name": "Addison Plaza Retail",
     "base": null,
     "done": true,
-    "file": "PD-92-037-Addison-Plaza.json",
+    "file": "PD-92-037-Addison-Plaza-Retail.json",
     "acres": 24.1,
     "mainOrdinance": "092-037",
     "placeTypes": ["Urban Village"],
@@ -1221,13 +1221,26 @@
   },
   "PD 85-026": {
     "kind": "pd",
-    "name": "",
+    "name": "Addison Plaza Office",
     "base": null,
-    "done": false,
-    "file": "PD-85-026.json",
+    "done": true,
+    "file": "PD-85-026-Addison-Plaza-Office.json",
     "acres": 4.6,
     "mainOrdinance": "085-026",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD 84-021": {
     "kind": "pd",

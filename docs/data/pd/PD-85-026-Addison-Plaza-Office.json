@@ -1,0 +1,52 @@
+{
+  "id": "PD 85-026",
+  "name": "Addison Plaza Office",
+  "base": null,
+  "family": "commercial",
+  "purpose": "",
+  "pdUsesOnly": true,
+  "uses": [
+    {
+      "text": "Office",
+      "group": "Office",
+      "ordinance": "097-037",
+      "page": 1,
+      "quote": "with the following use allowed on the property : Office."
+    }
+  ],
+  "dimensions": {},
+  "otherRequirements": [
+    "A landscaping plan with a buffer of six-inch caliper Live Oak trees, 20 feet on-center, must be approved before a building permit.",
+    "The north driveway must be at the property line, with a nonexclusive ingress-egress easement serving this site and the adjacent property.",
+    "Utility and drainage easements are required along the north property line.",
+    "On-site storm-water detention is required.",
+    "The site must be platted before a building permit.",
+    "A lighting plan must be approved by staff before a building permit.",
+    "The owner must repair any damage to the wall between this site and the Valley of Bent Tree property to the east."
+  ],
+  "history": {
+    "085-026": "Rezoned from PD-TH to PD-Office with 31 ft height and 65 ft east setback",
+    "096-057": "Allowed office/service/showroom, required development plans, and replaced special conditions",
+    "097-037": "Limited use to office and replaced special conditions"
+  },
+  "ordinances": [
+    {
+      "id": "085-026",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-026%20-%201985.pdf",
+      "date": "1985-05-14",
+      "description": "Change zoning from PD-TH to PD-Office"
+    },
+    {
+      "id": "096-057",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1996/096-057%20-%201996.pdf",
+      "date": "1996-11-11",
+      "description": "Amendment to an existing PD (086-026) provide for revised allowed uses, approval of development plans, revised special conditions"
+    },
+    {
+      "id": "097-037",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1997/097-037%20-%201997.pdf",
+      "date": "1997-09-09",
+      "description": "Amend ORD 096-057 to provide for revised allowed uses and revised special conditions"
+    }
+  ]
+}
