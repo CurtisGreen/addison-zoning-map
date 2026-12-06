@@ -14,11 +14,11 @@ Last checked against the Town GIS: 2026-12-01.
 | Document                                                                                                                                                                            | PD         | Why                                                                                                                                                                                                                                                            |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Development plans attached to ordinance 084-010                                                                                                                                     | PD 84-010  | The ordinance's only use rule is to follow them; the town PDF lacks them                                                                                                                                                                                       |
+| Development plans attached to ordinance 084-076                                                                                                                                     | PD 84-076  | Section 2 says the property is improved per attached plans and lists no uses; the PDF has no plan (pages 5-6 are blank)                                                                                                                                        |
 | Attachment "A" and development plans attached to ordinance 083-033                                                                                                                  | PD 83-033  | The ordinance's only use rule is to follow them; the town PDF lacks them                                                                                                                                                                                       |
 | Exhibit to ordinance 084-016 (on-street parking on Broadway)                                                                                                                        | PD 83-033  | It names the properties and the pro-rata method; the PDF page is blank                                                                                                                                                                                         |
 | Definitive Agreements with Quadrant Enterprises (QIP), September 9, 2025                                                                                                            | PD O26-007 | O26-007 says they may add development conditions                                                                                                                                                                                                               |
 | Attachment "A" (development plans and preliminary plat with building lines) to ordinance 077-386                                                                                    | PD 386     | The ordinance makes the plat building lines minimum requirements (Section 3(b)); the town PDF has only the two field-note pages after the ordinance text                                                                                                       |
-| Ordinances 459 and 460                                                                                                                                                              | PD 461     | 078-461 ties its phasing to land zoned by them                                                                                                                                                                                                                 |
 | Ordinance or approval that split about 8.1 acres (PD 85-003) off the 31.6 acres of ordinance 460, between 1978-12 and 1984-04                                                       | PD 85-003  | 085-003 and the 1984 permits (084-022, 084-079) already treat the tract as 8.1 acres; no ordinance on the town map (searched 1978-1993 within 800 m and by 460, 459, 461, Chenoweth, Forum, Beltway) records the split                                         |
 | Ordinance for the recent development on the west half of the PD 094-043 site                                                                                                        | PD 094-043 | The user saw new building there; no ordinance on the town map covers it                                                                                                                                                                                        |
 | Conditions 1 to 6 of ordinance 094-043                                                                                                                                              | PD 094-043 | The PDF skips from the legal description (page 2) to condition 7 (page 3); the permit is for 3820 Belt Line Rd, not this site                                                                                                                                  |
@@ -32,41 +32,41 @@ Probably old-style numbers or typos in the town data. Check what each one is.
 
 | PD         | Code   |
 | ---------- | ------ |
-| PD 004-001 | 509    |
 | PD 007-034 | 84     |
-| PD 12-039  | 269    |
 | PD 566     | 566    |
-| PD 601     | 84-005 |
 | PD 760     | 760    |
-| PD 83-007  | 83-046 |
 | PD 86-023  | O      |
 | PD 92-058  | 92-058 |
 | PD O16-003 | O25    |
 
 ## Found
 
-| Ordinance | PD         | Source                                                                                             |
-| --------- | ---------- | -------------------------------------------------------------------------------------------------- |
-| O26-043   | PD 85-006  | Municode (supplied by the user); permalink in the PD file                                          |
-| O26-044   | PD 85-006  | Municode (supplied by the user); permalink in the PD file                                          |
-| O24-022   | PD O26-007 | Municode (downloaded by hand); permalink in the PD file                                            |
-| O24-023   | PD O26-007 | Municode (downloaded by hand); permalink in the PD file                                            |
-| O24-024   | PD O26-007 | Municode (downloaded by hand); permalink in the PD file                                            |
-| O24-027   | PD 23-39   | Municode (downloaded by hand); permalink in the PD file                                            |
-| O24-028   | PD 007-034 | Municode (downloaded by hand); permalink in the PD file                                            |
-| O24-032   | PD 22-03   | Municode (downloaded by hand); permalink in the PD file                                            |
-| O24-035   | PD O26-001 | Municode (downloaded by hand); permalink in the PD file                                            |
-| O25-025   | PD O25-025 | Municode (downloaded by hand); permalink in the PD file                                            |
-| O25-026   | PD O26-001 | Municode (downloaded by hand); permalink in the PD file                                            |
-| O26-001   | PD O26-001 | Municode (downloaded by hand); permalink in the PD file                                            |
-| O26-034   | PD O26-034 | Municode (downloaded by hand); permalink in the PD file                                            |
-| O26-022   | PD 23-03   | Municode (downloaded by hand); permalink in the PD file                                            |
-| O20-08    | PD 23-03   | Municode link (not on the town GIS); link in the PD file                                           |
-| O20-53    | PD 23-39   | Municode link (not on the town GIS); link in the PD file                                           |
-| 092-058   | PD 92-058  | Municode link (not on the town GIS); link in the PD file                                           |
-| O26-023   | PD 85-100  | Municode (downloaded by hand); permalink in the PD file                                            |
-| O26-031   | PD 92-037  | Municode (downloaded by hand); permalink in the PD file                                            |
-| O26-007   | PD O26-007 | Municode MuniDocs (downloaded by hand); not on the Town GIS, no 2026 folder on its document server |
-| 082-827   | PD 83-033  | Municode MuniDocs (downloaded by hand, "827 - 1982.pdf"); the town data calls it "827"             |
-| 078-426   | PD 83-033  | Municode MuniDocs (downloaded by hand, "426 - 1978.pdf"); not on the Town GIS                      |
-| 084-016   | PD 83-033  | Municode MuniDocs (downloaded by hand); not on the Town GIS                                        |
+| Ordinance | PD         | Source                                                                                                  |
+| --------- | ---------- | ------------------------------------------------------------------------------------------------------- |
+| O26-043   | PD 85-006  | Municode (supplied by the user); permalink in the PD file                                               |
+| O26-044   | PD 85-006  | Municode (supplied by the user); permalink in the PD file                                               |
+| O24-022   | PD O26-007 | Municode (downloaded by hand); permalink in the PD file                                                 |
+| O24-023   | PD O26-007 | Municode (downloaded by hand); permalink in the PD file                                                 |
+| O24-024   | PD O26-007 | Municode (downloaded by hand); permalink in the PD file                                                 |
+| O24-027   | PD 23-39   | Municode (downloaded by hand); permalink in the PD file                                                 |
+| O24-028   | PD 007-034 | Municode (downloaded by hand); permalink in the PD file                                                 |
+| O24-032   | PD 22-03   | Municode (downloaded by hand); permalink in the PD file                                                 |
+| O24-035   | PD O26-001 | Municode (downloaded by hand); permalink in the PD file                                                 |
+| O25-025   | PD O25-025 | Municode (downloaded by hand); permalink in the PD file                                                 |
+| O25-026   | PD O26-001 | Municode (downloaded by hand); permalink in the PD file                                                 |
+| O26-001   | PD O26-001 | Municode (downloaded by hand); permalink in the PD file                                                 |
+| O26-034   | PD O26-034 | Municode (downloaded by hand); permalink in the PD file                                                 |
+| O26-022   | PD 23-03   | Municode (downloaded by hand); permalink in the PD file                                                 |
+| O20-08    | PD 23-03   | Municode link (not on the town GIS); link in the PD file                                                |
+| O20-53    | PD 23-39   | Municode link (not on the town GIS); link in the PD file                                                |
+| 092-058   | PD 92-058  | Municode link (not on the town GIS); link in the PD file                                                |
+| O26-023   | PD 85-100  | Municode (downloaded by hand); permalink in the PD file                                                 |
+| O26-031   | PD 92-037  | Municode (downloaded by hand); permalink in the PD file                                                 |
+| O26-007   | PD O26-007 | Municode MuniDocs (downloaded by hand); not on the Town GIS, no 2026 folder on its document server      |
+| 082-827   | PD 83-033  | Municode MuniDocs (downloaded by hand, "827 - 1982.pdf"); the town data calls it "827"                  |
+| 078-426   | PD 83-033  | Municode MuniDocs (downloaded by hand, "426 - 1978.pdf"); not on the Town GIS                           |
+| 084-016   | PD 83-033  | Municode MuniDocs (downloaded by hand); not on the Town GIS                                             |
+| 079-509   | PD 004-001 | Municode link (not on the town GIS); link in the PD file                                                |
+| 076-269   | PD 12-039  | Municode link (not on the town GIS); link in the PD file                                                |
+| 083-046   | PD 83-007  | Municode link (not on the town GIS); link in the PD file                                                |
+| 084-005   | PD 739     | Municode link (not on the town GIS); the town map lists it under PD 601 by mistake; link in the PD file |

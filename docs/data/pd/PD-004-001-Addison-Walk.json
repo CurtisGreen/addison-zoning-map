@@ -383,9 +383,16 @@
     "Front and side walls must be brick or stone veneer."
   ],
   "history": {
-    "004-001": "Rezoned 6.8907 acres from Local Retail to PD with a retail and office use list"
+    "004-001": "Rezoned 6.8907 acres from Local Retail to PD with a retail and office use list",
+    "079-509": "Rezoned 8 acres from Industrial to Local Retail"
   },
   "ordinances": [
+    {
+      "id": "079-509",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a0d2c24a9/pdf",
+      "date": "1979-06-12",
+      "description": "Change zoning from Industrial (I-1) to Local Retail (LR)"
+    },
     {
       "id": "004-001",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2004/004-001%20-%202004.pdf",

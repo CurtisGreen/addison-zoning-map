@@ -1,0 +1,130 @@
+{
+  "id": "PD 011-002",
+  "name": "Methodist Hospital",
+  "base": null,
+  "family": "commercial",
+  "purpose": "",
+  "pdUsesOnly": true,
+  "uses": [
+    {
+      "text": "Hospital, with emergency room but no trauma unit",
+      "note": "Special use permit for hospital granted by the ordinance",
+      "ordinance": "009-004",
+      "page": 5,
+      "quote": "Hospital with and including an emergency room but not a trauma unit"
+    },
+    {
+      "text": "Medical and other offices",
+      "ordinance": "009-004",
+      "page": 5,
+      "quote": "Medical and other offices"
+    },
+    {
+      "text": "Parking, including surface parking and below-grade parking structure",
+      "ordinance": "009-004",
+      "page": 5,
+      "quote": "Parking including without limitation surface parking and a below grade parking"
+    }
+  ],
+  "dimensions": {
+    "frontSetbackMin": {
+      "value": 25,
+      "ordinance": "009-004",
+      "page": 5,
+      "quote": "set back from any public rightofway"
+    },
+    "sideSetbackMin": {
+      "value": 25,
+      "note": "Parking structure side setbacks are instead 0 ft on Tract I, 10 ft on Tract II",
+      "ordinance": "009-004",
+      "page": 5,
+      "quote": "set back from all property lines which are interior to Tract I a minimum of twentyfive 25 feet"
+    },
+    "heightMax": {
+      "value": {
+        "Tract I": 80,
+        "Tract II": 60
+      },
+      "note": "Excludes parapet walls, penthouse structures and similar structures. The Phase I hospital on Tract I may not exceed 55 ft",
+      "partNotes": {},
+      "ordinance": "009-004",
+      "page": 5,
+      "quote": "shall not exceed eighty 80 feet exclusive of parapet"
+    },
+    "floorAreaMax": {
+      "value": {
+        "Tract I Phase I": 108500
+      },
+      "ordinance": "009-004",
+      "page": 4,
+      "quote": "1 500 8 gross square feet"
+    }
+  },
+  "parking": [
+    {
+      "use": "Medical office",
+      "requirement": "5 per 1,000 sq ft",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 200,
+          "unit": "sq ft GFA"
+        }
+      ],
+      "ordinance": "009-004",
+      "page": 6,
+      "quote": "one space per 200 square feet of medical"
+    },
+    {
+      "use": "Hospital",
+      "requirement": "1 per patient bed plus 1 per day-shift employee (3 employees per bed)",
+      "rates": [
+        {
+          "spaces": 4,
+          "per": 1,
+          "unit": "patient bed"
+        }
+      ],
+      "ordinance": "009-004",
+      "page": 6,
+      "quote": "for each hospital patient bed"
+    }
+  ],
+  "otherRequirements": [
+    "Tract I adds 1 ft of setback for each 2 ft of height above 69 ft",
+    "Each phase needs an approved development plan that follows the Concept Plan.",
+    "A traffic study is required with each development plan.",
+    "No more than 3 driveways onto Addison Road from Tract I.",
+    "Buildings and parking structures may use only brick, stone, concrete panels and glass facades.",
+    "Landscaping must total 20 percent across Tracts I and II.",
+    "Tract I needs an 8 ft masonry screening wall and a row of evergreen trees along Addison Road.",
+    "Overhead power lines along Addison Road must be buried.",
+    "A sustainability checklist is required with each building permit application.",
+    "Tract I must dedicate 11 ft of right-of-way on Addison Road and 4 ft on Sojourn Drive."
+  ],
+  "history": {
+    "009-004": "Rezoned from Local Retail to PD for a hospital, medical offices and parking",
+    "011-002": "Allowed zero-foot setback for parking structures on Tract I, with extra requirements",
+    "012-039": "Added Tract III for surface parking and replaced the Tract I development plan"
+  },
+  "ordinances": [
+    {
+      "id": "009-004",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2009/009-004%20Methodist%20Spinal%20Hospital.pdf",
+      "date": "2009-04-14",
+      "description": "Change zoning from Local Retail (LR) to Planned Development (PD) district and SUP for Hospital use medical office, office parking, and related uses."
+    },
+    {
+      "id": "011-002",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2011/011-002%20MHSS%20Addison%20LP%20revised%20lot%20line.pdf",
+      "date": "2011-01-11",
+      "description": "Amend ORD 009-004 to revise lot line on Tract 1 from 10 ft to 0 ft and to eliminate a requirement for a ten (10) foot landscape buffer."
+    },
+    {
+      "id": "012-039",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2012/012-039%2C%20amending%20zoning%20ordinance%20Methodist%20Hospital.pdf",
+      "date": "2012-06-12",
+      "description": "Changing the Zoning Classification on an approximately 1.73 ac tract of land"
+    }
+  ]
+}

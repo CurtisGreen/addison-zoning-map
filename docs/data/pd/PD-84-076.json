@@ -1,5 +1,17 @@
 {
   "id": "PD 84-076",
+  "originalName": "",
+  "name": "",
+  "base": null,
+  "purpose": "",
+  "uses": [],
+  "dimensions": {},
+  "otherRequirements": [
+    "The property must be deed restricted to let restaurant patrons use the office parking on the site."
+  ],
+  "history": {
+    "084-076": "Rezoned about 5.4 acres from Local Retail to PD, with plans and extra requirements"
+  },
   "ordinances": [
     {
       "id": "084-076",

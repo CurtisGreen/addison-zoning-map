@@ -989,13 +989,26 @@
   },
   "PD 83-007": {
     "kind": "pd",
-    "name": "",
+    "name": "Spectrum Center",
     "base": null,
-    "done": false,
-    "file": "PD-83-007.json",
+    "done": true,
+    "file": "PD-83-007-Spectrum-Center.json",
     "acres": 7.3,
     "mainOrdinance": "083-007",
-    "placeTypes": ["High Intensity Urban Center", "Urban Village"]
+    "placeTypes": ["High Intensity Urban Center", "Urban Village"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "S",
+      "limits": "Max floor area: office 458,937 sq ft, retail 50,000 sq ft, restaurant 20,000 sq ft"
+    }
   },
   "PD 84-100": {
     "kind": "pd",
@@ -1009,13 +1022,26 @@
   },
   "PD 011-002": {
     "kind": "pd",
-    "name": "",
+    "name": "Methodist Hospital",
     "base": null,
-    "done": false,
-    "file": "PD-011-002.json",
+    "done": true,
+    "file": "PD-011-002-Methodist-Hospital.json",
     "acres": 6.9,
     "mainOrdinance": "011-002",
-    "placeTypes": ["High Intensity Urban Center"]
+    "placeTypes": ["High Intensity Urban Center"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Max height: Tract I 80 ft, Tract II 60 ft. Front setback 25 ft"
+    }
   },
   "PD 85-006": {
     "kind": "pd",
@@ -1119,11 +1145,23 @@
     "kind": "pd",
     "name": "",
     "base": null,
-    "done": false,
+    "done": true,
     "file": "PD-84-076.json",
     "acres": 5.7,
     "mainOrdinance": "084-076",
-    "placeTypes": ["Urban Village", "Residential Living"]
+    "placeTypes": ["Urban Village", "Residential Living"],
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD 688": {
     "kind": "pd",
@@ -1713,13 +1751,26 @@
   },
   "PD 12-039": {
     "kind": "pd",
-    "name": "",
+    "name": "Methodist Hospital Parking",
     "base": null,
-    "done": false,
-    "file": "PD-12-039.json",
+    "done": true,
+    "file": "PD-12-039-Methodist-Hospital-Parking.json",
     "acres": 1.8,
     "mainOrdinance": "012-039",
-    "placeTypes": ["High Intensity Urban Center"]
+    "placeTypes": ["High Intensity Urban Center"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD 84-094": {
     "kind": "pd",

@@ -1,0 +1,43 @@
+{
+  "id": "PD 12-039",
+  "name": "Methodist Hospital Parking",
+  "base": null,
+  "family": "commercial",
+  "purpose": "",
+  "pdUsesOnly": true,
+  "uses": [
+    {
+      "text": "Surface parking in connection with the hospital",
+      "ordinance": "012-039",
+      "page": 4,
+      "quote": "surface parking only in connection with the use and occupancy of Tract"
+    }
+  ],
+  "dimensions": {},
+  "otherRequirements": [
+    "Overhead power lines along Addison Road must be buried.",
+    "Driveway locations need a traffic impact analysis, and driveways and deceleration lanes need Public Works approval.",
+    "On-site storm water detention is required, with no added off-site drainage.",
+    "Each phase needs a revised landscaping plan showing Tract I and Tract II keep 20% landscaping.",
+    "Mechanical equipment and loading areas must be screened from public right-of-way and adjacent properties.",
+    "Fire hydrants go at 300-foot intervals along fire lanes."
+  ],
+  "history": {
+    "076-269": "Zoned newly annexed land north of Keller Springs Road Industrial and Commercial",
+    "012-039": "Rezoned 1.7 acres from Local Retail to PD 009-004, for surface parking only"
+  },
+  "ordinances": [
+    {
+      "id": "076-269",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a7cbc5ec0/pdf",
+      "date": "1976-07-13",
+      "description": "Zone annexed land north of Keller Springs Road as Industrial (I-1) and Commercial (C)"
+    },
+    {
+      "id": "012-039",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2012/012-039%2C%20amending%20zoning%20ordinance%20Methodist%20Hospital.pdf",
+      "date": "2012-06-12",
+      "description": "Changing the Zoning Classification on an approximately 1.73 ac tract of land"
+    }
+  ]
+}

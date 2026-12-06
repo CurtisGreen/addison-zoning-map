@@ -39,7 +39,14 @@ python scripts/pd.py fetch "PD 461"
 
 It downloads each ordinance in the PD's chain to `pdfs/<id>/`, writes page text to `pdfs/<id>/<ordinance>/pNNN.txt` (OCR for scanned pages, marked `[OCR]`), into the ignored `pdfs/` folder. A dead town link is retried one year either side; when that works, `fetch` prints the working URL, so put it in the PD file. If an ordinance has no URL, tell the user; do not search the web for it unless they ask. Add every ordinance or attachment you need but cannot get (no PDF, an exhibit missing from the PDF, a document the ordinance relies on) to `missing-ordinances.md`, with the PD and where it is cited; move it to "Found" when the user supplies it.
 
-After the chain it lists the town-map ordinances whose point lies inside the PD's polygon but that the chain lacks. The zoning layer's chain is often incomplete, and these points are the only link to the land. `fetch` downloads each one, prints its Section 1, and flags `NAMES THIS PD` when its text cites the PD's ordinance; read every flagged one in full. Open and read every one before deciding, because a title or file name can hide an amendment (011-062, titled a beer and wine permit, restates PD 626's use list). One belongs if it amends or restates the PD, is a site plan for it, or sets its uses or standards; a permit for a single tenant (restaurant, alcohol, gasoline station) does not. Add the ones that belong to the PD's `ordinances` (id, url, date and description from `gis_api.py ordinances`) and read them with the rest; if the PD is made of separate ordinances for different lots, say so. Tell the user which you added and which you skipped, and why.
+### Review the polygon ordinances
+
+After the chain, `fetch` lists the town-map ordinances whose point lies inside the PD's polygon but that the chain lacks. They are the only link to the land, and the chain is often incomplete. `fetch` downloads each one and flags `NAMES THIS PD`.
+
+- Read the full text of every one. The printed Section 1 and the title are not enough: 011-062, titled a beer and wine permit, restates PD 626's use list.
+- It belongs if it amends or restates the PD, is a site plan for it, or changes how a use is treated on the PD's land (not allowed to special use permit, or allowed to permit required). A permit, sign exception or other approval for one tenant that changes nothing for the PD does not.
+- Add the ones that belong to the PD's `ordinances` (id, url, date and description from `gis_api.py ordinances`) and read them with the rest. Say if the PD is made of separate ordinances for different lots.
+- The step 6 report lists every polygon ordinance with belongs or skipped and one reason.
 
 ## 3. Read
 
@@ -112,7 +119,7 @@ Rules:
 - **`acresWithRoads`** = the acreage the ordinance states, only when its boundary encloses the roads inside the PD (the map's acreage leaves roads out). The site shows it as "46.4 acres (59.6 including roads)". Leave it out otherwise.
 - **`acres` in `zones.json`** = the area of the PD's polygon on the town map, which is the value already there; leave it unchanged. Compare it with the acreage in the latest ordinance that states one, rounded to 0.1 (31.608 -> 31.6). When the two differ, say so in the step 6 report, with both numbers. Do not change `acres` to match the ordinance, and add no note for it.
 - **`curtisNotes`** = the user's own commentary, shown above Allowed uses. Never write or change one, even to flag a missing exhibit or an undecided base: put that in the report, and log missing documents in `missing-ordinances.md`. Only the user, in so many words, may ask for one.
-- **`history`** (optional) = a short description per ordinance, keyed by ordinance id, for the "History" list at the bottom of the page. Without it the page shows the town map's own description of the ordinance. Write what the ordinance did, in under 15 words, leading with its most substantive change (height or parking only when that was the change). No trailing period on a single sentence.
+- **`history`** (optional) = a short description per ordinance, keyed by ordinance id, for the "History" list at the bottom of the page. Without it the page shows the town map's own description of the ordinance. Write what the ordinance did, in under 15 words, leading with its most substantive change (height or parking only when that was the change). No trailing period on a single sentence. Do not count conditions or items (not "three conditions"); say "extra requirements" and use a comma before the last item of a list of three or more.
 - **`originalName`** = the development name the PD's own ordinance uses, if any. If it uses none, pick the name the development was known by when the PD was created, looking only in the ordinances themselves (plan and exhibit titles, the applicant's business name, the town map's descriptions and addresses); do not search the web for it unless the user asks. Say in the report where the name came from. If you find none, use `""`. The site shows it as "Originally ..." under the title when it differs from `name`.
 - **`name`** = the development's current name. Only the user knows it: when they have not given one, set it to `originalName`. Never replace a `name` the user set. The PD's file is named from `name`.
 - **`purpose`** = the ordinance's own purpose or intent sentence, word for word (the site shows it in quotation marks). Shorten only by cutting words and marking the cut with `…`. Use `""` if the ordinance states none. The checker looks for it in the ordinance text.
@@ -151,6 +158,7 @@ It sets `done`, `name`, `base`, `family` and `file` in `zones.json`, renames the
 
 Tell the user, in a few lines:
 
+- every polygon ordinance, read in full, with belongs or skipped and why
 - numbers to check (see step 3), first
 - base district (and the old district it came from), or why it is `null`
 - number of use changes (or allowed uses, if `pdUsesOnly`) and dimension values

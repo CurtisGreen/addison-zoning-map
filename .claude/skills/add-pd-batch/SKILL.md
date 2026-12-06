@@ -45,6 +45,7 @@ Use one fork per PD, in parallel. A fork's brief names the PD, the ordinance id 
 
 - Edit only its own PD file, `pdfs/` and `tmp/`. Never touch `zones.json`, `docs/index.html`, `missing-ordinances.md`, `scripts/`, skills, popups or git, and never run prettier.
 - Never write `curtisNotes`.
+- Read every polygon ordinance in full and report each with belongs or skipped and why.
 - Report in short: base, counts, every note, acreage (map against ordinance), the checker's `zones.json` UPDATE lines, popup values, the name and its source, and anything unverified.
 
 An ordinance that only adds history to a PD (no new rules) needs no fork.

@@ -13,6 +13,12 @@
       "description": "Change zoning from Commercial (C) to Planned Development (PD)"
     },
     {
+      "id": "084-005",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73831cc4f9e/pdf",
+      "date": "1984-02-14",
+      "description": "Amend ORD 739 to change the building height restriction and parking stall size"
+    },
+    {
       "id": "096-042",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1996/096-042%20-%201996.pdf",
       "date": "1996-09-10",
@@ -279,6 +285,7 @@
   ],
   "history": {
     "081-739": "Rezoned 12.969 acres from Commercial to a PD for retail and office uses",
-    "096-042": "Rewrote the special conditions: 16-story limit and revised Phase III plans"
+    "096-042": "Rewrote the special conditions: 16-story limit and revised Phase III plans",
+    "084-005": "Set a 16-story height limit and 25% of parking stalls at 8 by 16 ft"
   }
 }
