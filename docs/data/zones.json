@@ -941,13 +941,26 @@
   },
   "PD 004-001": {
     "kind": "pd",
-    "name": "",
+    "name": "Addison Walk",
     "base": null,
-    "done": false,
-    "file": "PD-004-001.json",
+    "done": true,
+    "file": "PD-004-001-Addison-Walk.json",
     "acres": 7.4,
     "mainOrdinance": "004-001",
-    "placeTypes": ["Urban Village", "High Intensity Urban Center"]
+    "placeTypes": ["Urban Village", "High Intensity Urban Center"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "S",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Max height 2.5 stories, Front 25 ft"
+    }
   },
   "PD 006-047": {
     "kind": "pd",
@@ -1126,13 +1139,14 @@
       "residential": "",
       "residentialPermit": "",
       "adu": "",
+      "residentialCode": "P*",
+      "mustFollowPlan": true,
       "retail": "",
       "restaurant": "",
       "office": "P*",
       "industry": "",
       "hotel": "",
       "daycare": "",
-      "mustFollowPlan": true,
       "limits": ""
     }
   },

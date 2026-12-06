@@ -228,8 +228,9 @@ function renderHistory(zoneData, base) {
   });
   const legacy = zoneData.pdData?.legacyBase;
   if (legacy) {
-    const district = base.districts[zoneData.base];
-    const text = `UDC replaces legacy ${legacy} with ${district.name} (${zoneData.base})`;
+    const udc = zoneData.base ?? zoneData.pdData.legacyUdc;
+    const district = base.districts[udc];
+    const text = `UDC replaces legacy ${legacy} with ${district.name} (${udc})`;
     const link = externalLink({ label: `Ord. ${base.udcMap.ordinance}` });
     rows.push(
       `<tr><td>${base.udcMap.date.slice(0, 4)}</td><td>${escapeHtml(text)}</td><td class="source">${link}</td></tr>`,
