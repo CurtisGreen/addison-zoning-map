@@ -1,0 +1,156 @@
+{
+  "id": "PD 94-006",
+  "ordinances": [
+    {
+      "id": "084-093",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-093%20-%201984.pdf",
+      "date": "1984-11-27",
+      "description": "Change zoning from Residential (R-1) to Planned Development (PD)"
+    },
+    {
+      "id": "094-006",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1994/094-006%20-%201994.pdf",
+      "date": "1994-01-11",
+      "description": "Amend ORD 084-093 to change use from Garden Office to Single Family Residential"
+    }
+  ],
+  "originalName": "Celestial Place",
+  "name": "Celestial Place",
+  "family": "residential",
+  "base": null,
+  "purpose": "",
+  "pdUsesOnly": true,
+  "uses": [
+    {
+      "text": "Single-family residence",
+      "ordinance": "094-006",
+      "page": 2,
+      "quote": "A single family residence."
+    },
+    {
+      "text": "Accessory buildings, including a private garage and servants quarters",
+      "permission": "A",
+      "note": "Front setback: 60 ft, Side: 5 ft, Coverage: less than 50% of the backyard. Only for servants employed on the premises.",
+      "ordinance": "094-006",
+      "page": 2,
+      "quote": "Accessory buildings, including a private garage, bonafide servants quarters"
+    },
+    {
+      "text": "Temporary metal storage buildings under 600 sq ft",
+      "permission": "T",
+      "note": "Can't be visible from any public right-of-way.",
+      "ordinance": "094-006",
+      "page": 2,
+      "quote": "Temporary metal buildings of less than 600 square feet"
+    },
+    {
+      "text": "Temporary construction buildings and real estate field offices",
+      "permission": "T",
+      "ordinance": "094-006",
+      "page": 2,
+      "quote": "Temporary buildings to be used for construction purposes"
+    },
+    {
+      "text": "Uses customarily incidental to a dwelling, including home occupations",
+      "permission": "A",
+      "note": "Secondary use only, by persons of the immediate family.",
+      "ordinance": "094-006",
+      "page": 2,
+      "quote": "The uses customarily incidental to any of the above uses"
+    },
+    {
+      "text": "Day nursery",
+      "note": "No more than four children not related by blood at one time.",
+      "ordinance": "094-006",
+      "page": 2,
+      "quote": "Day Nursery where not more than four children, not related by blood, are kept at one time."
+    }
+  ],
+  "dimensions": {
+    "frontSetbackMin": {
+      "value": 15,
+      "ordinance": "094-006",
+      "page": 3,
+      "quote": "Front .................15 feet"
+    },
+    "rearSetbackMin": {
+      "value": 10,
+      "ordinance": "094-006",
+      "page": 3,
+      "quote": "Rear ..................i0 feet"
+    },
+    "sideSetbackMin": {
+      "value": 0,
+      "note": "Houses must still be at least 10 ft apart.",
+      "ordinance": "094-006",
+      "page": 3,
+      "quote": "can be between I0 and 0, as long as there is at least i0 feet separation between each house"
+    },
+    "heightMax": {
+      "value": 29,
+      "ordinance": "094-006",
+      "page": 2,
+      "quote": "No building shall exceed two and one half (2 1/2) stories in height (29 feet)."
+    },
+    "heightMaxStories": {
+      "value": 2.5,
+      "ordinance": "094-006",
+      "page": 2,
+      "quote": "No building shall exceed two and one half (2 1/2) stories in height (29 feet)."
+    },
+    "lotAreaMin": {
+      "value": 9000,
+      "ordinance": "094-006",
+      "page": 3,
+      "quote": "The minimum area of the lot shall be nine thousand (9,000) square feet."
+    },
+    "lotWidthMin": {
+      "value": 60,
+      "note": "An average width.",
+      "ordinance": "094-006",
+      "page": 3,
+      "quote": "The minimum width of any lot shall be sixty feet on average."
+    },
+    "lotDepthMin": {
+      "value": 120,
+      "ordinance": "094-006",
+      "page": 3,
+      "quote": "The minimum depth of any lot shall be one hundred twenty (120) feet."
+    },
+    "livingAreaMin": {
+      "value": 2000,
+      "ordinance": "094-006",
+      "page": 3,
+      "quote": "The minimum living area of any dwelling shall be 2,000 square feet."
+    }
+  },
+  "parking": [
+    {
+      "use": "Single-family residence",
+      "requirement": "2 per dwelling unit",
+      "rates": [
+        {
+          "spaces": 2,
+          "per": 1,
+          "unit": "dwelling unit"
+        }
+      ],
+      "ordinance": "094-006",
+      "page": 3,
+      "quote": "accommodate two (2) motor cars for each dwelling unit"
+    }
+  ],
+  "otherRequirements": [
+    "Exhibit shows maximum lot coverage of 60%.",
+    "Exterior facades are 80% brick, stone, dryvit, stucco or equal.",
+    "No garage or carport support is in the required front yard.",
+    "No fence is higher than the subdivision's perimeter fence.",
+    "Refuse containers are screened from public right-of-way and sit on a reinforced concrete pad.",
+    "Sight distance of 325 ft is provided for vehicles leaving the development.",
+    "Cul-de-sacs are striped as fire lanes, with no parking at any time."
+  ],
+  "history": {
+    "084-093": "Rezoned residential land to a PD for office and retail support uses",
+    "094-006": "Replaced garden office use with single-family homes; added lot and building standards"
+  }
+}
