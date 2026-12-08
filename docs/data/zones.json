@@ -1804,13 +1804,26 @@
   },
   "PD 06-025": {
     "kind": "pd",
-    "name": "",
+    "name": "Stanford Court Villas",
     "base": null,
-    "done": false,
-    "file": "PD-06-025.json",
+    "done": true,
+    "file": "PD-06-025-Stanford-Court-Villas.json",
     "acres": 1.7,
     "mainOrdinance": "006-025",
-    "placeTypes": ["Residential Living"]
+    "placeTypes": ["Residential Living"],
+    "family": "residential",
+    "popup": {
+      "residential": "3+ units",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Max height 35 ft, Front 10 ft"
+    }
   },
   "PD O18-033": {
     "kind": "pd",

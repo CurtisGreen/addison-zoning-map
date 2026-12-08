@@ -1,0 +1,152 @@
+{
+  "id": "PD 06-025",
+  "ordinances": [
+    {
+      "id": "085-047",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-047%20-%201985.pdf",
+      "date": "1985-07-23",
+      "description": "Change zoning Residential (R-1) to Planned Development (PD)"
+    },
+    {
+      "id": "006-025",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2006/006-025.pdf",
+      "date": "2006-06-27",
+      "description": "Amendment ORD 085-047-Planned Development (PD) - change from Garden Office to Townhomes and to approve development plans and conditions for development of the property."
+    }
+  ],
+  "originalName": "Stanford Court Villas",
+  "name": "Stanford Court Villas",
+  "family": "residential",
+  "base": null,
+  "purpose": "",
+  "pdUsesOnly": true,
+  "uses": [
+    {
+      "text": "Townhome",
+      "ordinance": "006-025",
+      "page": 3,
+      "quote": "no land shall be used, erected or converted to any use other than: Townhome"
+    }
+  ],
+  "dimensions": {
+    "frontSetbackMin": {
+      "value": 10,
+      "note": "Garage doors must be set back 20 ft.",
+      "ordinance": "006-025",
+      "page": 4,
+      "quote": "Minimum Front Yard: 10’. Where a garage door faces the street, the minimum front yard for that portion of the building shall be 20’."
+    },
+    "sideSetbackMin": {
+      "value": {
+        "Interior townhome": 0,
+        "Exterior townhome": 5
+      },
+      "ordinance": "006-025",
+      "page": 4,
+      "quote": "Minimum Side Yard: 0’ for an interior townhome. 5’ for an exterior townhome."
+    },
+    "rearSetbackMin": {
+      "value": 5,
+      "ordinance": "006-025",
+      "page": 4,
+      "quote": "Minimum Rear Yard: 5’"
+    },
+    "densityMax": {
+      "value": 8,
+      "ordinance": "006-025",
+      "page": 4,
+      "quote": "Maximum Allowable Density: 8 homes/acre and a maximum lot count of 19."
+    },
+    "lotCoverageMax": {
+      "value": 67,
+      "ordinance": "006-025",
+      "page": 4,
+      "quote": "Maximum Lot Coverage: 67%"
+    },
+    "lotAreaPerUnitMin": {
+      "value": 2250,
+      "ordinance": "006-025",
+      "page": 4,
+      "quote": "at least 2,250 square feet of lot area for each dwelling unit built on any lot"
+    },
+    "unitSizeMin": {
+      "value": 1800,
+      "note": "Air-conditioned floor area, not counting breezeways, basements, open or screened porches, or garages.",
+      "ordinance": "006-025",
+      "page": 4,
+      "quote": "not less than 1,800 air conditioned square feet"
+    },
+    "heightMax": {
+      "value": 35,
+      "ordinance": "006-025",
+      "page": 5,
+      "quote": "Maximum Height: 2 stories, not to exceed 35’ to the ridge line."
+    },
+    "heightMaxStories": {
+      "value": 2,
+      "ordinance": "006-025",
+      "page": 5,
+      "quote": "Maximum Height: 2 stories, not to exceed 35’ to the ridge line."
+    },
+    "lotWidthMin": {
+      "value": 25,
+      "ordinance": "006-025",
+      "page": 5,
+      "quote": "Minimum Lot Width: 25’. (Measured at the front building line.)"
+    },
+    "lotDepthMin": {
+      "value": 90,
+      "ordinance": "006-025",
+      "page": 5,
+      "quote": "Minimum Lot Depth: 90’."
+    }
+  },
+  "parking": [
+    {
+      "use": "Townhome",
+      "requirement": "2 per dwelling unit",
+      "rates": [
+        {
+          "spaces": 2,
+          "per": 1,
+          "unit": "dwelling unit"
+        }
+      ],
+      "ordinance": "006-025",
+      "page": 5,
+      "quote": "Two parking spaces shall be provided for each dwelling unit."
+    }
+  ],
+  "otherRequirements": [
+    {
+      "heading": "Lots and streets",
+      "items": [
+        "Maximum of 19 lots.",
+        "Private streets are at least 27 ft wide, with a parkway at least 1.5 ft wide."
+      ]
+    },
+    {
+      "heading": "Landscaping and walls",
+      "items": [
+        "At least 10% of the lot is landscaped open area.",
+        "10 ft landscape buffer on all perimeter lines, with trees at least 4 in. caliper, 35 ft on center.",
+        "Masonry wall at least 8 ft tall where the buffer meets public right-of-way; tubular steel at most 25% of its surface.",
+        "8 ft fence and retaining wall on the east property line, finished 14 ft above existing grade."
+      ]
+    },
+    {
+      "heading": "Design",
+      "items": [
+        "Mediterranean style; no modern or contemporary architecture.",
+        "All walls are 100% hard coat concrete stucco, with stone or cast stone accents allowed.",
+        "No EIFS, except architectural foam shapes such as window sills and surrounds.",
+        "Roofs are concrete or clay barrel tile with a pitch of at least 6:12.",
+        "No second-story windows on the south side of Building W-1."
+      ]
+    }
+  ],
+  "history": {
+    "085-047": "Rezoned single-family land to a garden office PD, limited to two stories",
+    "006-025": "Replaced garden offices with 19 townhome lots; added site plan and design standards"
+  }
+}
