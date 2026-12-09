@@ -1,0 +1,38 @@
+{
+  "id": "PD 85-050",
+  "ordinances": [
+    {
+      "id": "085-050",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-050%20-%201985.pdf",
+      "date": "1985-08-13",
+      "description": "Change the zoning from District LR to PD"
+    }
+  ],
+  "originalName": "Bent Tree National Bank",
+  "name": "Stoic Real Estate Partners",
+  "base": null,
+  "family": "commercial",
+  "mustFollowPlan": true,
+  "purpose": "",
+  "uses": [
+    {
+      "text": "Motor bank",
+      "ordinance": "085-050",
+      "page": 2,
+      "quote": "the development plans which are attached hereto and made a part hereof"
+    }
+  ],
+  "sectionNotes": {
+    "uses": "The use comes from the attached plans because the ordinance lists none."
+  },
+  "dimensions": {},
+  "otherRequirements": [
+    "Provide a 15 ft x 18 ft entrance off Addison Road.",
+    "Provide a 15 ft x 15 ft corner clip at Addison Road and Bent Tree Plaza Parkway.",
+    "Follow the town landscape director's suggestions on the size of planting material.",
+    "Submit lighting, landscaping and irrigation plans for this section of Bent Tree Plaza Parkway before a Certificate of Occupancy is issued."
+  ],
+  "history": {
+    "085-050": "Rezoned from Local Retail to a PD with entrance, corner clip, and landscaping requirements"
+  }
+}

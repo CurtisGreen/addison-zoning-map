@@ -1904,13 +1904,28 @@
   },
   "PD 85-050": {
     "kind": "pd",
-    "name": "",
+    "name": "Stoic Real Estate Partners",
     "base": null,
-    "done": false,
-    "file": "PD-85-050.json",
+    "done": true,
+    "file": "PD-85-050-Stoic-Real-Estate-Partners.json",
     "acres": 1.4,
     "mainOrdinance": "085-050",
-    "placeTypes": ["High Intensity Urban Center"]
+    "placeTypes": ["High Intensity Urban Center"],
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "residentialCode": "P*",
+      "mustFollowPlan": true,
+      "retail": "",
+      "restaurant": "",
+      "office": "",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": ""
+    },
+    "family": "commercial"
   },
   "PD 92-066": {
     "kind": "pd",
