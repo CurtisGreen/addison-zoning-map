@@ -1,0 +1,105 @@
+{
+  "id": "PD 829",
+  "ordinances": [
+    {
+      "id": "082-829",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1982/829%20-%201982.pdf",
+      "date": "1982-09-21",
+      "description": "Change zoning from Local Retail (LR) to Planned Development (PD)"
+    },
+    {
+      "id": "009-004",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2009/009-004%20Methodist%20Spinal%20Hospital.pdf",
+      "date": "2009-04-14",
+      "description": "Change zoning from Local Retail (LR) to Planned Development (PD) district and SUP for Hospital use medical office, office parking, and related uses."
+    },
+    {
+      "id": "012-039",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2012/012-039%2C%20amending%20zoning%20ordinance%20Methodist%20Hospital.pdf",
+      "date": "2012-06-12",
+      "description": "Changing the Zoning Classification on an approximately 1.73 ac tract of land"
+    }
+  ],
+  "originalName": "",
+  "name": "Methodist Hospital Tract 2",
+  "base": null,
+  "family": "commercial",
+  "pdUsesOnly": true,
+  "purpose": "",
+  "uses": [
+    {
+      "text": "Hospital",
+      "note": "Special use permit for hospital granted by the ordinance",
+      "ordinance": "009-004",
+      "page": 8,
+      "quote": "occupied only for the following uses Hospital"
+    },
+    {
+      "text": "Medical and other offices",
+      "ordinance": "009-004",
+      "page": 8,
+      "quote": "Medical and other offices"
+    },
+    {
+      "text": "Parking, including a parking garage",
+      "ordinance": "009-004",
+      "page": 8,
+      "quote": "Parking including without limitation a parking garage"
+    }
+  ],
+  "dimensions": {
+    "frontSetbackMin": {
+      "value": 25,
+      "ordinance": "009-004",
+      "page": 9,
+      "quote": "set back from any public right-of-way a minimum of twenty-five (25) feet"
+    },
+    "sideSetbackMin": {
+      "value": { "Buildings": 25, "Parking structures": 10 },
+      "note": "Measured from interior property lines; parking structures also need a 10 ft landscape buffer. The ordinance says \"interior to Tract I\" for the building setback",
+      "ordinance": "009-004",
+      "page": 9,
+      "quote": "property lines which are interior to Tract I a minimum of twenty-five (25) feet"
+    },
+    "heightMax": {
+      "value": 60,
+      "note": "Excludes parapet walls, penthouse structures and similar structures",
+      "ordinance": "009-004",
+      "page": 9,
+      "quote": "shall not exceed sixty (60) feet (exclusive of parapet"
+    }
+  },
+  "parking": [
+    {
+      "use": "Medical office",
+      "requirement": "5 per 1,000 sq ft",
+      "rates": [{ "spaces": 1, "per": 200, "unit": "sq ft" }],
+      "ordinance": "009-004",
+      "page": 9,
+      "quote": "one space per 200 square feet of medical office use"
+    },
+    {
+      "use": "Hospital",
+      "requirement": "1 per patient bed plus 1 per day-shift employee (3 employees per bed)",
+      "rates": [{ "spaces": 4, "per": 1, "unit": "patient bed" }],
+      "ordinance": "009-004",
+      "page": 9,
+      "quote": "one parking space for each day shift hospital employee plus one space"
+    }
+  ],
+  "otherRequirements": [
+    "Tract II needs an approved development plan before any development.",
+    "Development must follow the Concept Plan (Exhibit D of ordinance 012-039).",
+    "Buildings and parking structures may use only brick, stone, concrete panels and glass facades.",
+    "A sustainability checklist is required with each building permit application.",
+    "Tract II must dedicate 11 ft of right-of-way on Addison Road and 4 ft on Sojourn Drive.",
+    "The replat must add a right-turn lane from Addison Road onto Sojourn Drive.",
+    "Overhead power lines along Addison Road must be buried.",
+    "Landscaping must total 20 percent across Tracts I and II."
+  ],
+  "history": {
+    "082-829": "Rezoned from Local Retail to a PD for offices, small retail, and a restaurant",
+    "009-004": "Became Tract II of Methodist Hospital PD; allowed only hospital, medical offices, and parking",
+    "012-039": "Replaced the concept plan; added surface-parking Tract III serving Tracts I and II"
+  }
+}

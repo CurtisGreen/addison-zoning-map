@@ -1,6 +1,6 @@
 {
   "id": "PD 011-002",
-  "name": "Methodist Hospital",
+  "name": "Methodist Hospital Tract 1",
   "base": null,
   "family": "commercial",
   "purpose": "",
@@ -31,25 +31,21 @@
       "value": 25,
       "ordinance": "009-004",
       "page": 5,
-      "quote": "set back from any public rightofway"
+      "quote": "set back from any public right-of-way a minimum of twenty-five (25) feet"
     },
     "sideSetbackMin": {
-      "value": 25,
-      "note": "Parking structure side setbacks are instead 0 ft on Tract I, 10 ft on Tract II",
+      "value": { "Buildings": 25, "Parking structures": 0 },
+      "note": "Measured from interior property lines; parking structures need no landscape buffer",
       "ordinance": "009-004",
       "page": 5,
       "quote": "set back from all property lines which are interior to Tract I a minimum of twentyfive 25 feet"
     },
     "heightMax": {
-      "value": {
-        "Tract I": 80,
-        "Tract II": 60
-      },
-      "note": "Excludes parapet walls, penthouse structures and similar structures. The Phase I hospital on Tract I may not exceed 55 ft",
-      "partNotes": {},
+      "value": 80,
+      "note": "Excludes parapet walls, penthouse structures and similar structures. The Phase I hospital may not exceed 55 ft",
       "ordinance": "009-004",
       "page": 5,
-      "quote": "shall not exceed eighty 80 feet exclusive of parapet"
+      "quote": "shall not exceed eighty (80) feet (exclusive of parapet"
     },
     "floorAreaMax": {
       "value": {
@@ -92,18 +88,19 @@
   ],
   "otherRequirements": [
     "Tract I adds 1 ft of setback for each 2 ft of height above 69 ft",
-    "Each phase needs an approved development plan that follows the Concept Plan.",
+    "Each phase needs an approved development plan that follows the Concept Plan (Exhibit D of ordinance 012-039).",
     "A traffic study is required with each development plan.",
     "No more than 3 driveways onto Addison Road from Tract I.",
     "Buildings and parking structures may use only brick, stone, concrete panels and glass facades.",
     "Landscaping must total 20 percent across Tracts I and II.",
-    "Tract I needs an 8 ft masonry screening wall and a row of evergreen trees along Addison Road.",
+    "A screening wall at least 8 ft high and a row of evergreen trees are required along Addison Road.",
     "Overhead power lines along Addison Road must be buried.",
     "A sustainability checklist is required with each building permit application.",
-    "Tract I must dedicate 11 ft of right-of-way on Addison Road and 4 ft on Sojourn Drive."
+    "Tract I must dedicate 11 ft of right-of-way on Addison Road and 4 ft on Sojourn Drive.",
+    "The replat must add right-turn lanes onto Sojourn Drive and Addison Road."
   ],
   "history": {
-    "009-004": "Rezoned from Local Retail to PD for a hospital, medical offices and parking",
+    "009-004": "Rezoned from Local Retail to PD for a hospital, medical offices, and parking",
     "011-002": "Allowed zero-foot setback for parking structures on Tract I, with extra requirements",
     "012-039": "Added Tract III for surface parking and replaced the Tract I development plan"
   },

@@ -114,9 +114,6 @@
         "Tract 1": 80,
         "Tract 2": 50
       },
-      "partNotes": {
-        "Tract 2": "Section 3(e), page 4: \"At least fifty percent (50%) of the exterior walls of all structures shall be of masonry construction\""
-      },
       "ordinance": "077-386",
       "page": 3,
       "quote": "At least eighty percent (80%) of the exterior walls"
@@ -153,8 +150,7 @@
     }
   ],
   "sectionNotes": {
-    "uses": "Tract 1 related uses are allowed only inside office buildings or office centers over 5,000 sq ft, integrated within and clearly incidental to a primary use, and total at most 10% of the building area",
-    "parking": "The ordinance says \"300 square of floor area\" for Tract 1; read here as square feet"
+    "uses": "Tract 1 related uses are allowed only inside office buildings or office centers over 5,000 sq ft, integrated within and clearly incidental to a primary use, and total at most 10% of the building area"
   },
   "otherRequirements": [
     {

@@ -1022,10 +1022,10 @@
   },
   "PD 011-002": {
     "kind": "pd",
-    "name": "Methodist Hospital",
+    "name": "Methodist Hospital Tract 1",
     "base": null,
     "done": true,
-    "file": "PD-011-002-Methodist-Hospital.json",
+    "file": "PD-011-002-Methodist-Hospital-Tract-1.json",
     "acres": 6.9,
     "mainOrdinance": "011-002",
     "placeTypes": ["High Intensity Urban Center"],
@@ -1040,7 +1040,7 @@
       "industry": "",
       "hotel": "",
       "daycare": "",
-      "limits": "Max height: Tract I 80 ft, Tract II 60 ft. Front setback 25 ft"
+      "limits": "Max height 80 ft. Front setback 25 ft"
     }
   },
   "PD 85-006": {
@@ -1614,13 +1614,26 @@
   },
   "PD 829": {
     "kind": "pd",
-    "name": "",
+    "name": "Methodist Hospital Tract 2",
     "base": null,
-    "done": false,
-    "file": "PD-829.json",
+    "done": true,
+    "file": "PD-829-Methodist-Hospital-Tract-2.json",
     "acres": 2.4,
     "mainOrdinance": "082-829",
-    "placeTypes": ["High Intensity Urban Center"]
+    "placeTypes": ["High Intensity Urban Center"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Max height 60 ft. Front setback 25 ft"
+    }
   },
   "PD 84-095": {
     "kind": "pd",
@@ -1764,10 +1777,10 @@
   },
   "PD 12-039": {
     "kind": "pd",
-    "name": "Methodist Hospital Parking",
+    "name": "Methodist Hospital Tract 3",
     "base": null,
     "done": true,
-    "file": "PD-12-039-Methodist-Hospital-Parking.json",
+    "file": "PD-12-039-Methodist-Hospital-Tract-3.json",
     "acres": 1.8,
     "mainOrdinance": "012-039",
     "placeTypes": ["High Intensity Urban Center"],
@@ -2001,13 +2014,26 @@
   },
   "PD 847": {
     "kind": "pd",
-    "name": "",
+    "name": "Jani King",
     "base": null,
-    "done": false,
-    "file": "PD-847.json",
+    "done": true,
+    "file": "PD-847-Jani-King.json",
     "acres": 1.1,
     "mainOrdinance": "082-847",
-    "placeTypes": ["High Intensity Urban Center"]
+    "placeTypes": ["High Intensity Urban Center"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD O18-032": {
     "kind": "pd",
