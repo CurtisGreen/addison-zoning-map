@@ -71,6 +71,6 @@ Probably old-style numbers or typos in the town data. Check what each one is.
 | 078-426   | PD 83-033  | Municode MuniDocs (downloaded by hand, "426 - 1978.pdf"); not on the Town GIS                           |
 | 084-016   | PD 83-033  | Municode MuniDocs (downloaded by hand); not on the Town GIS                                             |
 | 079-509   | PD 004-001 | Municode link (not on the town GIS); link in the PD file                                                |
-| 076-269   | PD 12-039  | Municode link (not on the town GIS); link in the PD file                                                |
+| 076-269   | PD 011-002 | Municode link (not on the town GIS); link in the PD file                                                |
 | 083-046   | PD 83-007  | Municode link (not on the town GIS); link in the PD file                                                |
 | 084-005   | PD 739     | Municode link (not on the town GIS); the town map lists it under PD 601 by mistake; link in the PD file |

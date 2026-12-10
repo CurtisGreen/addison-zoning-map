@@ -1,6 +1,6 @@
 {
   "id": "PD 011-002",
-  "name": "Methodist Hospital Tract 1",
+  "name": "Methodist Hospital Tracts 1 and 3",
   "base": null,
   "family": "commercial",
   "purpose": "",
@@ -11,37 +11,54 @@
       "note": "Special use permit for hospital granted by the ordinance",
       "ordinance": "009-004",
       "page": 5,
-      "quote": "Hospital with and including an emergency room but not a trauma unit"
+      "quote": "Hospital with and including an emergency room but not a trauma unit",
+      "group": "Tract I"
     },
     {
       "text": "Medical and other offices",
       "ordinance": "009-004",
       "page": 5,
-      "quote": "Medical and other offices"
+      "quote": "Medical and other offices",
+      "group": "Tract I"
     },
     {
       "text": "Parking, including surface parking and below-grade parking structure",
       "ordinance": "009-004",
       "page": 5,
-      "quote": "Parking including without limitation surface parking and a below grade parking"
+      "quote": "Parking including without limitation surface parking and a below grade parking",
+      "group": "Tract I"
+    },
+    {
+      "text": "Surface parking only, for Tract I and Tract II",
+      "ordinance": "012-039",
+      "page": 4,
+      "quote": "surface parking only in connection with the use and occupancy of Tract",
+      "group": "Tract III"
     }
   ],
   "dimensions": {
     "frontSetbackMin": {
-      "value": 25,
+      "value": {
+        "Tract I": 25
+      },
       "ordinance": "009-004",
       "page": 5,
       "quote": "set back from any public right-of-way a minimum of twenty-five (25) feet"
     },
     "sideSetbackMin": {
-      "value": { "Buildings": 25, "Parking structures": 0 },
+      "value": {
+        "Tract I buildings": 25,
+        "Tract I parking structures": 0
+      },
       "note": "Measured from interior property lines; parking structures need no landscape buffer",
       "ordinance": "009-004",
       "page": 5,
       "quote": "set back from all property lines which are interior to Tract I a minimum of twentyfive 25 feet"
     },
     "heightMax": {
-      "value": 80,
+      "value": {
+        "Tract I": 80
+      },
       "note": "Excludes parapet walls, penthouse structures and similar structures. The Phase I hospital may not exceed 55 ft",
       "ordinance": "009-004",
       "page": 5,
@@ -87,24 +104,41 @@
     }
   ],
   "otherRequirements": [
-    "Tract I adds 1 ft of setback for each 2 ft of height above 69 ft",
-    "Each phase needs an approved development plan that follows the Concept Plan (Exhibit D of ordinance 012-039).",
-    "A traffic study is required with each development plan.",
-    "No more than 3 driveways onto Addison Road from Tract I.",
-    "Buildings and parking structures may use only brick, stone, concrete panels and glass facades.",
-    "Landscaping must total 20 percent across Tracts I and II.",
-    "A screening wall at least 8 ft high and a row of evergreen trees are required along Addison Road.",
-    "Overhead power lines along Addison Road must be buried.",
-    "A sustainability checklist is required with each building permit application.",
-    "Tract I must dedicate 11 ft of right-of-way on Addison Road and 4 ft on Sojourn Drive.",
-    "The replat must add right-turn lanes onto Sojourn Drive and Addison Road."
+    {
+      "heading": "Tract I & III",
+      "items": [
+        "Further development needs an approved development plan that follows the Concept Plan (Exhibit D of ordinance 012-039).",
+        "Overhead power lines along Addison Road must be buried."
+      ]
+    },
+    {
+      "heading": "Tract I",
+      "items": [
+        "Setback grows by 1 ft for each 2 ft of height above 69 ft",
+        "A traffic study is required with each development plan.",
+        "No more than 3 driveways onto Addison Road.",
+        "Buildings and parking structures may use only brick, stone, concrete panels and glass facades.",
+        "Landscaping must total 20 percent across Tracts I and II.",
+        "A screening wall at least 8 ft high and a row of evergreen trees are required along Addison Road.",
+        "A sustainability checklist is required with each building permit application.",
+        "Dedicate 11 ft of right-of-way on Addison Road and 4 ft on Sojourn Drive.",
+        "The replat must add right-turn lanes onto Sojourn Drive and Addison Road."
+      ]
+    }
   ],
   "history": {
+    "076-269": "Zoned newly annexed land north of Keller Springs Road Industrial and Commercial",
     "009-004": "Rezoned from Local Retail to PD for a hospital, medical offices, and parking",
     "011-002": "Allowed zero-foot setback for parking structures on Tract I, with extra requirements",
     "012-039": "Added Tract III for surface parking and replaced the Tract I development plan"
   },
   "ordinances": [
+    {
+      "id": "076-269",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a7cbc5ec0/pdf",
+      "date": "1976-07-13",
+      "description": "Zone annexed land north of Keller Springs Road as Industrial (I-1) and Commercial (C)"
+    },
     {
       "id": "009-004",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2009/009-004%20Methodist%20Spinal%20Hospital.pdf",

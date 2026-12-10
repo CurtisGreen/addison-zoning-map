@@ -47,6 +47,8 @@ EXTRA_ORDINANCES = {
 # Zones the town map draws separately that belong to another PD
 MERGED_ZONES = {
     "PD O16-018": "PD 007-034",
+    # Ordinance 012-039 made Tract III part of the PD created by 009-004; the town map codes it separately
+    "PD 12-039": "PD 011-002",
     # Ordinance O26-007 (2026) replaced PD 23-08 with the Addison Junction PD; the town map has not caught up
     "PD 23-08": "PD O26-007",
 }

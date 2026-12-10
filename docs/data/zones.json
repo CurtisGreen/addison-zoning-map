@@ -1022,11 +1022,11 @@
   },
   "PD 011-002": {
     "kind": "pd",
-    "name": "Methodist Hospital Tract 1",
+    "name": "Methodist Hospital Tracts 1 and 3",
     "base": null,
     "done": true,
-    "file": "PD-011-002-Methodist-Hospital-Tract-1.json",
-    "acres": 6.9,
+    "file": "PD-011-002-Methodist-Hospital-Tracts-1-and-3.json",
+    "acres": 8.8,
     "mainOrdinance": "011-002",
     "placeTypes": ["High Intensity Urban Center"],
     "family": "commercial",
@@ -1040,7 +1040,7 @@
       "industry": "",
       "hotel": "",
       "daycare": "",
-      "limits": "Max height 80 ft. Front setback 25 ft"
+      "limits": "Tract I: max height 80 ft. Front setback 25 ft. Tract III: surface parking only"
     }
   },
   "PD 85-006": {
@@ -1774,29 +1774,6 @@
     "acres": 1.9,
     "mainOrdinance": "094-043",
     "placeTypes": ["Aviation and Industry"]
-  },
-  "PD 12-039": {
-    "kind": "pd",
-    "name": "Methodist Hospital Tract 3",
-    "base": null,
-    "done": true,
-    "file": "PD-12-039-Methodist-Hospital-Tract-3.json",
-    "acres": 1.8,
-    "mainOrdinance": "012-039",
-    "placeTypes": ["High Intensity Urban Center"],
-    "family": "commercial",
-    "popup": {
-      "residential": "",
-      "residentialPermit": "",
-      "adu": "",
-      "retail": "",
-      "restaurant": "",
-      "office": "",
-      "industry": "",
-      "hotel": "",
-      "daycare": "",
-      "limits": ""
-    }
   },
   "PD 84-094": {
     "kind": "pd",
