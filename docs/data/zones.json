@@ -1981,13 +1981,26 @@
   },
   "PD 83-043": {
     "kind": "pd",
-    "name": "",
+    "name": "Sunbelt Shopping Center",
     "base": null,
-    "done": false,
-    "file": "PD-83-043.json",
+    "done": true,
+    "file": "PD-83-043-Sunbelt-Shopping-Center.json",
     "acres": 1.1,
     "mainOrdinance": "083-043",
-    "placeTypes": ["Aviation and Industry"]
+    "placeTypes": ["Aviation and Industry"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "S",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD 847": {
     "kind": "pd",
