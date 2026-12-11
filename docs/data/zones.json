@@ -538,16 +538,6 @@
     "mainOrdinance": "084-007",
     "placeTypes": ["Residential Living", "Urban Village"]
   },
-  "PD 96-006": {
-    "kind": "pd",
-    "name": "",
-    "base": null,
-    "done": false,
-    "file": "PD-96-006.json",
-    "acres": 19.8,
-    "mainOrdinance": "096-006",
-    "placeTypes": ["Aviation and Industry"]
-  },
   "PD 85-093": {
     "kind": "pd",
     "name": "Authentix",
@@ -682,6 +672,50 @@
       "limits": "Max height 16 stories"
     }
   },
+  "PD 23-32": {
+    "kind": "pd",
+    "name": "Excel Telecommunications Service Center",
+    "base": "CG",
+    "done": true,
+    "acres": 12.1,
+    "mainOrdinance": "023-32",
+    "placeTypes": ["Aviation and Industry"],
+    "file": "PD-23-32-Excel-Telecommunications-Service-Center.json",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "P",
+      "hotel": "S",
+      "daycare": "P",
+      "limits": "No height limit, Front 25 ft"
+    }
+  },
+  "PD 95-054": {
+    "kind": "pd",
+    "name": "Excel Telecommunications Warehouse",
+    "base": "CG",
+    "done": true,
+    "file": "PD-95-054-Excel-Telecommunications-Warehouse.json",
+    "acres": 10.9,
+    "mainOrdinance": "095-054",
+    "placeTypes": ["Aviation and Industry"],
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "P",
+      "hotel": "S",
+      "daycare": "P",
+      "limits": "Max 3 stories, Front 25 ft"
+    }
+  },
   "PD O26-001": {
     "kind": "pd",
     "name": "AMLI Treehouse Phase II",
@@ -703,6 +737,28 @@
       "hotel": "",
       "daycare": "",
       "limits": "Max height 45–60 ft, Front 4–60 ft"
+    }
+  },
+  "PD 99-025": {
+    "kind": "pd",
+    "name": "Addison Com Center",
+    "base": "CG",
+    "done": true,
+    "acres": 7.7,
+    "mainOrdinance": "099-025",
+    "placeTypes": ["Aviation and Industry"],
+    "file": "PD-99-025-Addison-Com-Center.json",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "P",
+      "hotel": "S",
+      "daycare": "P",
+      "limits": "Max 3 stories, Front 25 ft"
     }
   },
   "PD 83-039": {
@@ -775,16 +831,6 @@
       "daycare": "",
       "limits": "Max height 45 ft, Front 25 ft"
     }
-  },
-  "PD 95-054?": {
-    "kind": "pd",
-    "name": "",
-    "base": null,
-    "done": false,
-    "file": "PD-95-054.json",
-    "acres": 10.9,
-    "mainOrdinance": null,
-    "placeTypes": ["Aviation and Industry"]
   },
   "PD 22-03": {
     "kind": "pd",

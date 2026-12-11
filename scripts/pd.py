@@ -259,7 +259,8 @@ def fetch(pd_id, pd):
     extra = ordinances_on_map(pd_id, ordinances)
     if extra:
         print("\nOrdinances the town map places inside this PD that are not in its chain (read them; some may be per-tenant permits):")
-        main_id = pd["mainOrdinance"]
+        # A PD the town map gives no code (mainOrdinance null) falls back to the oldest ordinance in its chain
+        main_id = pd.get("mainOrdinance") or ordinances[0]["id"]
         names = {main_id, main_id.split("-")[-1].lstrip("0")}  # "078-459" and "459"
         names_this_pd = re.compile(r"\b(?:" + "|".join(re.escape(name) for name in names if len(name) >= 3) + r")\b")
         for row in extra:

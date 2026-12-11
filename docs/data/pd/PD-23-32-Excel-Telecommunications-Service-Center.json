@@ -1,0 +1,77 @@
+{
+  "id": "PD 23-32",
+  "originalName": "Excel Telecommunications Service Center",
+  "name": "Excel Telecommunications Service Center",
+  "base": "CG",
+  "legacyBase": "Commercial-1 (C-1)",
+  "purpose": "",
+  "uses": [
+    {
+      "name": "Manufacturing, low-impact",
+      "text": "Light assembly",
+      "permission": "P",
+      "ordinance": "023-53",
+      "page": 6,
+      "quote": "distribution and warehouse uses related to the production, light assembly, or research and development"
+    }
+  ],
+  "dimensions": {},
+  "parking": [
+    {
+      "use": "All uses",
+      "requirement": "1 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 1000,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "023-53",
+      "page": 7,
+      "quote": "A minimum of 1 space per 1, 000 square feet of floor area"
+    }
+  ],
+  "otherRequirements": [
+    "Development must follow the site, landscape, floor and façade plans in Exhibit C.",
+    "A tenant over 50,495 sq ft in Building 2 needs a special use permit, unless over 35% of its floor area is office, showroom or lab space, or at least 75% is climate controlled.",
+    "Building 2 needs doors or windows on its north façade that give access or a view into an interior lobby or office space.",
+    "No more than 10 dock doors in Phase I and 13 in Phase II.",
+    "Loading and unloading areas must be screened from public rights-of-way by a screening wall and landscaping.",
+    "Long-term outside storage is prohibited, except materials on a construction site.",
+    "Trailers may be stored overnight only if screened from public rights-of-way, registered and operable.",
+    "Amenity area of at least 200 sq ft in Phase I and 400 sq ft in Phase II."
+  ],
+  "history": {
+    "095-054": "Rezoned to a revised PD with C-1 uses on Lot 1",
+    "096-006": "Revised development plans and legal description, with extra requirements",
+    "023-32": "Replaced the earlier PD rules for an office and warehouse conversion in two phases",
+    "023-53": "Restated 023-32, replacing the Phase II concept plan with a site plan"
+  },
+  "ordinances": [
+    {
+      "id": "095-054",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1995/095-054%20-%201995.pdf",
+      "date": "1995-11-14",
+      "description": "Amend to change the zoning from Planned Development, Ordinance 085-073, to a revised Planned Development District and approval of site development plans"
+    },
+    {
+      "id": "096-006",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1996/096-006%20-%201996.pdf",
+      "date": "1996-02-13",
+      "description": "Amend PD 095-054 to revise development plans"
+    },
+    {
+      "id": "023-32",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2023/O23-32%20-%202023.pdf",
+      "date": "2023-07-11",
+      "description": "Amending NOS. O85-093, O95-054, & O96-006 for conversion of existing call center site to a multi-building office/warehouse development and associated site improvements."
+    },
+    {
+      "id": "023-53",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2023/O23-53%20-%202023.pdf",
+      "date": "2023-11-24",
+      "description": "Restating O23-032 for the conversion of an existing call center to a multi-building office/warehouse development"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "PD 95-054",
+  "originalName": "Excel Telecommunications Warehouse",
+  "name": "Excel Telecommunications Warehouse",
+  "base": "CG",
+  "legacyBase": "Commercial-1 (C-1)",
+  "purpose": "",
+  "uses": [
+    {
+      "name": "Manufacturing, low-impact",
+      "text": "Light assembly",
+      "permission": "P",
+      "ordinance": "022-50",
+      "page": 2,
+      "quote": "distribution and warehouse uses related to light assembly of paper goods, computer products"
+    },
+    {
+      "text": "Production, assembly, and distribution of spinal fixation systems",
+      "permission": "P",
+      "ordinance": "022-50",
+      "page": 2,
+      "quote": "production, assembly, and distribution of spinal fixation systems"
+    },
+    {
+      "text": "Production, assembly, and distribution of hybrid rockets",
+      "permission": "P",
+      "note": "Ignition or launch testing of rocket engines is excluded.",
+      "ordinance": "022-50",
+      "page": 2,
+      "quote": "spinal fixation systems and hybrid rockets"
+    }
+  ],
+  "dimensions": {
+    "heightMaxStories": {
+      "value": 3,
+      "note": "Height above that is allowed if set back from street lines 1 ft for each 2 ft of height above each six-story limit. The FAA also limits height.",
+      "ordinance": "095-054",
+      "page": 4,
+      "quote": "shall exceed three (3) standard"
+    },
+    "sideSetbackMin": {
+      "value": {
+        "Side street of a corner lot": 25
+      },
+      "ordinance": "095-054",
+      "page": 5,
+      "quote": "a minimum required side yard of twenty-five (25) feet must be provided on the side"
+    },
+    "masonryAllWallsMin": {
+      "value": 80,
+      "note": "Masonry or colored textured concrete, not counting door and window openings. Glass tile, glass block and plate glass count as masonry.",
+      "ordinance": "095-054",
+      "page": 5,
+      "quote": "At least eighty (80) per cent of the exterior walls of all"
+    }
+  },
+  "otherRequirements": [
+    "Facades visible from a divided thoroughfare must be brick, stone or colored textured concrete.",
+    "Outside sales and commercial promotions are prohibited.",
+    "Long-term outside storage is prohibited, except materials on a construction site.",
+    "Loading facilities must be screened.",
+    "Mechanical equipment must not be visible from any public street.",
+    "Refuse containers must be screened from public rights-of-way and sit on a reinforced concrete pad.",
+    "A 5 ft sidewalk is required along Bent Tree Plaza Parkway (now Excel Parkway) for the full length of the site.",
+    "The irrigation system needs a rain and freeze sensor."
+  ],
+  "history": {
+    "095-054": "Revised the PD to add warehouse light assembly uses on Lot 2",
+    "096-006": "Added Lot 3 and revised development plans, with extra requirements",
+    "007-007": "Revised site plans and special conditions, adding landscape maintenance requirements",
+    "018-043": "Added production, assembly, and distribution of spinal fixation systems",
+    "022-50": "Added hybrid rockets, excluding engine ignition and launch testing"
+  },
+  "ordinances": [
+    {
+      "id": "095-054",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1995/095-054%20-%201995.pdf",
+      "date": "1995-11-14",
+      "description": "Amend to change the zoning from Planned Development, Ordinance 085-073, to a revised Planned Development District and approval of site development plans"
+    },
+    {
+      "id": "096-006",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1996/096-006%20-%201996.pdf",
+      "date": "1996-02-13",
+      "description": "Amend PD 095-054 to revise development plans"
+    },
+    {
+      "id": "007-007",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2007/007-007%20Amendment%20to%20a%20Planned%20Development%2C%20SPI%20Bury%20Partners%2C%20R3.pdf",
+      "date": "2007-02-13",
+      "description": "Amend ORD 096-006, 095-054,& 085-073 in an existing Planned Development for a revised site plan"
+    },
+    {
+      "id": "018-043",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2018/O18-043%20CTL%20Medical%20Ordinance.pdf",
+      "date": "2018-12-11",
+      "description": "Case 1788-Z: Amend existing PD (085-073, 095-054, 096-006, 099-025, 007-007) to add additional use"
+    },
+    {
+      "id": "022-50",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2022/O22-50%20-%202022.pdf",
+      "date": "2022-12-13",
+      "description": "Amending planned development (PD) district ordinance 095-054, as previously amended by ordinances 096-006, 007-007, and 018-43 to modify the existing land use regulations to allow production, assembly, and distribution of hybrid rockets"
+    }
+  ]
+}

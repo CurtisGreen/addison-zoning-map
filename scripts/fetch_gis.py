@@ -52,6 +52,15 @@ MERGED_ZONES = {
     # Ordinance O26-007 (2026) replaced PD 23-08 with the Addison Junction PD; the town map has not caught up
     "PD 23-08": "PD O26-007",
 }
+# Town polygons, by OBJECTID, that the ordinances treat as separate PDs although the town map gives them one ordinance chain
+# (and, for 92 and 198, one code, 96-006; 199 has none). 095-054 and 099-025 each rezoned a piece of the same earlier PD to a
+# revised PD, and no later amendment crosses between them. 023-32 and 023-53 carved the Addison Road tract (92) out of
+# 095-054 and 096-006 as "PD 023-032". `chain` replaces the town's chain for that polygon.
+SEPARATE_PDS = {
+    199: {"code": "95-054", "chain": ["95-054", "96-006", "007-007", "018-043", "022-50"]},  # 4550 Excel Parkway
+    198: {"code": "99-025", "chain": ["99-025", "022-42"]},  # 16650 Westgrove Drive
+    92: {"code": "23-32", "chain": ["95-054", "96-006", "23-32", "23-53"]},  # 16675 Addison Road
+}
 # Polygons whose chain lists one of these ordinances belong to the PD it created; the town map still codes them by their old PD
 REZONED_BY = {
     "O26-034": "PD O26-034",
@@ -288,6 +297,9 @@ def main():
         chain = [c.strip() for c in zone_chain(record).split("/")
                  if c.strip() and ordinance_id_options(c)[0] not in TOWN_WIDE_ORDINANCES]
         pd_code = record["ZONE_CODE"].strip().removeprefix("PD ")
+        separate = SEPARATE_PDS.get(record.get("OBJECTID"))
+        if separate:
+            chain, pd_code = separate["chain"], separate["code"]
         # '?' = GIS has no ZONE_CODE for this PD polygon; the id is guessed from its ordinance chain
         zone_id = district if district != "PD" else f"PD {pd_code or chain[0] + '?'}"
         merged = zone_id in MERGED_ZONES

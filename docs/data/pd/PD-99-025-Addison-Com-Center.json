@@ -1,0 +1,85 @@
+{
+  "id": "PD 99-025",
+  "originalName": "Jackson-Shaw Company",
+  "name": "Addison Com Center",
+  "base": "CG",
+  "legacyBase": "Commercial-1 (C-1)",
+  "purpose": "",
+  "uses": [
+    {
+      "name": "Manufacturing, low-impact",
+      "text": "Light assembly",
+      "permission": "P",
+      "ordinance": "022-42",
+      "page": 2,
+      "quote": "light assembly of paper goods, computer products, jewelry products, or similar materials"
+    }
+  ],
+  "dimensions": {
+    "heightMaxStories": {
+      "value": 3,
+      "note": "Height above that is allowed if set back from street lines 1 ft for each 2 ft of height above each six-story limit. The FAA also limits height.",
+      "ordinance": "099-025",
+      "page": 3,
+      "quote": "shall exceed three (3) standard stories in height"
+    },
+    "sideSetbackMin": {
+      "value": {
+        "Side street of a corner lot": 25
+      },
+      "ordinance": "099-025",
+      "page": 4,
+      "quote": "a minimum required side yard of twenty-five (25) feet must"
+    },
+    "masonryAllWallsMin": {
+      "value": 80,
+      "note": "Masonry means brick, stone, EIFS, colored textured concrete, glass tile, glass block or plate glass.",
+      "ordinance": "099-025",
+      "page": 4,
+      "quote": "At least eighty (80) per cent of the exterior walls of all structures"
+    }
+  },
+  "otherRequirements": [
+    {
+      "heading": "Site details",
+      "items": [
+        "Outside sales and commercial promotions are prohibited.",
+        "Long-term outside storage is prohibited, except materials on a construction site.",
+        "Loading facilities must be screened.",
+        "Mechanical equipment must not be visible from any public street.",
+        "Refuse containers must be screened from public rights-of-way and sit on a reinforced concrete pad.",
+        "A master drainage plan with on-site storm water detention is required.",
+        "Ingress and egress easements to adjacent properties are required.",
+        "Two-way driveways on Westgrove Drive must be at least 150 ft apart, which may require joint access.",
+        "The site must be platted before a building permit, with 4 ft of added right-of-way on Westgrove Drive.",
+        "A 5 ft sidewalk is required along all street frontages."
+      ]
+    },
+    {
+      "heading": "Airport",
+      "items": [
+        "The site is within the 70 to 75 Ldn noise contours, so an avigation easement is required.",
+        "Plans must go to the FAA for review before any development.",
+        "A certified acoustical expert must verify 30 dB sound attenuation before a building permit."
+      ]
+    }
+  ],
+  "history": {
+    "099-025": "Rezoned 7.8 acres on Westgrove Drive to a PD allowing C-1 uses and light assembly",
+    "022-42": "Added light assembly of jewelry, excluding smelting, soldering and hazardous chemicals"
+  },
+  "ordinances": [
+    {
+      "id": "099-025",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1999/099-025%20-%201999.pdf",
+      "date": "1999-08-10",
+      "description": "Change zoning from Planned Development (PD) (085-073) to a revised Planned Development (PD) district"
+    },
+    {
+      "id": "022-42",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2022/O22-42%20-%202022.pdf",
+      "date": "2022-10-25",
+      "description": "Amending PD district ordinance 099-025 to allow light assembly of jewlery as a permitted use on a 7.76 acre property."
+    }
+  ]
+}
