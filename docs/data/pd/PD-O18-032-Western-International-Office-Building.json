@@ -1,0 +1,25 @@
+{
+  "id": "PD O18-032",
+  "originalName": "Western International Office Building",
+  "name": "Western International Office Building",
+  "base": "M-4",
+  "legacyBase": "Urban Center (UC)",
+  "purpose": "",
+  "ordinances": [
+    {
+      "id": "018-032",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2018/O18-032%20Ordinance%20-%20Western%20International.pdf",
+      "date": "2018-09-11",
+      "description": "Case 1782-Z: Repeal O18-013 and create new PD district with UC regulations for an office building"
+    }
+  ],
+  "uses": [],
+  "dimensions": {},
+  "otherRequirements": [
+    "The property must be replatted to dedicate the adjacent areas as public right-of-way or as easements for public sidewalks, utilities and street lights.",
+    "Facade materials, building height and building setbacks follow Exhibit B instead of the UC standards."
+  ],
+  "history": {
+    "018-032": "Repealed PD O18-013; new PD on UC rules with modified facade, height and setbacks"
+  }
+}
