@@ -2073,10 +2073,10 @@
   },
   "PD O19-23": {
     "kind": "pd",
-    "name": "BGO Architects",
+    "name": "HEDK Architects",
     "base": "CG",
     "done": true,
-    "file": "PD-O19-23-BGO-Architects.json",
+    "file": "PD-O19-23-HEDK-Architects.json",
     "acres": 1.0,
     "mainOrdinance": "019-23",
     "placeTypes": ["Aviation and Industry"],
