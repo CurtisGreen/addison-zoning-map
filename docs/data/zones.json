@@ -1525,7 +1525,7 @@
     "done": true,
     "family": "commercial",
     "file": "PD-595-The-Atrium-at-Bent-Tree.json",
-    "acres": 3.2,
+    "acres": 4.2,
     "mainOrdinance": "080-595",
     "placeTypes": ["Aviation and Industry"],
     "popup": {
@@ -1811,16 +1811,6 @@
       "limits": "No height limit, Front 25 ft"
     }
   },
-  "PD 094-043": {
-    "kind": "pd",
-    "name": "",
-    "base": null,
-    "done": false,
-    "file": "PD-094-043.json",
-    "acres": 1.9,
-    "mainOrdinance": "094-043",
-    "placeTypes": ["Aviation and Industry"]
-  },
   "PD 84-094": {
     "kind": "pd",
     "name": "",
@@ -2080,6 +2070,28 @@
     "acres": 1.0,
     "mainOrdinance": "018-032",
     "placeTypes": ["Urban Village"]
+  },
+  "PD O19-23": {
+    "kind": "pd",
+    "name": "BGO Architects",
+    "base": "CG",
+    "done": true,
+    "file": "PD-O19-23-BGO-Architects.json",
+    "acres": 1.0,
+    "mainOrdinance": "019-23",
+    "placeTypes": ["Aviation and Industry"],
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "S",
+      "hotel": "S",
+      "daycare": "P",
+      "limits": "No height limit, Front 25 ft"
+    }
   },
   "PD 459": {
     "kind": "pd",

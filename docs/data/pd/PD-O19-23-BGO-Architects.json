@@ -1,0 +1,39 @@
+{
+  "id": "PD O19-23",
+  "ordinances": [
+    {
+      "id": "080-595",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1980/595%20-%201980.pdf",
+      "date": "1980-06-10",
+      "description": "Change zoning from Residential (R-1) to Planned Development (PD)"
+    },
+    {
+      "id": "004-043",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2004/004-043%20-%202004.pdf",
+      "date": "2004-09-14",
+      "description": "Amend NO. 595 to provide for development plans for an office/warehouse building in existing planned development district."
+    },
+    {
+      "id": "019-23",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/1954339392a7a/pdf",
+      "date": "2019-06-11",
+      "description": "Rezone .98 acres at 4595 Excel Parkway from PD 595, as amended by Ordinance 004-043, to PD O19-23 based on Commercial-1 (C-1) with modified development standards (Case 1795-Z)"
+    }
+  ],
+  "originalName": "BGO Architects",
+  "name": "BGO Architects",
+  "base": "CG",
+  "legacyBase": "Commercial-1 (C-1)",
+  "purpose": "",
+  "uses": [],
+  "dimensions": {},
+  "otherRequirements": [
+    "Build the property as shown on the Exhibit B site plan, landscape plans and building elevations.",
+    "Facade materials follow the Exhibit B elevations instead of the C-1 (Now CG) facade material standards."
+  ],
+  "history": {
+    "080-595": "Rezoned R-1 land to a PD allowing 46 retail, office and service uses",
+    "004-043": "Approved development plans for an office/warehouse building, with extra requirements",
+    "019-23": "Rezoned .98 acre to a C-1-based PD with facade material changes"
+  }
+}

@@ -16,7 +16,7 @@ import re
 import urllib.parse
 from pathlib import Path
 
-from shapely.geometry import LineString, mapping, shape
+from shapely.geometry import LineString, Polygon, mapping, shape
 from shapely.ops import split, unary_union
 
 import gis_api
@@ -60,6 +60,9 @@ SEPARATE_PDS = {
     199: {"code": "95-054", "chain": ["95-054", "96-006", "007-007", "018-043", "022-50"]},  # 4550 Excel Parkway
     198: {"code": "99-025", "chain": ["99-025", "022-42"]},  # 16650 Westgrove Drive
     92: {"code": "23-32", "chain": ["95-054", "96-006", "23-32", "23-53"]},  # 16675 Addison Road
+    # 106: its west half, split off by SPLIT_POLYGONS. The town codes the half 094-043, which is the Pappadeaux permit on
+    # Belt Line Road; the lot is 4595 Excel Parkway, rezoned by O19-23 (Municode only, so it is not in the chain)
+    106: {"code": "O19-23", "chain": ["80-595", "004-043"]},
 }
 # Polygons whose chain lists one of these ordinances belong to the PD it created; the town map still codes them by their old PD
 REZONED_BY = {
@@ -73,6 +76,9 @@ REZONED_BY = {
 # axis and is long enough to cross it.
 # 240: PD 83-033, south of the first 23-08 polygon (252). O26-007 took its east strip, cut 25 m west of its east edge,
 # and the strip joins polygon 252.
+# 106: the town's 094-043 polygon is two 138.5 ft lots. The west lot is the .98 acre of O19-23; the east lot is part of
+# The Atrium lot, whose northwest corner O19-23's Exhibit A puts 591.50 ft west of Addison Road. It stays in PD 595 (polygon
+# 52). The line is 138.5 ft east of the polygon's west edge, runs north to south, and the east half joins polygon 52.
 SPLIT_POLYGONS = {
     286: {
         "line": [(-96.82780568, 32.95975044), (-96.82502825, 32.95436050)],
@@ -82,6 +88,11 @@ SPLIT_POLYGONS = {
         "line": [(-96.8287003, 32.9596), (-96.8287003, 32.9582)],
         "left_zone": "O26-007",
         "join_to": 252,
+    },
+    106: {
+        "line": [(-96.8323296, 32.9812), (-96.8323296, 32.979)],
+        "left_zone": "595",
+        "join_to": 52,
     },
 }
 # Polygons the town labels PD but that are really a UDC district. PD 84?: the Brooktown Townhouse condos, built
@@ -185,6 +196,8 @@ def split_polygons(features):
         extra = joins.pop(feature["properties"].get("OBJECTID"), [])
         if extra:
             merged = unary_union([shape(feature["geometry"]).buffer(0)] + [piece for piece, _ in extra]).buffer(0)
+            if merged.geom_type == "Polygon":  # town edges that miss by a meter leave a sliver hole between the pieces
+                merged = Polygon(merged.exterior, [ring for ring in merged.interiors if Polygon(ring).area >= MIN_PIECE])
             properties = dict(feature["properties"])
             properties["Shape.STArea()"] += sum(area for _, area in extra)
             feature = {"type": "Feature", "properties": properties, "geometry": mapping(merged)}
