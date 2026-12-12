@@ -25,11 +25,18 @@
   "base": "CG",
   "legacyBase": "Commercial-1 (C-1)",
   "purpose": "",
-  "uses": [],
+  "uses": [
+    {
+      "text": "Metal panel as a facade material",
+      "permission": "P",
+      "ordinance": "019-23",
+      "page": 1,
+      "quote": "standards for facade materials as shown in Exhibit B attached hereto and incorporated"
+    }
+  ],
   "dimensions": {},
   "otherRequirements": [
-    "Build the property as shown on the Exhibit B site plan, landscape plans and building elevations.",
-    "Facade materials follow the Exhibit B elevations instead of the C-1 (Now CG) facade material standards."
+    "Build the property as shown on the Exhibit B site plan, landscape plans and building elevations."
   ],
   "history": {
     "080-595": "Rezoned R-1 land to a PD allowing 46 retail, office and service uses",
