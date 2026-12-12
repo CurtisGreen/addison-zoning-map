@@ -1,0 +1,100 @@
+{
+  "id": "PD O16-028",
+  "ordinances": [
+    {
+      "id": "016-028",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2016/O16-028%201737-Z%2014345%20Dallas%20Parkway.pdf",
+      "date": "2016-08-09",
+      "description": "Case 1737-Z: Rezone from I-1 (66) to PD (O16-028) for high density office development"
+    },
+    {
+      "id": "017-005",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2017/O17-005%2002142017%2014555%20Dallas%20Parkway.pdf",
+      "date": "2017-02-14",
+      "description": "Case 1752-Z: Amend PD O16-028 by amending Exhibit B to revise min building height requirement and Approval of a development plan for an office development."
+    }
+  ],
+  "originalName": "Fourteen555 Dallas Parkway",
+  "name": "Fourteen555 Dallas Parkway",
+  "base": "CG",
+  "legacyBase": "Commercial-1 (C-1)",
+  "uses": [
+    {
+      "name": "Restaurant",
+      "permission": "S",
+      "ordinance": "016-028",
+      "page": 5,
+      "quote": "Restaurant (upon the issuance of a Special Use Permit)"
+    },
+    {
+      "name": "Alcohol sales, on-premise consumption",
+      "permission": "S",
+      "ordinance": "016-028",
+      "page": 5,
+      "quote": "Sale of alcoholic beverages for on-premises consumption in conjunction with a restaurant (upon the issuance of a Special Use Permit)"
+    }
+  ],
+  "dimensions": {
+    "heightMaxStories": {
+      "value": 12,
+      "note": "Only with Federal Aviation Administration approval",
+      "ordinance": "016-028",
+      "page": 6,
+      "quote": "12 stories, upon approval from the Federal Aviation Administration (FAA)"
+    },
+    "masonryAllWallsMin": {
+      "value": 80,
+      "note": "Only masonry counts: brick, stone, cultured stone, stucco, glass and split face concrete block. The UDC's 80% rule counts a wider list of materials",
+      "ordinance": "016-028",
+      "page": 7,
+      "quote": "At least 80 percent of the exterior walls of all structures shall be of masonry"
+    }
+  },
+  "otherRequirements": [
+    {
+      "heading": "Minimum building height",
+      "items": [
+        "Buildings must be at least 5 stories.",
+        "Amenity buildings must be at least 3 stories."
+      ]
+    },
+    {
+      "heading": "Parking",
+      "items": [
+        "At least 65% of all parking must be in structured parking.",
+        "A first phase may provide 62.7% structured parking if all phases together reach 65%.",
+        "Parking structure ramps may not be expressed on facades visible from adjacent properties."
+      ]
+    },
+    {
+      "heading": "Exterior appearance",
+      "items": [
+        "No more than 15% of each wall that fronts or is visible from a public street may use accent materials such as metal paneling, tile or fiber cement siding.",
+        "No more than 40% of the cladding on walls not visible from public areas may use accent materials.",
+        "Aluminum siding or cladding is prohibited as primary cladding.",
+        "Composite shingles with less than a 50-year life are prohibited as primary roofing."
+      ]
+    },
+    {
+      "heading": "Screening",
+      "items": [
+        "Mechanical equipment must be mounted on the roof and screened from public streets and adjacent properties.",
+        "Loading, service and trash areas must be screened from public streets and adjacent properties."
+      ]
+    },
+    {
+      "heading": "Development plan",
+      "items": [
+        "Development must follow the approved development plans (Exhibit A to ordinance 017-005).",
+        "Lot 2, Block 1 (the triangular lot) must be used for landscaping so the development meets the landscape rules."
+      ]
+    }
+  ],
+  "sectionNotes": {
+    "uses": "Office buildings must be the primary use. All other uses are secondary and together may not exceed 30% of the floor area of all structures."
+  },
+  "history": {
+    "016-028": "Rezoned from I-1 to PD for high density office development",
+    "017-005": "Set 3-story minimum for amenity buildings and approved the office development plan"
+  }
+}

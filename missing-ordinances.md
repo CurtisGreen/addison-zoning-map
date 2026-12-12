@@ -6,8 +6,9 @@ Last checked against the Town GIS: 2026-12-01.
 
 ## Ordinances with no PDF on the Town GIS
 
-| Ordinance | PD  | Where it is cited | Town GIS |
-| --------- | --- | ----------------- | -------- |
+| Ordinance | PD                         | Where it is cited                                                                                                                                                          | Town GIS             |
+| --------- | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------- |
+| 2018-09   | Fourteen555 Dallas Parkway | Town map point inside the PD: special use permit for a restaurant with alcohol sales at 14555 Dallas Pkwy (Ascension, 2018-03-06). Not read; it may be a per-tenant permit | Row has a blank link |
 
 ## Other documents to find
 

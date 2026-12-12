@@ -92,8 +92,15 @@ def ordinances(where="1=1", fields="*", geometry=False, geojson=False):
     Fields: ORD_ID, DATE_ (epoch ms), ADDRESS, APPLICANT, TYPE, DESCRIPTIO, HYPERLINK (PDF url).
     ORD_ID is '096-003', '023-03' or 'O26-022': search with LIKE '%23-03%' when unsure.
     Some ordinances (O20-08) have no row. Rows with no HYPERLINK have no PDF yet.
+    HYPERLINK comes back stripped, and None when the town left it blank or as a space.
     """
-    return query(PLANNING + "Landbase/MapServer/1", where, fields, geometry, geojson)
+    rows = query(PLANNING + "Landbase/MapServer/1", where, fields, geometry, geojson)
+    for row in rows:
+        attributes = row["properties"] if geojson else row
+        if "HYPERLINK" in attributes:
+            # The town data has links ending in "\r\n" and links that are a single space
+            attributes["HYPERLINK"] = (attributes["HYPERLINK"] or "").strip() or None
+    return rows
 
 
 def udc_zoning(where="1=1", fields="*", geometry=False, geojson=False):

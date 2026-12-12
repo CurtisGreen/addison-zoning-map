@@ -105,17 +105,23 @@ function groupBySplit(entries) {
  *   Lot width, min   | 50 ft         | 60 ft                  | 80 ft
  * Single values have no header, unless `labelSingle` is set (another table on the page has one): then "All". `notes` marks rows with a note; `baseDimensions` makes values read "base → new".
  */
-function dimensionTable(
-  group,
-  { zoneData, base, footnoteFor, footnoteForPart, baseDimensions, labelSingle },
-) {
+function dimensionTable(group, options) {
   const parts = partsOf(group[0][1].value);
   const header = parts.length
     ? `<tr class="head"><th></th>${parts.map((part) => `<th>${escapeHtml(part)}</th>`).join("")}<th></th></tr>`
-    : labelSingle
+    : options.labelSingle
       ? `<tr class="head"><th></th><th>All</th><th></th></tr>`
       : "";
-  const rows = group.map(([field, dimension]) => {
+  return tableOf([header, ...dimensionRows(group, options)]);
+}
+
+/** The rows of a dimension table, so single-value rows can also sit in another table */
+function dimensionRows(
+  group,
+  { zoneData, base, footnoteFor, footnoteForPart, baseDimensions },
+) {
+  const parts = partsOf(group[0][1].value);
+  return group.map(([field, dimension]) => {
     const { label, unit } = base.dimensionFields[field];
     const footnote = footnoteFor ? footnoteFor(field) : "";
     const source = `<td class="source">${evidenceLink(dimension, zoneData, base)}</td>`;
@@ -136,7 +142,6 @@ function dimensionTable(
           .join("")}${source}</tr>`
       : `<tr><th>${escapeHtml(label)}</th>${cell(dimension.value, footnote)}${source}</tr>`;
   });
-  return tableOf([header, ...rows]);
 }
 
 /**
@@ -194,24 +199,28 @@ function renderPdRules(zoneData, base) {
   const pd = zoneData.pdData;
   if (!pd) return "";
   const rows = useRows(pd, zoneData, base);
-  const useTable = rows.length
-    ? tableOf([
-        `<tr class="head"><th>Use</th><th class="nowrap">${pd.base ? "Before → after" : "Permission"}</th><th></th></tr>`,
-        ...rows,
-      ])
-    : "";
   // Without a base, the PD's dimensions already appear under Dimensions
   const changed = pd.base ? Object.entries(pd.dimensions) : [];
   const baseDimensions = base.districts[pd.base]?.dimensions || {};
   const changedGroups = groupBySplit(changed);
-  const labelSingle = hasSplitAndSingle(changedGroups);
-  const dimensionTables = changedGroups.map((group) =>
-    dimensionTable(group, { zoneData, base, baseDimensions, labelSingle }),
-  );
-  if (!useTable && !dimensionTables.length) return "";
+  const isSplit = (group) => partsOf(group[0][1].value).length > 0;
+  // Single-value dimensions go in the same table as the uses, so their columns line up
+  for (const group of changedGroups.filter((group) => !isSplit(group))) {
+    rows.push(...dimensionRows(group, { zoneData, base, baseDimensions }));
+  }
+  const itemTable = rows.length
+    ? tableOf([
+        `<tr class="head"><th>Item</th><th class="nowrap">${pd.base ? "Before → after" : "Permission"}</th><th></th></tr>`,
+        ...rows,
+      ])
+    : "";
+  const splitTables = changedGroups
+    .filter(isSplit)
+    .map((group) => dimensionTable(group, { zoneData, base, baseDimensions }));
+  if (!itemTable && !splitTables.length) return "";
   const defaultTitle = pd.base ? "Changes from base" : "Other uses and rules";
   const heading = escapeHtml(pd.customTitle ?? defaultTitle);
-  return `<h2>${heading}</h2>${useTable}${dimensionTables.join("")}`;
+  return `<h2>${heading}</h2>${itemTable}${splitTables.join("")}`;
 }
 
 /** A PD's ordinances, oldest first. A PD's data file can give a shorter description than the town map's. */
