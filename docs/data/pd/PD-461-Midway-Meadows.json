@@ -123,6 +123,168 @@
       "quote": "Minimum dwelling unit area - 1200 sq. ft. of living area"
     }
   },
+  "changesFromBase": {
+    "rows": [
+      {
+        "item": "Height, max",
+        "change": {
+          "before": "35 ft",
+          "after": "2 stories"
+        },
+        "ordinance": "078-461",
+        "page": 7
+      },
+      {
+        "item": "Living area, min",
+        "change": {
+          "before": "None",
+          "after": "1,200 sq ft"
+        },
+        "ordinance": "078-461",
+        "page": 6
+      }
+    ],
+    "splitTables": [
+      {
+        "columns": ["Zero-Lot-Line", "Single Family Detached", "Duplex"],
+        "rows": [
+          {
+            "item": "Lot area, min",
+            "changes": [
+              {
+                "before": "16,000",
+                "after": "5,750 sq ft"
+              },
+              {
+                "before": "16,000",
+                "after": "7,200 sq ft"
+              },
+              {
+                "before": "16,000",
+                "after": "8,800 sq ft"
+              }
+            ],
+            "ordinance": "078-461",
+            "page": 6
+          },
+          {
+            "item": "Lot depth, min",
+            "changes": [
+              {
+                "before": "None",
+                "after": "115 ft"
+              },
+              {
+                "before": "None",
+                "after": "120 ft"
+              },
+              {
+                "before": "None",
+                "after": "110 ft"
+              }
+            ],
+            "ordinance": "078-461",
+            "page": 7
+          },
+          {
+            "item": "Lot width, min",
+            "changes": [
+              {
+                "before": "80",
+                "after": "50 ft"
+              },
+              {
+                "before": "80",
+                "after": "60 ft"
+              },
+              {
+                "before": "80",
+                "after": "80 ft"
+              }
+            ],
+            "ordinance": "078-461",
+            "page": 7
+          },
+          {
+            "item": "Front setback, min",
+            "changes": [
+              {
+                "before": "30",
+                "after": "10 or 20 ft"
+              },
+              {
+                "before": "30",
+                "after": "25 ft"
+              },
+              {
+                "before": "30",
+                "after": "20 ft"
+              }
+            ],
+            "ordinance": "078-461",
+            "page": 6
+          },
+          {
+            "item": "Side setback, min",
+            "changes": [
+              {
+                "before": "Interior 5 ft, Street 20 ft",
+                "after": "3 or 7 ft"
+              },
+              {
+                "before": "Interior 5 ft, Street 20 ft",
+                "after": "5 ft"
+              },
+              {
+                "before": "Interior 5 ft, Street 20 ft",
+                "after": "5 ft"
+              }
+            ],
+            "ordinance": "078-461",
+            "page": 6
+          },
+          {
+            "item": "Rear setback, min",
+            "changes": [
+              {
+                "before": "20",
+                "after": "12 ft"
+              },
+              {
+                "before": "20",
+                "after": "10 ft"
+              },
+              {
+                "before": "20",
+                "after": "10 ft"
+              }
+            ],
+            "ordinance": "078-461",
+            "page": 6
+          },
+          {
+            "item": "Lot coverage, max",
+            "changes": [
+              {
+                "before": "None",
+                "after": "50%"
+              },
+              {
+                "before": "None",
+                "after": "40%"
+              },
+              {
+                "before": "None",
+                "after": "40%"
+              }
+            ],
+            "ordinance": "078-461",
+            "page": 6
+          }
+        ]
+      }
+    ]
+  },
   "otherRequirements": [
     "70% masonry exterior below the first-floor ceiling plate line.",
     "Two off-street parking spaces per dwelling unit.",

@@ -36,3 +36,15 @@ Rules for any page, script or content change in this repo.
 ## Talking about the data
 
 - **Name PDs by their name.** Say "Loro" or "Winnwood", not "PD O21-034" or "PD 91-038". Use the ID only for a PD with no name yet. IDs stay in commands, file names, data keys and code.
+
+## UDC reference files
+
+- **Read `docs/data/udc/` before the UDC PDF.** It holds the UDC's tables and sections as JSON, one file per table or section, word for word.
+- **When you open the PDF, leave a file behind.** If what you needed is not in `docs/data/udc/`, add it there in the same change; if a file is wrong or incomplete, fix it. Do this without being asked, so each lookup needs the PDF less often.
+- **Each file** names its `source` (a key in `base.json` → `sources`), `section`, `title` and `pages` (PDF page numbers, not printed ones). Give a table's `table` number. List a district only where the UDC does; never merge districts.
+- **Check a file before you rely on it:** run `python scripts/check_udc_data.py pdfs/udc-amendment/udc.pdf`. It finds each text on its page but cannot read check marks or tell which row a value belongs to, so compare those with the page image.
+
+## Replies
+
+- **Keep every reply to 6 lines or fewer.** Lead with the result.
+- **Give more only when the user asks for more detail**, and only in that one reply. The next reply goes back to 6 lines, even if the user does not repeat the limit.

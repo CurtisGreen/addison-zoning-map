@@ -41,6 +41,19 @@
     }
   ],
   "dimensions": {},
+  "changesFromBase": {
+    "rows": [
+      {
+        "item": "Drive-through",
+        "permission": {
+          "before": "A",
+          "after": "S"
+        },
+        "ordinance": "023-48",
+        "page": 2
+      }
+    ]
+  },
   "otherRequirements": [
     "Before a certificate of occupancy, the property must be improved in accordance with the site plan, landscape plan, floor plan and facade plan in Exhibit B."
   ],

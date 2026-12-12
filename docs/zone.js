@@ -2,7 +2,6 @@
 import {
   PERMISSIONS,
   planPermission,
-  SAME_QUANTITY,
   escapeHtml,
   evidenceLink,
   externalLink,
@@ -103,7 +102,7 @@ function groupBySplit(entries) {
  *                    | Zero-Lot-Line | Single Family Detached | Duplex
  *   Lot area, min    | 5,750 sq ft   | 7,200 sq ft            | 8,800 sq ft
  *   Lot width, min   | 50 ft         | 60 ft                  | 80 ft
- * Single values have no header, unless `labelSingle` is set (another table on the page has one): then "All". `notes` marks rows with a note; `baseDimensions` makes values read "base → new".
+ * Single values have no header, unless `labelSingle` is set (another table on the page has one): then "All". `notes` marks rows with a note.
  */
 function dimensionTable(group, options) {
   const parts = partsOf(group[0][1].value);
@@ -115,25 +114,18 @@ function dimensionTable(group, options) {
   return tableOf([header, ...dimensionRows(group, options)]);
 }
 
-/** The rows of a dimension table, so single-value rows can also sit in another table */
+/** The rows of a dimension table */
 function dimensionRows(
   group,
-  { zoneData, base, footnoteFor, footnoteForPart, baseDimensions },
+  { zoneData, base, footnoteFor, footnoteForPart },
 ) {
   const parts = partsOf(group[0][1].value);
   return group.map(([field, dimension]) => {
     const { label, unit } = base.dimensionFields[field];
     const footnote = footnoteFor ? footnoteFor(field) : "";
     const source = `<td class="source">${evidenceLink(dimension, zoneData, base)}</td>`;
-    // Height in feet and height in stories are compared with each other
-    const baseField = baseDimensions?.[field] ? field : SAME_QUANTITY[field];
-    // A base with no value reads as "None"
-    const baseValue = baseDimensions
-      ? (baseDimensions[baseField]?.value ?? "none")
-      : undefined;
-    const baseUnit = base.dimensionFields[baseField]?.unit;
     const cell = (value, cellFootnote = "") =>
-      `<td>${changeText(baseValue, value, unit, baseUnit)}${cellFootnote}</td>`;
+      `<td>${escapeHtml(formatValue(value, unit))}${cellFootnote}</td>`;
     return parts.length
       ? `<tr><th>${escapeHtml(label)}${footnote}</th>${parts
           .map((part) =>
@@ -144,83 +136,61 @@ function dimensionRows(
   });
 }
 
-/**
- * "16,000 → 5,750 sq ft": the base value, an arrow, then the new value, with the unit once at the end.
- * A base that is itself split or not a plain number keeps its own unit. With no base value, just the new value.
- */
-function changeText(baseValue, newValue, unit, baseUnit) {
-  const to = escapeHtml(formatValue(newValue, unit));
-  if (baseValue === undefined) return to;
-  const formattedUnit =
-    typeof baseValue === "number" && baseUnit === unit ? "" : baseUnit;
-  const from = escapeHtml(formatValue(baseValue, formattedUnit));
-  return `<span class="before">${from} →</span> ${to}`;
+/** One change as the table shows it: the base value in grey with an arrow, then the new value. With no base value, only the new one. */
+function changeCell({ before, after }) {
+  const to = escapeHtml(after);
+  return before === undefined
+    ? to
+    : `<span class="before">${escapeHtml(before)} →</span> ${to}`;
 }
 
-/** Uses a PD adds or changes, or other uses it lists */
-function useRows(pd, zoneData, base) {
-  // A PD that lists all its own uses (pdUsesOnly) shows them once, under Allowed uses
-  if (pd.pdUsesOnly) return [];
-
-  // Several UDC uses can come from one ordinance phrase (`text`), which is shown once
-  const seen = new Set();
-  return pd.uses
-    .filter((use) => {
-      const key = `${use.text ?? use.name}|${use.permission ?? "P"}`;
-      if (seen.has(key)) return false;
-      seen.add(key);
-      return true;
-    })
-    .map((use) => {
-      const after = PERMISSIONS[planPermission(pd, use.permission ?? "P")];
-      const notAllowed = (title, className = "before") =>
-        `<span class="${className} mark" title="${title}">✕</span>`;
-      const afterMark =
-        after === PERMISSIONS.none
-          ? notAllowed(after.label, "denied")
-          : `<span class="${after.className} mark" title="${after.label}">${after.mark}</span>`;
-      let permission = afterMark;
-      if (pd.base) {
-        // "Before → after": the base district's mark for this use (a use with no UDC name was not allowed there)
-        const baseCode = base.districts[pd.base]?.uses[use.name] ?? "none";
-        const before = PERMISSIONS[baseCode];
-        const beforeMark =
-          before === PERMISSIONS.none
-            ? notAllowed(`${before.label} in ${escapeHtml(pd.base)}`)
-            : `<span class="before mark" title="${before.label} in ${escapeHtml(pd.base)}">${before.mark}</span>`;
-        permission = `<span role="img" aria-label="${before.label} in ${escapeHtml(pd.base)}, now ${after.label.toLowerCase()}">${beforeMark} → ${afterMark}</span>`;
-      }
-      return `<tr><td>${escapeHtml(use.text ?? use.name)}</td><td class="nowrap">${permission}</td><td class="source">${evidenceLink(use, zoneData, base)}</td></tr>`;
-    });
+/** A use's permission before and after, as marks: "✓ → S" */
+function permissionCell({ before, after }, baseId) {
+  const now = PERMISSIONS[after];
+  const notAllowed = (title, className = "before") =>
+    `<span class="${className} mark" title="${title}">✕</span>`;
+  const afterMark =
+    now === PERMISSIONS.none
+      ? notAllowed(now.label, "denied")
+      : `<span class="${now.className} mark" title="${now.label}">${now.mark}</span>`;
+  if (before === undefined) return afterMark;
+  const was = PERMISSIONS[before];
+  const beforeMark =
+    was === PERMISSIONS.none
+      ? notAllowed(`${was.label} in ${escapeHtml(baseId)}`)
+      : `<span class="before mark" title="${was.label} in ${escapeHtml(baseId)}">${was.mark}</span>`;
+  return `<span role="img" aria-label="${was.label} in ${escapeHtml(baseId)}, now ${now.label.toLowerCase()}">${beforeMark} → ${afterMark}</span>`;
 }
 
-/** What a PD changes from its base district, plus uses with no UDC match, notes, and other review items */
-function renderPdRules(zoneData, base) {
+/** What a PD changes from its base district, as listed in its `changesFromBase` */
+function renderChangesFromBase(zoneData, base) {
   const pd = zoneData.pdData;
-  if (!pd) return "";
-  const rows = useRows(pd, zoneData, base);
-  // Without a base, the PD's dimensions already appear under Dimensions
-  const changed = pd.base ? Object.entries(pd.dimensions) : [];
-  const baseDimensions = base.districts[pd.base]?.dimensions || {};
-  const changedGroups = groupBySplit(changed);
-  const isSplit = (group) => partsOf(group[0][1].value).length > 0;
-  // Single-value dimensions go in the same table as the uses, so their columns line up
-  for (const group of changedGroups.filter((group) => !isSplit(group))) {
-    rows.push(...dimensionRows(group, { zoneData, base, baseDimensions }));
-  }
+  const changes = pd?.changesFromBase;
+  if (!changes) return "";
+  const source = (row) =>
+    `<td class="source">${evidenceLink(row, zoneData, base)}</td>`;
+  const rows = (changes.rows ?? []).map((row) =>
+    row.permission
+      ? `<tr><td>${escapeHtml(row.item)}</td><td class="nowrap">${permissionCell(row.permission, pd.base)}</td>${source(row)}</tr>`
+      : `<tr><td>${escapeHtml(row.item)}</td><td>${changeCell(row.change)}</td>${source(row)}</tr>`,
+  );
   const itemTable = rows.length
     ? tableOf([
         `<tr class="head"><th>Item</th><th class="nowrap">${pd.base ? "Before → after" : "Permission"}</th><th></th></tr>`,
         ...rows,
       ])
     : "";
-  const splitTables = changedGroups
-    .filter(isSplit)
-    .map((group) => dimensionTable(group, { zoneData, base, baseDimensions }));
-  if (!itemTable && !splitTables.length) return "";
+  const splitTables = (changes.splitTables ?? []).map(({ columns, rows }) =>
+    tableOf([
+      `<tr class="head"><th></th>${columns.map((column) => `<th>${escapeHtml(column)}</th>`).join("")}<th></th></tr>`,
+      ...rows.map(
+        (row) =>
+          `<tr><td>${escapeHtml(row.item)}</td>${row.changes.map((change) => `<td>${changeCell(change)}</td>`).join("")}${source(row)}</tr>`,
+      ),
+    ]),
+  );
   const defaultTitle = pd.base ? "Changes from base" : "Other uses and rules";
-  const heading = escapeHtml(pd.customTitle ?? defaultTitle);
-  return `<h2>${heading}</h2>${itemTable}${splitTables.join("")}`;
+  return `<h2>${escapeHtml(pd.customTitle ?? defaultTitle)}</h2>${itemTable}${splitTables.join("")}`;
 }
 
 /** A PD's ordinances, oldest first. A PD's data file can give a shorter description than the town map's. */
@@ -508,7 +478,7 @@ async function initZonePage() {
     renderHeading(zoneData),
     renderFacts(zoneData, base),
     renderCurtisNotes(zoneData),
-    renderPdRules(zoneData, base),
+    renderChangesFromBase(zoneData, base),
     renderUses(zoneData, rules, base, standards),
     renderDimensions(zoneData, rules, base),
     renderParking(zoneData, rules, base),

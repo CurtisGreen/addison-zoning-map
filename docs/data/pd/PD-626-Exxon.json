@@ -359,6 +359,30 @@
       "quote": "No building on Tract II shall exceed 12 stories"
     }
   },
+  "changesFromBase": {
+    "splitTables": [
+      {
+        "columns": ["Tract II", "Tract III"],
+        "rows": [
+          {
+            "item": "Height, max",
+            "changes": [
+              {
+                "before": "35 ft",
+                "after": "12 stories"
+              },
+              {
+                "before": "35 ft",
+                "after": "2.5 stories"
+              }
+            ],
+            "ordinance": "080-626",
+            "page": 7
+          }
+        ]
+      }
+    ]
+  },
   "otherRequirements": [
     "Refuse and refuse containers must be screened from public or private view by a solid fence or wall at least 8 ft high.",
     "At least 10% of each site plan must be landscaped green area, with at least half of the landscaping inside the lot.",

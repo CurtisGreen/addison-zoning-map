@@ -60,6 +60,46 @@
     }
   ],
   "dimensions": {},
+  "changesFromBase": {
+    "rows": [
+      {
+        "item": "Dwelling, multifamily",
+        "permission": {
+          "before": "P",
+          "after": "none"
+        },
+        "ordinance": "024-027",
+        "page": 2
+      },
+      {
+        "item": "Dwelling, live/work",
+        "permission": {
+          "before": "P",
+          "after": "none"
+        },
+        "ordinance": "024-027",
+        "page": 2
+      },
+      {
+        "item": "One residential dwelling unit on the fifth floor, for one family",
+        "permission": {
+          "before": "none",
+          "after": "P"
+        },
+        "ordinance": "024-027",
+        "page": 2
+      },
+      {
+        "item": "Indoor automobile storage",
+        "permission": {
+          "before": "none",
+          "after": "P"
+        },
+        "ordinance": "024-027",
+        "page": 2
+      }
+    ]
+  },
   "sectionNotes": {
     "parking": "These minimums are reduced by 10% because the site is within 0.25 mi of the Addison Transit Center"
   },

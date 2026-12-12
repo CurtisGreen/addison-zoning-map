@@ -51,6 +51,19 @@
       "quote": "Minimum Building Height = 20 feet"
     }
   },
+  "changesFromBase": {
+    "rows": [
+      {
+        "item": "Height, min",
+        "change": {
+          "before": "None",
+          "after": "20 ft"
+        },
+        "ordinance": "023-15",
+        "page": 2
+      }
+    ]
+  },
   "otherRequirements": [
     "The minimum landscape buffer is 19 ft, because of the existing setback from Belt Line Road.",
     "No additional driveway connections to Belt Line Road are allowed.",

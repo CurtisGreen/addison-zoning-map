@@ -1,0 +1,75 @@
+{
+  "source": "udc",
+  "section": "5.5.7.D",
+  "table": "Table 5.5-2",
+  "title": "Parking Space and Drive Aisle Dimensions",
+  "pages": [192],
+  "unit": "feet",
+  "figure": "Figure 5-7: Parking Space and Drive Aisle Dimensions",
+  "columns": [
+    {
+      "key": "A",
+      "group": "Parking Space",
+      "label": "A"
+    },
+    {
+      "key": "B",
+      "group": "Parking Space",
+      "label": "B"
+    },
+    {
+      "key": "C",
+      "group": "One-Way Aisle",
+      "label": "C [2]"
+    },
+    {
+      "key": "D",
+      "group": "Two-Way Aisle",
+      "label": "D"
+    }
+  ],
+  "rows": [
+    {
+      "angle": "0° (parallel)",
+      "A": 8.0,
+      "B": 22.5,
+      "C": 12.0,
+      "D": 20.0,
+      "noteRefs": {
+        "B": "[1]"
+      }
+    },
+    {
+      "angle": "30°",
+      "A": 18.5,
+      "B": 9,
+      "C": 12.0,
+      "D": 20.0
+    },
+    {
+      "angle": "45°",
+      "A": 18.5,
+      "B": 9,
+      "C": 12.0,
+      "D": 20.0
+    },
+    {
+      "angle": "60°",
+      "A": 18.5,
+      "B": 9,
+      "C": 16.0,
+      "D": 20.0
+    },
+    {
+      "angle": "90°",
+      "A": 18.5,
+      "B": 9,
+      "C": 20.0,
+      "D": 20.0
+    }
+  ],
+  "notes": [
+    "[1] End spaces may be a minimum of 20 feet in length where no obstruction exists.",
+    "[2] Fire lanes shall be a minimum of 24 feet in width."
+  ]
+}

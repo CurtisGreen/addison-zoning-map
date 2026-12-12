@@ -89,6 +89,46 @@
     }
   ],
   "dimensions": {},
+  "changesFromBase": {
+    "rows": [
+      {
+        "item": "Recreation facility, outdoor",
+        "permission": {
+          "before": "S",
+          "after": "P"
+        },
+        "ordinance": "026-007",
+        "page": 5
+      },
+      {
+        "item": "Brewpub, distillery, or winery",
+        "permission": {
+          "before": "none",
+          "after": "S"
+        },
+        "ordinance": "026-007",
+        "page": 5
+      },
+      {
+        "item": "Hotel, Full Service",
+        "permission": {
+          "before": "S",
+          "after": "P"
+        },
+        "ordinance": "026-007",
+        "page": 5
+      },
+      {
+        "item": "Entertainment or event facility, indoor or outdoor (a commercial entertainment or event use for cultural, recreational, artistic, athletic or social events; it does not include adult entertainment, casinos, nightclubs or private event venues)",
+        "permission": {
+          "before": "none",
+          "after": "P"
+        },
+        "ordinance": "026-007",
+        "page": 5
+      }
+    ]
+  },
   "otherRequirements": [
     "Development plans must follow the permitted uses and standards (Exhibit B) and the concept plan (Exhibit C).",
     "The number of parking spaces, shared parking and the retail parking in the parking structures depend on the agreements between the Town and the developer.",

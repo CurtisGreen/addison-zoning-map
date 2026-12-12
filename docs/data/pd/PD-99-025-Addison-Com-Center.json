@@ -39,6 +39,55 @@
       "quote": "At least eighty (80) per cent of the exterior walls of all structures"
     }
   },
+  "changesFromBase": {
+    "rows": [
+      {
+        "item": "Light assembly",
+        "permission": {
+          "before": "S",
+          "after": "P"
+        },
+        "ordinance": "022-42",
+        "page": 2
+      },
+      {
+        "item": "Height, max",
+        "change": {
+          "before": "None",
+          "after": "3 stories"
+        },
+        "ordinance": "099-025",
+        "page": 3
+      },
+      {
+        "item": "Masonry, min",
+        "change": {
+          "before": "None",
+          "after": "80%"
+        },
+        "ordinance": "099-025",
+        "page": 4
+      }
+    ],
+    "splitTables": [
+      {
+        "columns": ["Side street of a corner lot"],
+        "rows": [
+          {
+            "item": "Side setback, min",
+            "changes": [
+              {
+                "before": "None",
+                "after": "25 ft"
+              }
+            ],
+            "ordinance": "099-025",
+            "page": 4
+          }
+        ]
+      }
+    ]
+  },
   "otherRequirements": [
     {
       "heading": "Site details",

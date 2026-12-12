@@ -30,6 +30,19 @@
     }
   ],
   "dimensions": {},
+  "changesFromBase": {
+    "rows": [
+      {
+        "item": "Automobile sales, rental, and repairs",
+        "permission": {
+          "before": "none",
+          "after": "P"
+        },
+        "ordinance": "089-011",
+        "page": 8
+      }
+    ]
+  },
   "otherRequirements": [
     "An 18 ft wide landscaped buffer is required across the entire Addison Road frontage."
   ],

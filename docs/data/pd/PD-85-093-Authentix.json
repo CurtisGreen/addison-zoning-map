@@ -73,6 +73,73 @@
       "quote": "At least eighty (80) per cent of the exterior walls of all structures"
     }
   },
+  "changesFromBase": {
+    "rows": [
+      {
+        "item": "Distribution and warehouse uses",
+        "permission": {
+          "before": "P",
+          "after": "P"
+        },
+        "ordinance": "007-017-1",
+        "page": 3
+      },
+      {
+        "item": "Light assembly",
+        "permission": {
+          "before": "none",
+          "after": "P"
+        },
+        "ordinance": "007-017-1",
+        "page": 3
+      },
+      {
+        "item": "Light assembly of security taggants, specialty ink systems and nanotechnology",
+        "permission": {
+          "before": "none",
+          "after": "P"
+        },
+        "ordinance": "007-017-1",
+        "page": 4
+      },
+      {
+        "item": "Height, max",
+        "change": {
+          "before": "None",
+          "after": "3 stories"
+        },
+        "ordinance": "007-017-1",
+        "page": 4
+      },
+      {
+        "item": "Masonry, min",
+        "change": {
+          "before": "None",
+          "after": "80%"
+        },
+        "ordinance": "007-017-1",
+        "page": 4
+      }
+    ],
+    "splitTables": [
+      {
+        "columns": ["Side street of a corner lot"],
+        "rows": [
+          {
+            "item": "Side setback, min",
+            "changes": [
+              {
+                "before": "None",
+                "after": "25 ft"
+              }
+            ],
+            "ordinance": "007-017-1",
+            "page": 4
+          }
+        ]
+      }
+    ]
+  },
   "otherRequirements": [
     {
       "heading": "Site details",

@@ -54,6 +54,73 @@
       "quote": "At least eighty (80) per cent of the exterior walls of all"
     }
   },
+  "changesFromBase": {
+    "rows": [
+      {
+        "item": "Light assembly",
+        "permission": {
+          "before": "S",
+          "after": "P"
+        },
+        "ordinance": "022-50",
+        "page": 2
+      },
+      {
+        "item": "Production, assembly, and distribution of spinal fixation systems",
+        "permission": {
+          "before": "none",
+          "after": "P"
+        },
+        "ordinance": "022-50",
+        "page": 2
+      },
+      {
+        "item": "Production, assembly, and distribution of hybrid rockets",
+        "permission": {
+          "before": "none",
+          "after": "P"
+        },
+        "ordinance": "022-50",
+        "page": 2
+      },
+      {
+        "item": "Height, max",
+        "change": {
+          "before": "None",
+          "after": "3 stories"
+        },
+        "ordinance": "095-054",
+        "page": 4
+      },
+      {
+        "item": "Masonry, min",
+        "change": {
+          "before": "None",
+          "after": "80%"
+        },
+        "ordinance": "095-054",
+        "page": 5
+      }
+    ],
+    "splitTables": [
+      {
+        "columns": ["Side street of a corner lot"],
+        "rows": [
+          {
+            "item": "Side setback, min",
+            "changes": [
+              {
+                "before": "None",
+                "after": "25 ft"
+              }
+            ],
+            "ordinance": "095-054",
+            "page": 5
+          }
+        ]
+      }
+    ]
+  },
   "otherRequirements": [
     "Facades visible from a divided thoroughfare must be brick, stone or colored textured concrete.",
     "Outside sales and commercial promotions are prohibited.",

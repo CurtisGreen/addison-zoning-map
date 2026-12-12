@@ -23,6 +23,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import changes_from_base
 import gis_api
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -317,6 +318,62 @@ def valid_value(value, split_allowed=True):
     return False
 
 
+def check_changes_table(pd_data, base, ordinance_ids, pages_by_ordinance, errors, warnings):
+    """`changesFromBase` is what the site shows under "Changes from base". It may be edited by hand, so a difference
+    from what the PD's uses and dimensions give is only a warning; a missing or malformed table is an error."""
+    expected = changes_from_base.changes_from_base(pd_data, base)
+    table = pd_data.get("changesFromBase")
+    if table is None:
+        if expected is not None:
+            errors.append(f"changesFromBase is missing: run python scripts/changes_from_base.py --write \"{pd_data['id']}\"")
+        return
+
+    def check_source(label, row):
+        ordinance_id, page = row.get("ordinance"), row.get("page")
+        if (ordinance_id is None) != (page is None):
+            errors.append(f"{label}: give both ordinance and page, or neither")
+        elif ordinance_id is not None:
+            pages = pages_by_ordinance.get(ordinance_id)
+            if ordinance_id not in ordinance_ids:
+                errors.append(f"{label}: ordinance '{ordinance_id}' is not one of {ordinance_ids}")
+            elif pages is not None and not (isinstance(page, int) and 1 <= page <= len(pages)):
+                errors.append(f"{label}: page {page} is outside 1-{len(pages)}")
+
+    def check_change(label, entry):
+        if not isinstance(entry, dict) or not isinstance(entry.get("after"), str) or not isinstance(entry.get("before", ""), str):
+            errors.append(f"{label}: needs text `after` and, with a base district, text `before`")
+
+    for i, row in enumerate(table.get("rows", [])):
+        label = f"changesFromBase.rows[{i}] {row.get('item')!r}"
+        if not row.get("item"):
+            errors.append(f"{label}: needs an item")
+        if ("permission" in row) == ("change" in row):
+            errors.append(f"{label}: needs exactly one of `permission` (a use) or `change` (text)")
+        elif "permission" in row:
+            codes = PERMISSIONS | {"none", "P*"}
+            if not set(row["permission"]) <= {"before", "after"} or row["permission"].get("after") not in codes \
+                    or row["permission"].get("before", "none") not in codes:
+                errors.append(f"{label}: permission needs `after` and optionally `before`, each one of {sorted(codes)}")
+        else:
+            check_change(label, row["change"])
+        check_source(label, row)
+    for t, split in enumerate(table.get("splitTables", [])):
+        columns = split.get("columns", [])
+        if not columns:
+            errors.append(f"changesFromBase.splitTables[{t}]: needs columns")
+        for i, row in enumerate(split.get("rows", [])):
+            label = f"changesFromBase.splitTables[{t}].rows[{i}] {row.get('item')!r}"
+            changes = row.get("changes", [])
+            if len(changes) != len(columns):
+                errors.append(f"{label}: needs one change per column ({len(columns)})")
+            for change in changes:
+                check_change(label, change)
+            check_source(label, row)
+    if table != expected:
+        warnings.append("changesFromBase differs from what the uses and dimensions give (fine if you edited it by hand; "
+                        "`python scripts/changes_from_base.py \"<id>\"` prints the generated one)")
+
+
 def check(pd_id, pd):
     base = read_json(DATA / "base.json")
     pd_data = read_json(DATA / "pd" / pd["file"])
@@ -411,6 +468,8 @@ def check(pd_id, pd):
         base_dimensions = base["districts"].get(pd_data.get("base"), {}).get("dimensions", {})
         if field in base_dimensions and base_dimensions[field]["value"] == dimension["value"]:
             errors.append(f"dimensions.{field}: same as the {pd_data['base']} base ({dimension['value']!r}), so it is not a change: remove it")
+
+    check_changes_table(pd_data, base, ordinance_ids, pages_by_ordinance, errors, warnings)
 
     if "mustFollowPlan" in pd_data and not isinstance(pd_data["mustFollowPlan"], bool):
         errors.append("mustFollowPlan must be true or false")

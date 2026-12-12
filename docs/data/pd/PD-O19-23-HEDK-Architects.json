@@ -35,6 +35,19 @@
     }
   ],
   "dimensions": {},
+  "changesFromBase": {
+    "rows": [
+      {
+        "item": "Metal panel as a facade material",
+        "permission": {
+          "before": "none",
+          "after": "P"
+        },
+        "ordinance": "019-23",
+        "page": 1
+      }
+    ]
+  },
   "otherRequirements": [
     "Build the property as shown on the Exhibit B site plan, landscape plans and building elevations."
   ],

@@ -1,0 +1,54 @@
+{
+  "source": "udc",
+  "section": "5.5.9.A",
+  "table": "Table 5.5-4",
+  "title": "Minimum Stacking Requirements",
+  "pages": [195],
+  "rules": [
+    {
+      "label": "5.5.9.A.1",
+      "page": 195,
+      "text": "The Director may approve a variation from the required stacking requirements if warranted by the building use. The Director may require a stacking study for uses expected to generate higher than normal queuing."
+    },
+    {
+      "label": "5.5.9.A.2",
+      "page": 195,
+      "text": "All drive-through facilities shall provide at least the number of on-site stacking spaces required by the table below."
+    },
+    {
+      "label": "5.5.9.B.1",
+      "page": 195,
+      "text": "Each stacking space shall be 20 feet in length unless otherwise approved by the Director. Required stacking distances shall be measured from the end of the queuing lane or property line to the first point of service."
+    }
+  ],
+  "rows": [
+    {
+      "use": "Bank or financial institution or Automated Teller Machine (ATM)",
+      "stackingSpaces": "2 per drive-through lane"
+    },
+    {
+      "use": "Other uses with drive-through facilities",
+      "stackingSpaces": "3 per drive-through lane"
+    },
+    {
+      "use": "Personal services",
+      "stackingSpaces": "3 per drive-through lane"
+    },
+    {
+      "use": "Restaurant",
+      "stackingSpaces": "6 per drive-through lane"
+    },
+    {
+      "use": "Retail sales",
+      "stackingSpaces": "3 per drive-through lane"
+    },
+    {
+      "use": "Vehicle fuel station",
+      "stackingSpaces": "1 per fuel pump"
+    },
+    {
+      "use": "Vehicle wash",
+      "stackingSpaces": "2 per washing bay"
+    }
+  ]
+}

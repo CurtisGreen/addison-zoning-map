@@ -1,0 +1,781 @@
+{
+  "source": "udc",
+  "section": "5.5.4",
+  "table": "Table 5.5-1",
+  "title": "Minimum Vehicle Parking Requirements",
+  "pages": [183, 184, 185, 186, 187],
+  "legend": [
+    "DU = dwelling unit",
+    "sq. ft. = square feet",
+    "GFA = gross floor area"
+  ],
+  "rules": [
+    {
+      "label": "5.5.4",
+      "page": 183,
+      "text": "Each development or land use subject to this section pursuant to §5.5.2: Applicability, shall provide at least the minimum number of off-street vehicle parking spaces required below, unless otherwise provided in this UDC."
+    },
+    {
+      "label": "5.5.4.A",
+      "page": 187,
+      "text": "Uses in §5.5.4: Minimum Off-Street Vehicle Parking Requirement, that reference this section have varied parking and loading demands, making it difficult to specify a single standard for off-street parking or loading requirements. With an application for a use that is subject to this section, the Director shall apply the off-street parking and loading standards on the basis of a demand study prepared by the applicant. Such study shall estimate the parking and loading demand based on recommendations of the Institute of Traffic Engineers, Urban Land Institute, the International Council of Shopping Centers, the American Association of State Highway and Transportation Officials, the American Planning Association, or other acceptable source of parking demand data for uses and/or combinations of uses of comparable activities, scale, bulk, area, and location."
+    }
+  ],
+  "rows": [
+    {
+      "category": "Residential Uses",
+      "group": "Household Living",
+      "use": "Cottage development",
+      "requirement": "1 space per DU",
+      "page": 184
+    },
+    {
+      "category": "Residential Uses",
+      "group": "Household Living",
+      "use": "Dwelling, duplex",
+      "requirement": "1 space per DU",
+      "page": 184
+    },
+    {
+      "category": "Residential Uses",
+      "group": "Household Living",
+      "use": "Dwelling, fourplex",
+      "requirement": "1 space per bedroom",
+      "page": 184
+    },
+    {
+      "category": "Residential Uses",
+      "group": "Household Living",
+      "use": "Dwelling, live/work",
+      "requirement": "1 space per DU",
+      "page": 184
+    },
+    {
+      "category": "Residential Uses",
+      "group": "Household Living",
+      "use": "Dwelling, multifamily",
+      "requirement": "Studio: 1 space per DU\n1 Bedroom: 1 space per DU\n2 Bedroom: 1.5 spaces per DU\n3 Bedroom: 2 spaces per DU\nGuest parking (to be located on development site): Additional 5% of total spaces provided",
+      "page": 184
+    },
+    {
+      "category": "Residential Uses",
+      "group": "Household Living",
+      "use": "Dwelling, single-family (attached)",
+      "requirement": "2 space per DU\nGuest parking (to be located on development site): Additional 5% of total spaces provided",
+      "page": 184
+    },
+    {
+      "category": "Residential Uses",
+      "group": "Household Living",
+      "use": "Dwelling, single-family (detached)",
+      "requirement": "2 spaces per DU",
+      "page": 184
+    },
+    {
+      "category": "Residential Uses",
+      "group": "Household Living",
+      "use": "Dwelling, triplex",
+      "requirement": "1 space per bedroom",
+      "page": 184
+    },
+    {
+      "category": "Residential Uses",
+      "group": "Household Living",
+      "use": "Manufactured home development (HUD-Code)",
+      "requirement": "1 space per DU",
+      "page": 184
+    },
+    {
+      "category": "Residential Uses",
+      "group": "Group Living",
+      "use": "Assisted living facility",
+      "requirement": "1 space per 6 patient beds",
+      "page": 184
+    },
+    {
+      "category": "Residential Uses",
+      "group": "Group Living",
+      "use": "Continuing care facility",
+      "requirement": "0.5 space per unit",
+      "page": 184
+    },
+    {
+      "category": "Residential Uses",
+      "group": "Group Living",
+      "use": "Group care home, FHAA small",
+      "requirement": "1 space per 4 persons maximum occupancy per Building code",
+      "page": 184
+    },
+    {
+      "category": "Residential Uses",
+      "group": "Group Living",
+      "use": "Group care home, FHAA large",
+      "requirement": "1 space per 4 persons maximum occupancy per Building code",
+      "page": 184
+    },
+    {
+      "category": "Residential Uses",
+      "group": "Group Living",
+      "use": "Supportive housing, small",
+      "requirement": "1 space per 4 persons maximum occupancy per Building code",
+      "page": 184
+    },
+    {
+      "category": "Residential Uses",
+      "group": "Group Living",
+      "use": "Supportive housing, large",
+      "requirement": "1 space per 4 persons maximum occupancy per Building code",
+      "page": 184
+    },
+    {
+      "category": "Public, Institutional, and Civic Uses",
+      "group": "Community and Cultural Facilities",
+      "use": "Club or lodge",
+      "requirement": "1 space per 250 sq. ft. GFA",
+      "perThousandSqFt": 4.0,
+      "page": 184
+    },
+    {
+      "category": "Public, Institutional, and Civic Uses",
+      "group": "Community and Cultural Facilities",
+      "use": "Day care center, adult or child",
+      "requirement": "1 space per 500 sq. ft. GFA",
+      "perThousandSqFt": 2.0,
+      "page": 184
+    },
+    {
+      "category": "Public, Institutional, and Civic Uses",
+      "group": "Community and Cultural Facilities",
+      "use": "Day care home, adult or child",
+      "requirement": "1 space per non-resident employee in addition to requirements for dwelling",
+      "page": 184
+    },
+    {
+      "category": "Public, Institutional, and Civic Uses",
+      "group": "Community and Cultural Facilities",
+      "use": "Funeral facility",
+      "requirement": "1 space per 250 sq. ft. GFA",
+      "perThousandSqFt": 4.0,
+      "page": 184
+    },
+    {
+      "category": "Public, Institutional, and Civic Uses",
+      "group": "Community and Cultural Facilities",
+      "use": "Library",
+      "requirement": "1 space per 1,000 sq. ft. GFA",
+      "perThousandSqFt": 1.0,
+      "page": 184
+    },
+    {
+      "category": "Public, Institutional, and Civic Uses",
+      "group": "Community and Cultural Facilities",
+      "use": "Museum",
+      "requirement": "1 space per 1,000 sq. ft. GFA",
+      "perThousandSqFt": 1.0,
+      "page": 184
+    },
+    {
+      "category": "Public, Institutional, and Civic Uses",
+      "group": "Community and Cultural Facilities",
+      "use": "Park or open space, active",
+      "requirement": "Director Determination",
+      "page": 184
+    },
+    {
+      "category": "Public, Institutional, and Civic Uses",
+      "group": "Community and Cultural Facilities",
+      "use": "Park or open space, passive",
+      "requirement": "Director Determination",
+      "page": 184
+    },
+    {
+      "category": "Public, Institutional, and Civic Uses",
+      "group": "Community and Cultural Facilities",
+      "use": "Place of worship",
+      "requirement": "1 space per 3 seats",
+      "page": 184
+    },
+    {
+      "category": "Public, Institutional, and Civic Uses",
+      "group": "Community and Cultural Facilities",
+      "use": "Police, fire, or rescue facility (public and private)",
+      "requirement": "1 space per 1,000 sq. ft. GFA, plus 1 space per commercial vehicle",
+      "page": 184
+    },
+    {
+      "category": "Public, Institutional, and Civic Uses",
+      "group": "Educational Facilities",
+      "use": "School, college or university",
+      "requirement": "1 space per 500 sq. ft. office, research, and library area; plus 1 space per 250 sq. ft. assembly areas and classrooms",
+      "page": 184
+    },
+    {
+      "category": "Public, Institutional, and Civic Uses",
+      "group": "Educational Facilities",
+      "use": "School, public or private",
+      "requirement": "Elementary or middle school: 1 space per 20 students design capacity\nHigh school: 1 space per 8 students design capacity",
+      "page": 185
+    },
+    {
+      "category": "Public, Institutional, and Civic Uses",
+      "group": "Educational Facilities",
+      "use": "School, vocational or trade",
+      "requirement": "1 space per 500 sq. ft. GFA",
+      "perThousandSqFt": 2.0,
+      "page": 185
+    },
+    {
+      "category": "Public, Institutional, and Civic Uses",
+      "group": "Healthcare Facilities",
+      "use": "Hospital",
+      "requirement": "1 space per 3 patient beds design capacity",
+      "page": 185
+    },
+    {
+      "category": "Public, Institutional, and Civic Uses",
+      "group": "Healthcare Facilities",
+      "use": "Medical clinic",
+      "requirement": "1 space per 300 sq. ft. GFA",
+      "perThousandSqFt": 3.3,
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Agricultural and Animal Uses",
+      "use": "Kennel, commercial",
+      "requirement": "1 space per 1,000 sq. ft. GFA",
+      "perThousandSqFt": 1.0,
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Agricultural and Animal Uses",
+      "use": "Plant nursery or greenhouse",
+      "requirement": "1 space per 500 sq. ft. GFA",
+      "perThousandSqFt": 2.0,
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Agricultural and Animal Uses",
+      "use": "Urban agriculture, noncommercial",
+      "requirement": "No requirement",
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Agricultural and Animal Uses",
+      "use": "Veterinary hospital or clinic",
+      "requirement": "1 space per 500 sq. ft. GFA",
+      "perThousandSqFt": 2.0,
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Recreation and Entertainment",
+      "use": "Recreation facility, indoor",
+      "requirement": "Bowling or similar use: 1.5 spaces per lane\nTheaters, auditoriums, gymnasiums, fieldhouse, or similar use: 1 space per 4 seats\nHealth club, fitness facility, or similar use: 1 space per 500 sq. ft. GFA\nOther uses: Director Determination",
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Recreation and Entertainment",
+      "use": "Recreation facility, outdoor",
+      "requirement": "Theaters, auditoriums, gymnasiums, stadiums, sports fields, or similar use: 1 space per 4 seats\nOther uses: Director Determination",
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Recreation and Entertainment",
+      "use": "Sexually oriented business",
+      "requirement": "1 space per 350 sq. ft. GFA",
+      "perThousandSqFt": 2.9,
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Food and Beverage",
+      "use": "Beer and Wine sales, off-premise consumption",
+      "requirement": "1 space per 350 sq. ft. GFA",
+      "perThousandSqFt": 2.9,
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Food and Beverage",
+      "use": "Brewpub, distillery, or winery",
+      "requirement": "1 space per 400 sq. ft. GFA (outdoor tasting/seating area included)",
+      "perThousandSqFt": 2.5,
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Food and Beverage",
+      "use": "Catering establishment",
+      "requirement": "1 space per 1,000 sq. ft. GFA",
+      "perThousandSqFt": 1.0,
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Food and Beverage",
+      "use": "Hookah bar",
+      "requirement": "1 space per 400 sq. ft. GFA",
+      "perThousandSqFt": 2.5,
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Food and Beverage",
+      "use": "Liquor sales, off-premise consumption",
+      "requirement": "1 space per 400 sq. ft. GFA",
+      "perThousandSqFt": 2.5,
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Food and Beverage",
+      "use": "Microbrewery",
+      "requirement": "1 space per 400 sq. ft. GFA (outdoor tasting/seating area included)",
+      "perThousandSqFt": 2.5,
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Food and Beverage",
+      "use": "Mobile food truck park",
+      "requirement": "1 space per mobile food business",
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Food and Beverage",
+      "use": "Restaurant",
+      "requirement": "1 space per 100 sq. ft. GFA",
+      "perThousandSqFt": 10.0,
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Lodging",
+      "use": "Bed and breakfast",
+      "requirement": "1 space per guestroom",
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Lodging",
+      "use": "Hotel, full service",
+      "requirement": "1 space per guestroom, plus 1 space per 300 sq. ft. of conference, banquet, or meeting space",
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Lodging",
+      "use": "Hotel, limited service",
+      "requirement": "1 space per guestroom, plus 1 space per 300 sq. ft. of conference, banquet, or meeting space",
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Lodging",
+      "use": "Residence hotel",
+      "requirement": "1 space per guestroom, plus 1 space per 300 sq. ft. of conference, banquet, or meeting space",
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Office, Business, Professional, and Personal Services",
+      "use": "Bank or financial institution",
+      "requirement": "1 space per 400 sq. ft. GFA",
+      "perThousandSqFt": 2.5,
+      "page": 185
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Office, Business, Professional, and Personal Services",
+      "use": "Credit access business",
+      "requirement": "1 space per 400 sq. ft. GFA",
+      "perThousandSqFt": 2.5,
+      "page": 186
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Office, Business, Professional, and Personal Services",
+      "use": "Laundromat, self-service",
+      "requirement": "1 space per 400 sq. ft. GFA",
+      "perThousandSqFt": 2.5,
+      "page": 186
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Office, Business, Professional, and Personal Services",
+      "use": "Office",
+      "requirement": "1 space per 400 sq. ft. GFA",
+      "perThousandSqFt": 2.5,
+      "page": 186
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Office, Business, Professional, and Personal Services",
+      "use": "Personal services",
+      "requirement": "1 space per 400 sq. ft. GFA",
+      "perThousandSqFt": 2.5,
+      "page": 186
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Retail Sales",
+      "use": "Building supply store",
+      "requirement": "1 per 400 sq. ft. GFA",
+      "perThousandSqFt": 2.5,
+      "page": 186
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Retail Sales",
+      "use": "Pawn shop",
+      "requirement": "1 per 400 sq. ft. GFA",
+      "perThousandSqFt": 2.5,
+      "page": 186
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Retail Sales",
+      "use": "Retail sales, less than 15,000 sq. ft. GFA",
+      "requirement": "1 per 400 sq. ft. GFA",
+      "perThousandSqFt": 2.5,
+      "page": 186
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Retail Sales",
+      "use": "Retail sales, 15,000 to 50,000 sq. ft. GFA",
+      "requirement": "1 per 400 sq. ft. GFA",
+      "perThousandSqFt": 2.5,
+      "page": 186
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Retail Sales",
+      "use": "Retail sales, more than 50,000 sq. ft. GFA",
+      "requirement": "1 per 400 sq. ft. GFA",
+      "perThousandSqFt": 2.5,
+      "page": 186
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Transportation, Vehicles, and Equipment",
+      "use": "Equipment sales or rental",
+      "requirement": "Indoor: 1 space per 500 sq. ft. GFA\nOutdoor: 1 space per 1,000 sq. ft.",
+      "page": 186
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Transportation, Vehicles, and Equipment",
+      "use": "Fleet services",
+      "requirement": "1 space per 1,000 sq. ft. GFA, plus 1 space per commercial fleet vehicle",
+      "page": 186
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Transportation, Vehicles, and Equipment",
+      "use": "Parking facility, private",
+      "requirement": "No Requirement",
+      "page": 186
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Transportation, Vehicles, and Equipment",
+      "use": "Parking facility, public",
+      "requirement": "No Requirement",
+      "page": 186
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Transportation, Vehicles, and Equipment",
+      "use": "Transit terminal or station",
+      "requirement": "No Requirement",
+      "page": 186
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Transportation, Vehicles, and Equipment",
+      "use": "Vehicle fuel station",
+      "requirement": "1 space per 400 sq. ft. GFA",
+      "perThousandSqFt": 2.5,
+      "page": 186
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Transportation, Vehicles, and Equipment",
+      "use": "Vehicle repair, major",
+      "requirement": "1 space per 400 sq. ft. of indoor office area, plus 1 space per service bay",
+      "page": 186
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Transportation, Vehicles, and Equipment",
+      "use": "Vehicle repair, minor",
+      "requirement": "1 space per 400 sq. ft. of indoor sales/office area, plus 1 space per service bay",
+      "page": 186
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Transportation, Vehicles, and Equipment",
+      "use": "Vehicle sales or leasing",
+      "requirement": "1 space per 400 sq. ft. of indoor sales/leasing/office area, plus 1 space per service bay",
+      "page": 186
+    },
+    {
+      "category": "Commercial Uses",
+      "group": "Transportation, Vehicles, and Equipment",
+      "use": "Vehicle wash",
+      "requirement": "1 space per 400 sq. ft. of indoor sales/office area",
+      "perThousandSqFt": 2.5,
+      "page": 186
+    },
+    {
+      "category": "Industrial Uses",
+      "group": "Aviation",
+      "use": "Airport, public-owned",
+      "requirement": "Director Determination",
+      "page": 186
+    },
+    {
+      "category": "Industrial Uses",
+      "group": "Manufacturing and Processing",
+      "use": "Commercial laundry facility",
+      "requirement": "1 space per 1,000 sq. ft. GFA",
+      "perThousandSqFt": 1.0,
+      "page": 186
+    },
+    {
+      "category": "Industrial Uses",
+      "group": "Manufacturing and Processing",
+      "use": "Data center",
+      "requirement": "1 space per 1,000 sq. ft. GFA",
+      "perThousandSqFt": 1.0,
+      "page": 186
+    },
+    {
+      "category": "Industrial Uses",
+      "group": "Manufacturing and Processing",
+      "use": "Food production or processing",
+      "requirement": "1 space per 1,000 sq. ft. production area; plus 1 space per 300 sq. ft. indoor seating/tasting area; plus 500 sq. ft. outdoor seating/tasting area",
+      "page": 186
+    },
+    {
+      "category": "Industrial Uses",
+      "group": "Manufacturing and Processing",
+      "use": "Manufacturing, artisan",
+      "requirement": "1 space per 500 sq. ft. GFA",
+      "perThousandSqFt": 2.0,
+      "page": 186
+    },
+    {
+      "category": "Industrial Uses",
+      "group": "Manufacturing and Processing",
+      "use": "Manufacturing, low-impact",
+      "requirement": "1 space per 1,000 sq. ft. GFA",
+      "perThousandSqFt": 1.0,
+      "page": 186
+    },
+    {
+      "category": "Industrial Uses",
+      "group": "Manufacturing and Processing",
+      "use": "Resource or mineral extraction",
+      "requirement": "Director Determination",
+      "page": 186
+    },
+    {
+      "category": "Industrial Uses",
+      "group": "Storage and Warehousing",
+      "use": "Contractor’s office",
+      "requirement": "1 space per 500 sq. ft. office area",
+      "perThousandSqFt": 2.0,
+      "page": 186
+    },
+    {
+      "category": "Industrial Uses",
+      "group": "Storage and Warehousing",
+      "use": "Storage, self-service",
+      "requirement": "1 space per 500 sq. ft. office area, plus 1 space per 30 storage units",
+      "page": 186
+    },
+    {
+      "category": "Industrial Uses",
+      "group": "Storage and Warehousing",
+      "use": "Storage, outdoor",
+      "requirement": "1 space per 500 sq. ft. office area",
+      "perThousandSqFt": 2.0,
+      "page": 186
+    },
+    {
+      "category": "Industrial Uses",
+      "group": "Storage and Warehousing",
+      "use": "Warehouse or wholesale facility",
+      "requirement": "1 space per 1,000 sq. ft. GFA",
+      "perThousandSqFt": 1.0,
+      "page": 186
+    },
+    {
+      "category": "Utilities and Communication Uses",
+      "group": null,
+      "use": "Public utility, major",
+      "requirement": "No Requirement",
+      "page": 187
+    },
+    {
+      "category": "Utilities and Communication Uses",
+      "group": null,
+      "use": "Public utility, minor",
+      "requirement": "No Requirement",
+      "page": 187
+    },
+    {
+      "category": "Utilities and Communication Uses",
+      "group": null,
+      "use": "Satellite earth station",
+      "requirement": "No Requirement",
+      "page": 187
+    },
+    {
+      "category": "Utilities and Communication Uses",
+      "group": null,
+      "use": "Solar energy system",
+      "requirement": "No Requirement",
+      "page": 187
+    },
+    {
+      "category": "Utilities and Communication Uses",
+      "group": null,
+      "use": "Wind energy system, more than 100 kW",
+      "requirement": "No Requirement",
+      "page": 187
+    },
+    {
+      "category": "Utilities and Communication Uses",
+      "group": null,
+      "use": "Wind energy system, less than 100 kW",
+      "requirement": "No Requirement",
+      "page": 187
+    },
+    {
+      "category": "Utilities and Communication Uses",
+      "group": null,
+      "use": "Wireless communication facility",
+      "requirement": "No Requirement",
+      "page": 187
+    },
+    {
+      "category": "Accessory Uses",
+      "group": null,
+      "use": "Alcohol sales, on-premise consumption",
+      "requirement": "Based on primary use",
+      "page": 187
+    },
+    {
+      "category": "Accessory Uses",
+      "group": null,
+      "use": "Caretaker’s quarters",
+      "requirement": "1 space",
+      "page": 187
+    },
+    {
+      "category": "Accessory Uses",
+      "group": null,
+      "use": "Drive-through",
+      "requirement": "Based on primary use",
+      "page": 187
+    },
+    {
+      "category": "Accessory Uses",
+      "group": null,
+      "use": "Donation box",
+      "requirement": "No Requirement",
+      "page": 187
+    },
+    {
+      "category": "Accessory Uses",
+      "group": null,
+      "use": "Dwelling, accessory (ADU)",
+      "requirement": "1 space",
+      "page": 187
+    },
+    {
+      "category": "Accessory Uses",
+      "group": null,
+      "use": "Event space",
+      "requirement": "1 space per 1,000 sq. ft. GFA",
+      "perThousandSqFt": 1.0,
+      "page": 187
+    },
+    {
+      "category": "Accessory Uses",
+      "group": null,
+      "use": "Home occupation",
+      "requirement": "1 space per non-resident employee in addition to requirements for dwelling",
+      "page": 187
+    },
+    {
+      "category": "Accessory Uses",
+      "group": null,
+      "use": "Valet parking service",
+      "requirement": "Based on primary use",
+      "page": 187
+    },
+    {
+      "category": "Temporary Uses",
+      "group": null,
+      "use": "Construction support activities",
+      "requirement": "For all uses: As determined by Temporary Use Permit",
+      "page": 187
+    },
+    {
+      "category": "Temporary Uses",
+      "group": null,
+      "use": "Mobile food truck",
+      "requirement": "For all uses: As determined by Temporary Use Permit",
+      "page": 187
+    },
+    {
+      "category": "Temporary Uses",
+      "group": null,
+      "use": "Outdoor retail and display",
+      "requirement": "For all uses: As determined by Temporary Use Permit",
+      "page": 187
+    },
+    {
+      "category": "Temporary Uses",
+      "group": null,
+      "use": "Portable storage structure",
+      "requirement": "For all uses: As determined by Temporary Use Permit",
+      "page": 187
+    },
+    {
+      "category": "Temporary Uses",
+      "group": null,
+      "use": "Real estate sales or model home",
+      "requirement": "For all uses: As determined by Temporary Use Permit",
+      "page": 187
+    },
+    {
+      "category": "Temporary Uses",
+      "group": null,
+      "use": "Seasonal sales",
+      "requirement": "For all uses: As determined by Temporary Use Permit",
+      "page": 187
+    },
+    {
+      "category": "Temporary Uses",
+      "group": null,
+      "use": "Special event",
+      "requirement": "For all uses: As determined by Temporary Use Permit",
+      "page": 187
+    }
+  ],
+  "derivedFields": {
+    "perThousandSqFt": "Added here, not in the UDC. Spaces per 1,000 sq. ft., rounded to one decimal, only where the requirement is a single square-foot ratio. The area it counts (GFA, office area and so on) is the one named in the requirement."
+  }
+}

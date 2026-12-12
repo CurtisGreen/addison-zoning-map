@@ -31,6 +31,28 @@
     }
   ],
   "dimensions": {},
+  "changesFromBase": {
+    "rows": [
+      {
+        "item": "Restaurant with the sale of alcoholic beverages for on-premises consumption",
+        "permission": {
+          "before": "A",
+          "after": "S"
+        },
+        "ordinance": "021-034",
+        "page": 1
+      },
+      {
+        "item": "Outside storage of wood and other smoker accessory materials",
+        "permission": {
+          "before": "none",
+          "after": "P"
+        },
+        "ordinance": "021-034",
+        "page": 2
+      }
+    ]
+  },
   "parking": [
     {
       "use": "All uses",

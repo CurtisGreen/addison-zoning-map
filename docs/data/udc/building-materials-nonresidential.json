@@ -1,0 +1,341 @@
+{
+  "source": "udc",
+  "section": "5.7.4.F",
+  "table": "Table 5.7-3",
+  "title": "Allowed and Prohibited Building Materials (Mixed-Use & Nonresidential)",
+  "pages": [227, 228],
+  "appliesTo": "Mixed-use and nonresidential buildings",
+  "legend": {
+    "✓": "Façades not visible from public street",
+    "◊": "Façades visible from public street",
+    "blank": "prohibited [1]"
+  },
+  "rules": [
+    {
+      "label": "5.7.4.F.1",
+      "page": 227,
+      "text": "The exterior cladding of all mixed-use and nonresidential buildings (including garages and accessory buildings) shall be composed of not more than three materials, excluding glass and roofing materials."
+    },
+    {
+      "label": "5.7.4.F.2",
+      "page": 227,
+      "text": "Exterior cladding materials shall be applied across the façade using a consistent visual design, and not an inconsistent or fragmented application of materials."
+    },
+    {
+      "label": "5.7.4.F.3",
+      "page": 227,
+      "text": "Unpainted metal, or metal subject to ordinary rusting shall not be used as a building material. Factory finished metal elements as well as metals that develop an oxidized finish, such as copper, galvanized metal, or weathering steel, may be used as architectural accents."
+    },
+    {
+      "label": "5.7.4.F.4",
+      "page": 227,
+      "text": "Walls attached to buildings shall be developed as architectural extensions of the building, constructed of the same material and in the same style."
+    },
+    {
+      "label": "5.7.4.F.5",
+      "page": 227,
+      "text": "At least 80 percent of the exterior cladding of all mixed-use and nonresidential buildings (including garages and accessory buildings) shall be one or more the following allowed materials:"
+    }
+  ],
+  "columns": [
+    "Residential Districts",
+    "M-1",
+    "M-2",
+    "M-3",
+    "M-4",
+    "CL, CG",
+    "LI",
+    "AA"
+  ],
+  "rows": [
+    {
+      "material": "Architecturally finished concrete block",
+      "cells": {
+        "Residential Districts": "◊ ✓",
+        "M-1": "✓",
+        "M-2": "✓",
+        "M-3": "✓",
+        "M-4": "✓",
+        "CL, CG": "✓",
+        "LI": "✓",
+        "AA": "◊ ✓"
+      }
+    },
+    {
+      "material": "Brick",
+      "cells": {
+        "Residential Districts": "◊ ✓",
+        "M-1": "◊ ✓",
+        "M-2": "◊ ✓",
+        "M-3": "✓",
+        "M-4": "◊ ✓",
+        "CL, CG": "◊ ✓",
+        "LI": "◊ ✓",
+        "AA": "◊ ✓"
+      }
+    },
+    {
+      "material": "Brick veneer",
+      "cells": {
+        "Residential Districts": "◊ ✓",
+        "M-1": "◊ ✓",
+        "M-2": "◊ ✓",
+        "M-3": "✓",
+        "M-4": "◊ ✓",
+        "CL, CG": "◊ ✓",
+        "LI": "◊ ✓",
+        "AA": "◊ ✓"
+      }
+    },
+    {
+      "material": "Class PB Exterior Insulating and Finishing Systems (EIFS)",
+      "cells": {
+        "Residential Districts": "",
+        "M-1": "",
+        "M-2": "✓",
+        "M-3": "✓",
+        "M-4": "✓",
+        "CL, CG": "✓",
+        "LI": "✓",
+        "AA": "◊ ✓"
+      }
+    },
+    {
+      "material": "Comparable materials as approved by the Director",
+      "cells": {
+        "Residential Districts": "◊ ✓",
+        "M-1": "◊ ✓",
+        "M-2": "◊ ✓",
+        "M-3": "◊ ✓",
+        "M-4": "◊ ✓",
+        "CL, CG": "◊ ✓",
+        "LI": "◊ ✓",
+        "AA": "◊ ✓"
+      }
+    },
+    {
+      "material": "Concrete masonry units",
+      "cells": {
+        "Residential Districts": "✓",
+        "M-1": "✓",
+        "M-2": "✓",
+        "M-3": "✓",
+        "M-4": "✓",
+        "CL, CG": "✓",
+        "LI": "✓",
+        "AA": "✓"
+      }
+    },
+    {
+      "material": "Concrete tilt-wall",
+      "cells": {
+        "Residential Districts": "",
+        "M-1": "",
+        "M-2": "",
+        "M-3": "",
+        "M-4": "",
+        "CL, CG": "✓",
+        "LI": "✓",
+        "AA": "✓"
+      }
+    },
+    {
+      "material": "Corrugated metal",
+      "cells": {
+        "Residential Districts": "",
+        "M-1": "",
+        "M-2": "",
+        "M-3": "",
+        "M-4": "",
+        "CL, CG": "",
+        "LI": "",
+        "AA": ""
+      }
+    },
+    {
+      "material": "Cultured stone",
+      "cells": {
+        "Residential Districts": "◊ ✓",
+        "M-1": "✓",
+        "M-2": "◊ ✓",
+        "M-3": "✓",
+        "M-4": "✓",
+        "CL, CG": "◊ ✓",
+        "LI": "◊ ✓",
+        "AA": "◊ ✓"
+      }
+    },
+    {
+      "material": "Exterior cement plaster",
+      "cells": {
+        "Residential Districts": "✓",
+        "M-1": "✓",
+        "M-2": "✓",
+        "M-3": "✓",
+        "M-4": "✓",
+        "CL, CG": "✓",
+        "LI": "✓",
+        "AA": "✓"
+      }
+    },
+    {
+      "material": "Architectural metals (e.g., stainless steel, galvanized steel)",
+      "cells": {
+        "Residential Districts": "",
+        "M-1": "",
+        "M-2": "◊ ✓ [1]",
+        "M-3": "",
+        "M-4": "",
+        "CL, CG": "",
+        "LI": "",
+        "AA": ""
+      }
+    },
+    {
+      "material": "Glass block",
+      "cells": {
+        "Residential Districts": "",
+        "M-1": "✓",
+        "M-2": "✓",
+        "M-3": "✓",
+        "M-4": "✓",
+        "CL, CG": "✓",
+        "LI": "✓",
+        "AA": "◊ ✓"
+      }
+    },
+    {
+      "material": "Glass tile",
+      "cells": {
+        "Residential Districts": "",
+        "M-1": "✓",
+        "M-2": "✓",
+        "M-3": "✓",
+        "M-4": "✓",
+        "CL, CG": "✓",
+        "LI": "✓",
+        "AA": "◊ ✓"
+      }
+    },
+    {
+      "material": "Plate glass",
+      "cells": {
+        "Residential Districts": "",
+        "M-1": "✓",
+        "M-2": "",
+        "M-3": "",
+        "M-4": "",
+        "CL, CG": "✓",
+        "LI": "✓",
+        "AA": "◊ ✓"
+      }
+    },
+    {
+      "material": "Prefabricated metal",
+      "cells": {
+        "Residential Districts": "",
+        "M-1": "",
+        "M-2": "",
+        "M-3": "",
+        "M-4": "",
+        "CL, CG": "",
+        "LI": "✓",
+        "AA": "✓"
+      }
+    },
+    {
+      "material": "Stone",
+      "cells": {
+        "Residential Districts": "◊ ✓",
+        "M-1": "✓",
+        "M-2": "◊ ✓",
+        "M-3": "✓",
+        "M-4": "✓",
+        "CL, CG": "◊ ✓",
+        "LI": "◊ ✓",
+        "AA": "◊ ✓"
+      }
+    },
+    {
+      "material": "Stone veneer",
+      "cells": {
+        "Residential Districts": "◊ ✓",
+        "M-1": "✓",
+        "M-2": "◊ ✓",
+        "M-3": "✓",
+        "M-4": "✓",
+        "CL, CG": "◊ ✓",
+        "LI": "◊ ✓",
+        "AA": "◊ ✓"
+      }
+    },
+    {
+      "material": "Stucco",
+      "cells": {
+        "Residential Districts": "",
+        "M-1": "",
+        "M-2": "✓",
+        "M-3": "✓",
+        "M-4": "✓",
+        "CL, CG": "✓",
+        "LI": "✓",
+        "AA": "✓"
+      }
+    },
+    {
+      "material": "Unfinished concrete block",
+      "cells": {
+        "Residential Districts": "",
+        "M-1": "",
+        "M-2": "",
+        "M-3": "",
+        "M-4": "",
+        "CL, CG": "",
+        "LI": "",
+        "AA": "✓"
+      }
+    },
+    {
+      "material": "Wood or composite siding",
+      "cells": {
+        "Residential Districts": "",
+        "M-1": "",
+        "M-2": "",
+        "M-3": "",
+        "M-4": "",
+        "CL, CG": "",
+        "LI": "",
+        "AA": ""
+      }
+    },
+    {
+      "material": "Wood roof shingles",
+      "cells": {
+        "Residential Districts": "",
+        "M-1": "",
+        "M-2": "",
+        "M-3": "",
+        "M-4": "",
+        "CL, CG": "",
+        "LI": "",
+        "AA": ""
+      }
+    },
+    {
+      "material": "Other materials allowed by Building Code",
+      "cells": {
+        "Residential Districts": "◊ ✓",
+        "M-1": "◊ ✓",
+        "M-2": "◊ ✓",
+        "M-3": "◊ ✓",
+        "M-4": "◊ ✓",
+        "CL, CG": "◊ ✓",
+        "LI": "◊ ✓",
+        "AA": "◊ ✓"
+      }
+    }
+  ],
+  "notes": [
+    "[1] Any project requesting the use of a prohibited material shall submit an application for an appeal to the Board of Appeals."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source": "udc",
+  "section": "5.5.8.A",
+  "table": "Table 5.5-3",
+  "title": "Minimum Loading Requirements",
+  "pages": [194],
+  "unit": "feet",
+  "rules": [
+    {
+      "label": "5.5.8.A.1",
+      "page": 194,
+      "text": "The Director may approve a variation from the required loading berth requirements if warranted by the building use."
+    },
+    {
+      "label": "5.5.8.A.2",
+      "page": 194,
+      "text": "The number and size of loading berths shall be provided pursuant to the table below:"
+    }
+  ],
+  "rows": [
+    {
+      "useCategory": "Office, Lodging, Personal Services, and Retail",
+      "berths": "1 per 50,000 sq ft of gross floor area, up to a maximum requirement of 3",
+      "length": 25,
+      "width": 10,
+      "height": 14
+    },
+    {
+      "useCategory": "Other Nonresidential Uses",
+      "berths": "1 per 50,000 sq ft of gross floor area, up to a maximum requirement of 2",
+      "length": 25,
+      "width": 10,
+      "height": 14
+    }
+  ]
+}

@@ -41,21 +41,46 @@
       "ordinance": "016-028",
       "page": 6,
       "quote": "12 stories, upon approval from the Federal Aviation Administration (FAA)"
-    },
-    "masonryAllWallsMin": {
-      "value": 80,
-      "note": "Only masonry counts: brick, stone, cultured stone, stucco, glass and split face concrete block. The UDC's 80% rule counts a wider list of materials",
-      "ordinance": "016-028",
-      "page": 7,
-      "quote": "At least 80 percent of the exterior walls of all structures shall be of masonry"
     }
+  },
+  "changesFromBase": {
+    "rows": [
+      {
+        "item": "Restaurant",
+        "permission": {
+          "before": "P",
+          "after": "S"
+        },
+        "ordinance": "016-028",
+        "page": 5
+      },
+      {
+        "item": "Alcohol sales, on-premise consumption",
+        "permission": {
+          "before": "A",
+          "after": "S"
+        },
+        "ordinance": "016-028",
+        "page": 5
+      },
+      {
+        "item": "Height, max",
+        "change": {
+          "before": "None",
+          "after": "12 stories"
+        },
+        "ordinance": "016-028",
+        "page": 6
+      }
+    ]
   },
   "otherRequirements": [
     {
       "heading": "Minimum building height",
       "items": [
-        "Buildings must be at least 5 stories.",
-        "Amenity buildings must be at least 3 stories."
+        "3 stories for amenity buildings.",
+        "No minimum for parking structures.",
+        "5 stories for other buildings."
       ]
     },
     {
@@ -69,9 +94,9 @@
     {
       "heading": "Exterior appearance",
       "items": [
+        "80% masonry requirement allows for UDC materials except EIFS, concrete tilt-wall, and glass tile.",
         "No more than 15% of each wall that fronts or is visible from a public street may use accent materials such as metal paneling, tile or fiber cement siding.",
         "No more than 40% of the cladding on walls not visible from public areas may use accent materials.",
-        "Aluminum siding or cladding is prohibited as primary cladding.",
         "Composite shingles with less than a 50-year life are prohibited as primary roofing."
       ]
     },

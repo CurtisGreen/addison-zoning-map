@@ -1,0 +1,245 @@
+{
+  "source": "udc",
+  "section": "5.7.3.B.7",
+  "table": "Table 5.7-2",
+  "title": "Allowed and Prohibited Building Materials (5 or More Units)",
+  "pages": [225],
+  "appliesTo": "Multifamily Dwellings",
+  "legend": {
+    "✓": "Façades not visible from public street",
+    "◊": "Façades visible from public street",
+    "blank": "prohibited [1]"
+  },
+  "rules": [
+    {
+      "label": "5.7.3.B.7.a",
+      "page": 225,
+      "text": "The exterior cladding of all multifamily dwellings (including garages and accessory buildings) shall be composed of not more than three materials, excluding glass and roofing materials."
+    },
+    {
+      "label": "5.7.3.B.7.b",
+      "page": 225,
+      "text": "Exterior cladding materials shall be applied across the façade using a consistent visual design, and not an inconsistent or fragmented application of materials."
+    },
+    {
+      "label": "5.7.3.B.7.c",
+      "page": 225,
+      "text": "At least 80 percent of the exterior cladding of all multifamily dwellings (including garages and accessory buildings) shall be one or more the following allowed materials:"
+    }
+  ],
+  "columns": ["R-3", "A", "M-1", "M-2", "M-3", "M-4"],
+  "rows": [
+    {
+      "material": "Architecturally finished concrete block",
+      "cells": {
+        "R-3": "✓",
+        "A": "✓",
+        "M-1": "✓",
+        "M-2": "✓",
+        "M-3": "✓",
+        "M-4": "✓"
+      }
+    },
+    {
+      "material": "Brick",
+      "cells": {
+        "R-3": "◊ ✓",
+        "A": "◊ ✓",
+        "M-1": "◊ ✓",
+        "M-2": "◊ ✓",
+        "M-3": "◊ ✓",
+        "M-4": "◊ ✓"
+      }
+    },
+    {
+      "material": "Brick veneer",
+      "cells": {
+        "R-3": "◊ ✓",
+        "A": "◊ ✓",
+        "M-1": "◊ ✓",
+        "M-2": "◊ ✓",
+        "M-3": "◊ ✓",
+        "M-4": "◊ ✓"
+      }
+    },
+    {
+      "material": "Class PB Exterior Insulating and Finishing Systems (EIFS)",
+      "cells": {
+        "R-3": "",
+        "A": "",
+        "M-1": "",
+        "M-2": "✓",
+        "M-3": "✓",
+        "M-4": "✓"
+      }
+    },
+    {
+      "material": "Comparable materials as approved by the Director",
+      "cells": {
+        "R-3": "◊ ✓",
+        "A": "◊ ✓",
+        "M-1": "◊ ✓",
+        "M-2": "◊ ✓",
+        "M-3": "◊ ✓",
+        "M-4": "◊ ✓"
+      }
+    },
+    {
+      "material": "Concrete masonry units",
+      "cells": {
+        "R-3": "",
+        "A": "",
+        "M-1": "✓",
+        "M-2": "✓",
+        "M-3": "✓",
+        "M-4": "✓"
+      }
+    },
+    {
+      "material": "Cultured stone",
+      "cells": {
+        "R-3": "◊ ✓",
+        "A": "◊ ✓",
+        "M-1": "✓",
+        "M-2": "◊ ✓",
+        "M-3": "◊ ✓",
+        "M-4": "✓"
+      }
+    },
+    {
+      "material": "Exterior cement plaster",
+      "cells": {
+        "R-3": "",
+        "A": "",
+        "M-1": "",
+        "M-2": "",
+        "M-3": "",
+        "M-4": ""
+      }
+    },
+    {
+      "material": "Galvanized steel or other bright metal",
+      "cells": {
+        "R-3": "",
+        "A": "",
+        "M-1": "",
+        "M-2": "",
+        "M-3": "",
+        "M-4": ""
+      }
+    },
+    {
+      "material": "Glass block",
+      "cells": {
+        "R-3": "",
+        "A": "",
+        "M-1": "",
+        "M-2": "✓",
+        "M-3": "✓",
+        "M-4": "✓"
+      }
+    },
+    {
+      "material": "Glass tile",
+      "cells": {
+        "R-3": "",
+        "A": "",
+        "M-1": "",
+        "M-2": "✓",
+        "M-3": "✓",
+        "M-4": "✓"
+      }
+    },
+    {
+      "material": "Plate glass",
+      "cells": {
+        "R-3": "",
+        "A": "",
+        "M-1": "",
+        "M-2": "",
+        "M-3": "",
+        "M-4": ""
+      }
+    },
+    {
+      "material": "Stone",
+      "cells": {
+        "R-3": "◊ ✓",
+        "A": "◊ ✓",
+        "M-1": "✓",
+        "M-2": "◊ ✓",
+        "M-3": "◊ ✓",
+        "M-4": "✓"
+      }
+    },
+    {
+      "material": "Stone veneer",
+      "cells": {
+        "R-3": "◊ ✓",
+        "A": "◊ ✓",
+        "M-1": "✓",
+        "M-2": "◊ ✓",
+        "M-3": "◊ ✓",
+        "M-4": "✓"
+      }
+    },
+    {
+      "material": "Stucco",
+      "cells": {
+        "R-3": "",
+        "A": "",
+        "M-1": "",
+        "M-2": "✓",
+        "M-3": "✓",
+        "M-4": "✓"
+      }
+    },
+    {
+      "material": "Unfinished concrete block",
+      "cells": {
+        "R-3": "",
+        "A": "",
+        "M-1": "",
+        "M-2": "",
+        "M-3": "",
+        "M-4": ""
+      }
+    },
+    {
+      "material": "Wood or composite siding",
+      "cells": {
+        "R-3": "",
+        "A": "",
+        "M-1": "",
+        "M-2": "",
+        "M-3": "",
+        "M-4": ""
+      }
+    },
+    {
+      "material": "Wood roof shingles",
+      "cells": {
+        "R-3": "",
+        "A": "",
+        "M-1": "",
+        "M-2": "",
+        "M-3": "",
+        "M-4": ""
+      }
+    },
+    {
+      "material": "Other materials allowed by Building Code",
+      "cells": {
+        "R-3": "◊ ✓",
+        "A": "◊ ✓",
+        "M-1": "◊ ✓",
+        "M-2": "◊ ✓",
+        "M-3": "◊ ✓",
+        "M-4": "◊ ✓"
+      }
+    }
+  ],
+  "notes": [
+    "[1] Any project requesting the use of a prohibited material shall submit an application for an appeal to the Board of Appeals."
+  ]
+}

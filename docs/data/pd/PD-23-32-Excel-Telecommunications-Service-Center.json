@@ -16,6 +16,19 @@
     }
   ],
   "dimensions": {},
+  "changesFromBase": {
+    "rows": [
+      {
+        "item": "Light assembly",
+        "permission": {
+          "before": "S",
+          "after": "P"
+        },
+        "ordinance": "023-53",
+        "page": 6
+      }
+    ]
+  },
   "parking": [
     {
       "use": "All uses",

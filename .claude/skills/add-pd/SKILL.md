@@ -108,6 +108,7 @@ Rules:
   - Several ordinance items that fit one UDC use: one entry with the clearest quote; put the rest in their own `text` entries only if they add meaning.
 - **`family`** (optional): `residential`, `mixed`, `commercial`, `industrial`, `airport`, or `planned`. Sets the PD's map color when the PD has no base district. Copy it to the PD's entry in `zones.json`.
 - **`mustFollowPlan: true`** (optional) when the ordinance requires the development to be built as shown on its development plan, so a use the PD would allow by right is really only allowed as the plan shows it. It implies `pdUsesOnly`: the page and popup show only the uses the PD itself lists (the ones its plan shows), as a check mark with an asterisk (code `P*`, explained by the line `*Must follow development plan exactly`), and not the base district's uses. List only uses the plan shows. D keeps its meaning: a use that needs a change to the plan. `build_popups.py` writes `P*` into the popup. Set it only when the user says the PD must follow its plan; the plan wording ("improved in accordance with the development plans") appears in almost every PD, so it does not decide this by itself. A popup already in `zones.json` is not rewritten: after setting the flag on a PD that has one, edit its `popup` by hand (`residentialCode` and each `P` to `P*`).
+- **`changesFromBase`** (optional): the rows of the "Changes from base" table, shown as written. Step 5 fills it in; after that it is yours to edit. Leave it out when the PD changes nothing from its base. `rows` holds `{item, permission: {before, after}, ordinance, page}` for a use (codes `P`, `S`, `D`, `A`, `T`, `none`; no `before` when the PD has no base) or `{item, change: {before, after}, ordinance, page}` for text such as `"35 ft"` → `"2 stories"`. `splitTables` holds `{columns, rows: [{item, changes: [{before, after}, one per column], ordinance, page}]}` for dimensions split by area.
 - **`customTitle`** (optional string): replaces the "Changes from base" heading completely (for example `"Changes from base (Tract 1 only)"`). Use it when every change in the table is limited to part of the PD; do not repeat the area in each use's `text`.
 - **`pdUsesOnly: true`** when the ordinance lists every use the PD allows and excludes all others, even if it also builds on a base district for dimensions and other standards. The page then shows only the PD's own uses and not the base district's. List every allowed use. Leave it out when the PD allows the base district's uses plus changes.
 - **`parking`**: the PD's own parking ratios, one row per use: `{use, requirement, rates, ordinance, page, quote}`. `requirement` is the display text. Floor-area ratios are always written "X per 1,000 sq ft ...", with X rounded to one decimal (1 per 300 sq ft -> "3.3 per 1,000 sq ft"); the rest of the wording follows the ordinance (`"5 per 1,000 sq ft floor area"`, `"3.3 per 1,000 sq ft GFA"`). Ratios on other units keep the ordinance's form (`"1 per 4 seats"`, `"1 per room"`). `rates` is the exact ratio as numbers, `[{spaces: 1, per: 250, unit: "sq ft GFA"}]`, with a unit that starts "sq ft" for floor areas; `pd.py check` verifies X against `rates`; add `maxPerUnit` or `basis` (for example `"parking demand study"`) when the ordinance says so. Shown as a Parking table.
@@ -136,9 +137,19 @@ Rules:
 | BL        | M-2   |     | UC          | M-4                      |
 | PD-TH     | PD-TH |     | P (parking) | varies: say so in a note |
 
+UDC lookups (does a PD item repeat a UDC rule, what does the base district allow) start in `docs/data/udc/`, not the PDF. If the table or section is missing, read it from the PDF and add it there as `CLAUDE.md` describes, then continue.
+
 Before writing the file, list every `note`, `partNotes` entry, `sectionNotes` entry and `otherRequirements` item, and next to each write one line saying what a reader would get wrong without it. Delete every one you cannot fill in.
 
 ## 5. Check
+
+First add the "Changes from base" table, which the site shows as written (it never computes it):
+
+```bash
+python scripts/changes_from_base.py --write "PD 461"
+```
+
+It builds `changesFromBase` from the PD's `uses` and `dimensions`, adds it to the PD's file, and leaves a file that already has one alone. Read the result: each row says what changed, its before and after, and the ordinance page. Edit it by hand where the wording needs it, since later runs never overwrite it. When you change `uses` or `dimensions` afterwards, delete the field and run the command again, or edit the table by hand.
 
 ```bash
 python scripts/pd.py check "PD 461"

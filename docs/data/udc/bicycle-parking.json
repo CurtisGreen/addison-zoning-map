@@ -1,0 +1,53 @@
+{
+  "source": "udc",
+  "section": "5.5.10.C",
+  "table": "Table 5.5-5",
+  "title": "Minimum Bicycle Parking Requirements",
+  "pages": [195, 196],
+  "rules": [
+    {
+      "label": "5.5.10.B",
+      "page": 195,
+      "text": "The following standards shall apply to all principal uses except for single-family attached, single-family detached, duplex, triplex, fourplex, cottage development, and manufactured home development residential uses."
+    },
+    {
+      "label": "5.5.10.C.1",
+      "page": 196,
+      "text": "Development subject to this section shall provide a minimum of six short- or long-term bicycle parking spaces or the number of bicycle parking spaces required in the table below, whichever is more. Short-term bicycle parking spaces are those that are typically used for 2 hours or less."
+    }
+  ],
+  "columns": ["All Other Zoning Districts", "Mixed-Use Zoning Districts"],
+  "rows": [
+    {
+      "use": "Residential uses",
+      "cells": {
+        "All Other Zoning Districts": "10%",
+        "Mixed-Use Zoning Districts": "20%"
+      }
+    },
+    {
+      "use": "Public, Institutional, and Civic Uses",
+      "cells": {
+        "All Other Zoning Districts": "5%",
+        "Mixed-Use Zoning Districts": "15%"
+      }
+    },
+    {
+      "use": "Commercial Uses",
+      "cells": {
+        "All Other Zoning Districts": "5%",
+        "Mixed-Use Zoning Districts": "10%"
+      }
+    },
+    {
+      "use": "Industrial Uses",
+      "cells": {
+        "All Other Zoning Districts": "2%",
+        "Mixed-Use Zoning Districts": "5%"
+      }
+    }
+  ],
+  "notes": [
+    "Percentages are based on the total number of vehicle parking spaces required on-site or in a permitted off-site location to serve the principal use(s)."
+  ]
+}

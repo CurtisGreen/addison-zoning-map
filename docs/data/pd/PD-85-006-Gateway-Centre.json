@@ -124,6 +124,100 @@
       "quote": "Beauty and Medical Spa Services"
     }
   ],
+  "changesFromBase": {
+    "rows": [
+      {
+        "item": "Medical clinic",
+        "permission": {
+          "before": "P",
+          "after": "none"
+        },
+        "ordinance": "O26-044",
+        "page": 6
+      },
+      {
+        "item": "School, vocational or trade",
+        "permission": {
+          "before": "none",
+          "after": "P"
+        },
+        "ordinance": "O26-044",
+        "page": 6
+      },
+      {
+        "item": "Contractor’s office",
+        "permission": {
+          "before": "none",
+          "after": "P"
+        },
+        "ordinance": "O26-044",
+        "page": 6
+      },
+      {
+        "item": "Dental, orthodontic, optometric, ophthalmologic and audiology services",
+        "permission": {
+          "before": "none",
+          "after": "P"
+        },
+        "ordinance": "O26-044",
+        "page": 6
+      },
+      {
+        "item": "Therapeutic and rehabilitation services",
+        "permission": {
+          "before": "none",
+          "after": "P"
+        },
+        "ordinance": "O26-044",
+        "page": 6
+      },
+      {
+        "item": "Medical specialty practice",
+        "permission": {
+          "before": "none",
+          "after": "P"
+        },
+        "ordinance": "O26-044",
+        "page": 6
+      },
+      {
+        "item": "Pain and sleep medicine services",
+        "permission": {
+          "before": "none",
+          "after": "P"
+        },
+        "ordinance": "O26-044",
+        "page": 7
+      },
+      {
+        "item": "Behavioral health and nutrition services",
+        "permission": {
+          "before": "none",
+          "after": "P"
+        },
+        "ordinance": "O26-044",
+        "page": 7
+      },
+      {
+        "item": "Diagnostic and occupational health services",
+        "permission": {
+          "before": "none",
+          "after": "P"
+        },
+        "ordinance": "O26-044",
+        "page": 7
+      },
+      {
+        "item": "Beauty and medical spa services",
+        "permission": {
+          "before": "none",
+          "after": "P"
+        },
+        "ordinance": "O26-044",
+        "page": 7
+      }
+    ]
+  },
   "otherRequirements": [
     "Tract 1 is 4801-4849 Keller Springs Road, modified in O26-044. Tract 2 is 4851 Keller Springs Road modified in O26-043.",
     "Medical and wellness services are outpatient only. No hospitals, surgical centers, emergency care, or overnight stays.",

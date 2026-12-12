@@ -1,0 +1,125 @@
+{
+  "source": "udc",
+  "section": "5.7.3.A.2",
+  "table": "Table 5.7-1",
+  "title": "Allowed and Prohibited Building Materials (4 or less Units)",
+  "pages": [221, 222],
+  "appliesTo": "Single-Family, Duplex, Triplex, and Fourplex Dwellings",
+  "legend": {
+    "✓": "allowed",
+    "blank": "prohibited [1]"
+  },
+  "rules": [
+    {
+      "label": "5.7.3.A.2.a",
+      "page": 221,
+      "text": "Exterior cladding (including garages and accessory buildings) shall be composed of not more than two materials, excluding glass and roofing materials. Glass shall be clear or tinted, not reflective."
+    },
+    {
+      "label": "5.7.3.A.2.b",
+      "page": 221,
+      "text": "Exterior cladding materials shall be applied across the façade using a consistent visual design, and not an inconsistent or fragmented application of materials."
+    },
+    {
+      "label": "5.7.3.A.2.c",
+      "page": 221,
+      "text": "At least 80 percent of the exterior cladding of all buildings (including garages and accessory buildings) shall be the following allowed materials:"
+    }
+  ],
+  "columns": ["R-1", "R-2", "R-3", "A"],
+  "rows": [
+    {
+      "material": "Brick",
+      "cells": {
+        "R-1": "✓",
+        "R-2": "✓",
+        "R-3": "✓",
+        "A": "✓"
+      }
+    },
+    {
+      "material": "Brick veneer",
+      "cells": {
+        "R-1": "✓",
+        "R-2": "✓",
+        "R-3": "✓",
+        "A": "✓"
+      }
+    },
+    {
+      "material": "Stone",
+      "cells": {
+        "R-1": "✓",
+        "R-2": "✓",
+        "R-3": "✓",
+        "A": "✓"
+      }
+    },
+    {
+      "material": "Stone veneer",
+      "cells": {
+        "R-1": "✓",
+        "R-2": "✓",
+        "R-3": "✓",
+        "A": "✓"
+      }
+    },
+    {
+      "material": "Cultured stone",
+      "cells": {
+        "R-1": "✓",
+        "R-2": "✓",
+        "R-3": "✓",
+        "A": "✓"
+      }
+    },
+    {
+      "material": "Concrete masonry units",
+      "cells": {
+        "R-1": "✓",
+        "R-2": "",
+        "R-3": "",
+        "A": ""
+      }
+    },
+    {
+      "material": "Stucco",
+      "cells": {
+        "R-1": "✓",
+        "R-2": "",
+        "R-3": "",
+        "A": ""
+      }
+    },
+    {
+      "material": "Class PB Exterior Insulating and Finishing Systems (EIFS)",
+      "cells": {
+        "R-1": "✓",
+        "R-2": "",
+        "R-3": "",
+        "A": ""
+      }
+    },
+    {
+      "material": "Wood or composite siding",
+      "cells": {
+        "R-1": "✓",
+        "R-2": "✓",
+        "R-3": "✓",
+        "A": "✓"
+      }
+    },
+    {
+      "material": "Other materials allowed by Building Code",
+      "cells": {
+        "R-1": "✓",
+        "R-2": "✓",
+        "R-3": "✓",
+        "A": "✓"
+      }
+    }
+  ],
+  "notes": [
+    "[1] Any project requesting the use of a prohibited material shall submit an application for an appeal to the Board of Appeals."
+  ]
+}
