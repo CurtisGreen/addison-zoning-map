@@ -416,36 +416,32 @@ function renderUses(zoneData, rules, base, standards) {
   );
 }
 
-/** The table's own notes are numbered from 1 in the order they appear, whatever their numbers in the UDC table */
+/** Footnotes are numbered from 1 in the order they first appear, whether they are the UDC table's notes or this PD's own */
 function renderDimensions(zoneData, rules, base) {
   const entries = Object.entries(rules.dimensions);
-  const shownNumbers = [...new Set(Object.values(rules.noteRefs).flat())].sort(
-    (a, b) => a - b,
-  );
-  const displayNumber = new Map(
-    shownNumbers.map((number, index) => [number, index + 1]),
-  );
-  const notes = createNotes(shownNumbers.length); // other notes continue after the UDC's numbers
+  const notes = [];
+  const numberOf = (text, quoted) => {
+    let index = notes.findIndex(
+      (note) => note.text === text && note.quoted === quoted,
+    );
+    if (index < 0) index = notes.push({ text, quoted }) - 1;
+    return index + 1;
+  };
+  const supOf = (numbers) =>
+    numbers.length ? `<sup>${numbers.join(",")}</sup>` : "";
+  const ownNote = (text) => (text ? supOf([numberOf(text, false)]) : "");
   // A dimension's own `note` marks its row, and `partNotes` marks one column of it
   const footnoteFor = (key) =>
-    (rules.noteRefs[key]
-      ? `<sup>${rules.noteRefs[key].map((number) => displayNumber.get(number)).join(",")}</sup>`
-      : "") +
-    notes.getFootnoteNumber(rules.review[key]) +
-    notes.getFootnoteNumber(rules.dimensions[key]?.note);
+    supOf(
+      (rules.noteRefs[key] ?? []).map((number) =>
+        numberOf(rules.tableNotes[number], true),
+      ),
+    ) +
+    ownNote(rules.review[key]) +
+    ownNote(rules.dimensions[key]?.note);
   const footnoteForPart = (key, part) =>
-    notes.getFootnoteNumber(rules.dimensions[key]?.partNotes?.[part]);
+    ownNote(rules.dimensions[key]?.partNotes?.[part]);
   const heading = `Dimensions${footnoteFor("dimensions")}`;
-  const udcNotes = shownNumbers
-    .map(
-      (number) =>
-        `<p class="muted note"><sup>${displayNumber.get(number)}</sup> “${escapeHtml(rules.tableNotes[number])}”</p>`,
-    )
-    .join("");
-  if (!entries.length) {
-    const rendered = udcNotes + notes.render();
-    return rendered ? `<h2>${heading}</h2>${rendered}` : "";
-  }
   const groups = groupBySplit(entries);
   const labelSingle = hasSplitAndSingle(groups);
   const tables = groups.map((group) =>
@@ -457,7 +453,19 @@ function renderDimensions(zoneData, rules, base) {
       labelSingle,
     }),
   );
-  return `<h2>${heading}</h2>${tables.join("")}${udcNotes}${notes.render()}`;
+  // Notes no row points to still show, after the numbered ones
+  for (const numbers of Object.values(rules.noteRefs))
+    for (const number of numbers) numberOf(rules.tableNotes[number], true);
+  const renderedNotes = notes
+    .map(({ text, quoted }, index) => {
+      const shown = quoted ? `“${escapeHtml(text)}”` : escapeHtml(text);
+      return `<p class="muted note"><sup>${index + 1}</sup> ${shown}</p>`;
+    })
+    .join("");
+  if (!entries.length) {
+    return renderedNotes ? `<h2>${heading}</h2>${renderedNotes}` : "";
+  }
+  return `<h2>${heading}</h2>${tables.join("")}${renderedNotes}`;
 }
 
 async function initZonePage() {

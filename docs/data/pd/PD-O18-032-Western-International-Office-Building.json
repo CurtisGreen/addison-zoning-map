@@ -7,6 +7,12 @@
   "purpose": "",
   "ordinances": [
     {
+      "id": "018-013",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2018/O18-013%2004102018%20Western%20International.pdf",
+      "date": "2018-04-10",
+      "description": "Case 1773-Z: Approval of a Development Plan for 20,050 sq ft office building"
+    },
+    {
       "id": "018-032",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2018/O18-032%20Ordinance%20-%20Western%20International.pdf",
       "date": "2018-09-11",
@@ -14,12 +20,36 @@
     }
   ],
   "uses": [],
-  "dimensions": {},
+  "dimensions": {
+    "heightMin": {
+      "value": 34.5,
+      "note": "UC required buildings to be at least 40 ft tall. Exhibit B shows a parapet 34 ft 6 in above grade.",
+      "ordinance": "018-032",
+      "page": 6,
+      "quote": "PROPOSED TWO STORY"
+    }
+  },
+  "changesFromBase": {
+    "rows": [
+      {
+        "item": "Height, min",
+        "change": {
+          "before": "40 ft (UC)",
+          "after": "34.5 ft"
+        },
+        "ordinance": "018-032",
+        "page": 6
+      }
+    ]
+  },
   "otherRequirements": [
     "The property must be replatted to dedicate the adjacent areas as public right-of-way or as easements for public sidewalks, utilities and street lights.",
-    "Facade materials, building height and building setbacks follow Exhibit B instead of the UC standards."
+    "Building height, setbacks and facade materials are modified from the UC standards as shown on Exhibit B.",
+    "The building setback from Edwin Lewis Drive is 5 to 9 ft instead of UC's 10 ft; the setback from Quorum Drive stays 10 ft.",
+    "Facades follow the brick, Lueders stone and cast stone mix on Exhibit B (brick 57% to 72% by wall) instead of UC's 90% brick."
   ],
   "history": {
-    "018-032": "Repealed PD O18-013; new PD on UC rules with modified facade, height and setbacks"
+    "018-013": "Created PD on UC rules for a 20,050 sq ft office over a garage",
+    "018-032": "Replaced O18-013 with a two-story, 17,860 sq ft office; parking changes dropped"
   }
 }
