@@ -39,8 +39,9 @@ Rules for any page, script or content change in this repo.
 
 ## UDC reference files
 
-- **Read `docs/data/udc/` before the UDC PDF.** It holds the UDC's tables and sections as JSON, one file per table or section, word for word.
-- **When you open the PDF, leave a file behind.** If what you needed is not in `docs/data/udc/`, add it there in the same change; if a file is wrong or incomplete, fix it. Do this without being asked, so each lookup needs the PDF less often.
+- **Read `docs/data/udc/` before the UDC PDF.** It holds the UDC's zoning requirements (uses, dimensions, parking, building materials and similar standards) as JSON, one file per table or section, word for word.
+- **When you open the PDF, leave a file behind only for a zoning requirement.** If what you needed is a standard a district, use or development must meet and it is not in `docs/data/udc/`, add it there in the same change; if a file is wrong or incomplete, fix it. Do this without being asked.
+- **Don't save anything else.** Procedures, relief and appeal processes (minor modifications, variances), fees and other administration stay out, even if you read them while searching.
 - **Each file** names its `source` (a key in `base.json` → `sources`), `section`, `title` and `pages` (PDF page numbers, not printed ones). Give a table's `table` number. List a district only where the UDC does; never merge districts.
 - **Check a file before you rely on it:** run `python scripts/check_udc_data.py pdfs/udc-amendment/udc.pdf`. It finds each text on its page but cannot read check marks or tell which row a value belongs to, so compare those with the page image.
 

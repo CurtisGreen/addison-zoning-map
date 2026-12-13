@@ -37,6 +37,7 @@ GARBLED_THRESHOLD = 8
 SPLIT_ACREAGE = re.compile(r"\d[ \t]*\n?[ \t]*\d[\d \t\n]*[ \t\n]acres?\b", re.IGNORECASE)
 MIN_QUOTE_LENGTH = 12
 QUOTE_MATCH_RATIO = 0.85
+HISTORY_ALIKE_RATIO = 0.8
 
 
 def read_text(path):
@@ -374,6 +375,98 @@ def check_changes_table(pd_data, base, ordinance_ids, pages_by_ordinance, errors
                         "`python scripts/changes_from_base.py \"<id>\"` prints the generated one)")
 
 
+NUMBER_WORDS = {w: i for i, w in enumerate(
+    "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen "
+    "eighteen nineteen".split())}
+NUMBER_WORDS.update({w: 10 * i for i, w in enumerate("twenty thirty forty fifty sixty seventy eighty ninety".split(), start=2)})
+
+
+def numbers_in(text):
+    """Every number a quote states, as digits or as a word ("twenty-five", "four")."""
+    found = {float(n.replace(",", "")) for n in re.findall(r"\d[\d,]*(?:\.\d+)?", text)}
+    words = re.findall(r"[a-z]+", text.lower())
+    if "half" in words:
+        found |= {n + 0.5 for n in found}
+    for i, word in enumerate(words):
+        if word in NUMBER_WORDS:
+            found.add(float(NUMBER_WORDS[word]))
+            if NUMBER_WORDS[word] >= 20 and i + 1 < len(words) and 0 < NUMBER_WORDS.get(words[i + 1], 0) < 10:
+                found.add(float(NUMBER_WORDS[word] + NUMBER_WORDS[words[i + 1]]))
+        if word == "hundred" and i and 0 < NUMBER_WORDS.get(words[i - 1], 0) < 10:
+            found.add(100.0 * NUMBER_WORDS[words[i - 1]])
+    return found
+
+
+def number_leaves(value):
+    if isinstance(value, bool):
+        return []
+    if isinstance(value, (int, float)):
+        return [value]
+    if isinstance(value, dict):
+        return [n for part in value.values() for n in number_leaves(part)]
+    if isinstance(value, list):
+        return [n for part in value for n in number_leaves(part)]
+    return []
+
+
+def strings_in(value):
+    if isinstance(value, str):
+        return [value]
+    if isinstance(value, dict):
+        return [s for part in value.values() for s in strings_in(part)]
+    if isinstance(value, list):
+        return [s for part in value for s in strings_in(part)]
+    return []
+
+
+def check_content(pd_data):
+    """Warnings for text that compares against the wrong standard or does not back its value."""
+    warnings = []
+
+    def quote_lacks(label, entry, numbers):
+        if numbers and entry.get("quote") and not any(float(n) in numbers_in(entry["quote"]) for n in numbers):
+            shown = ", ".join(f"{n:g}" for n in numbers)
+            warnings.append(f"{label}: the quote does not state {shown}, so it does not prove the value "
+                            f"(fine for a calculated value whose note shows the math)")
+
+    for field, dimension in pd_data.get("dimensions", {}).items():
+        if isinstance(dimension, dict):
+            quote_lacks(f"dimensions.{field}", dimension, number_leaves(dimension.get("value")))
+    for i, row in enumerate(pd_data.get("parking", [])):
+        rates = [n for rate in row.get("rates", []) for n in (rate.get("spaces"), rate.get("per")) if isinstance(n, (int, float))]
+        shown = [float(n.replace(",", "")) for n in re.findall(r"\d[\d,]*(?:\.\d+)?", row.get("requirement", ""))]
+        quote_lacks(f"parking[{i}]", row, rates + shown)
+
+    # The page shows the current base, so a legacy district's standards are never the thing to compare with
+    legacy = pd_data.get("legacyBase") or ""
+    named = re.search(r"([^()]*)\(([^)]+)\)", legacy)
+    terms = [(named[1].strip(), re.IGNORECASE), (named[2].strip(), 0)] if named else [(legacy.strip(), re.IGNORECASE)]
+    where = {"changesFromBase": pd_data.get("changesFromBase"), "otherRequirements": pd_data.get("otherRequirements")}
+    for field, dimension in pd_data.get("dimensions", {}).items():
+        where[f"dimensions.{field}"] = [dimension.get("note"), dimension.get("partNotes")] if isinstance(dimension, dict) else None
+    for place, value in where.items():
+        for text in strings_in(value):
+            for term, flags in terms:
+                if term and re.search(rf"\b{re.escape(term)}\b", text, flags):
+                    current = f"the current base ({pd_data['base']})" if pd_data.get("base") else "the current UDC"
+                    warnings.append(f"{place}: mentions the legacy district {term!r}: {text[:70]!r}. Compare with {current}, "
+                                    f"not the legacy one (History already shows the swap)")
+                    break
+
+    for i, item in enumerate(pd_data.get("otherRequirements", [])):
+        for text in strings_in(item):
+            if re.search(r"\bexhibit\b", text, re.IGNORECASE):
+                warnings.append(f"otherRequirements[{i}] cites a plan or exhibit: keep it only if the ordinance requires "
+                                f"it, not if it describes the plan or grants relief: {text[:70]!r}")
+
+    history = list(pd_data.get("history", {}).items())
+    for i, (first_id, first) in enumerate(history):
+        for second_id, second in history[i + 1:]:
+            if difflib.SequenceMatcher(None, first.lower(), second.lower()).ratio() >= HISTORY_ALIKE_RATIO:
+                warnings.append(f"history: {first_id} and {second_id} read almost the same; say what changed between them")
+    return warnings
+
+
 def check(pd_id, pd):
     base = read_json(DATA / "base.json")
     pd_data = read_json(DATA / "pd" / pd["file"])
@@ -470,6 +563,7 @@ def check(pd_id, pd):
             errors.append(f"dimensions.{field}: same as the {pd_data['base']} base ({dimension['value']!r}), so it is not a change: remove it")
 
     check_changes_table(pd_data, base, ordinance_ids, pages_by_ordinance, errors, warnings)
+    warnings.extend(check_content(pd_data))
 
     if "mustFollowPlan" in pd_data and not isinstance(pd_data["mustFollowPlan"], bool):
         errors.append("mustFollowPlan must be true or false")

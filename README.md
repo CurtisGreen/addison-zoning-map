@@ -28,7 +28,7 @@ Open localhost:8000
 | `docs/data/zones.geojson`       | Zone polygons and place type                           | Town GIS, edited by hand                       |
 | `docs/data/zones.json`          | Every zone: acres, place types, popups; PD file names  | Town GIS, edited by hand                       |
 | `docs/data/standards.json`      | Use-specific standards, UDC Article 4 (word for word)  | UDC amendment (Dec 2026)                       |
-| `docs/data/udc/<table>.json`    | UDC tables and sections, one file each (word for word) | UDC amendment (Dec 2026)                       |
+| `docs/data/udc/<table>.json`    | UDC zoning requirements, one file each (word for word) | UDC amendment (Dec 2026)                       |
 | `docs/data/base.json`           | Uses, dimensions, place types                          | UDC amendment (Dec 2026), Advance Addison 2050 |
 | `docs/data/pd/<id>-<name>.json` | One PD's ordinances and changes from its base district | PD ordinances (`add-pd` skill)                 |
 
