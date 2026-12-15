@@ -1,0 +1,536 @@
+{
+  "id": "PD 92-020",
+  "originalName": "Payless Cashways",
+  "name": "Hyatt House",
+  "base": null,
+  "legacyBase": "Local Retail (LR)",
+  "legacyUdc": "CL",
+  "family": "commercial",
+  "purpose": "",
+  "pdUsesOnly": true,
+  "uses": [
+    {
+      "text": "Antique shop",
+      "ordinance": "094-052",
+      "page": 3,
+      "quote": "Antique Shop Aquarium Art Gallery"
+    },
+    {
+      "text": "Aquarium",
+      "ordinance": "094-052",
+      "page": 3,
+      "quote": "Aquarium Art Gallery Auto seat"
+    },
+    {
+      "text": "Art gallery",
+      "ordinance": "094-052",
+      "page": 3,
+      "quote": "Art Gallery Auto seat covers"
+    },
+    {
+      "text": "Auto seat covers, covering",
+      "ordinance": "094-052",
+      "page": 3,
+      "quote": "Auto seat covers, covering"
+    },
+    {
+      "text": "Baker, retail sales only",
+      "ordinance": "094-052",
+      "page": 3,
+      "quote": "Baker, retail sales only"
+    },
+    {
+      "text": "Bank, office, wholesale sales office or sample room",
+      "ordinance": "094-052",
+      "page": 3,
+      "quote": "Bank, office, wholesale sales office or sample room"
+    },
+    {
+      "text": "Barber and beauty shop",
+      "ordinance": "094-052",
+      "page": 3,
+      "quote": "Barber and beauty shop"
+    },
+    {
+      "text": "Bird and pet shop, retail",
+      "ordinance": "094-052",
+      "page": 3,
+      "quote": "Bird and pet shops, retail"
+    },
+    {
+      "text": "Book or stationery store",
+      "ordinance": "094-052",
+      "page": 3,
+      "quote": "Book or stationery store"
+    },
+    {
+      "text": "Bowling alley",
+      "note": "Must be air-conditioned and soundproofed.",
+      "ordinance": "094-052",
+      "page": 3,
+      "quote": "Bowling alley - if air-conditioned and soundproofed"
+    },
+    {
+      "text": "Camera shop",
+      "ordinance": "094-052",
+      "page": 3,
+      "quote": "Camera shop Candy, cigars"
+    },
+    {
+      "text": "Candy, cigars and tobacco, retail sales only",
+      "ordinance": "094-052",
+      "page": 3,
+      "quote": "Candy, cigars and tobaccos, retail sales only"
+    },
+    {
+      "text": "Caterer and wedding service, offices only",
+      "ordinance": "094-052",
+      "page": 3,
+      "quote": "Caterer and wedding service, offices only"
+    },
+    {
+      "text": "Cleaning, dyeing and laundry pick-up station",
+      "note": "No cleaning is done on the premises.",
+      "ordinance": "094-052",
+      "page": 3,
+      "quote": "laundry pick-up station for receiving and delivery of articles to be cleaned"
+    },
+    {
+      "text": "Cleaning and pressing shop (up to 6,000 sq ft)",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Cleaning and pressing shops, having an area of"
+    },
+    {
+      "text": "Curtain cleaning shop (up to 6,000 sq ft)",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Curtain cleaning shop having an area of not more than 6,000 square feet"
+    },
+    {
+      "text": "Department store, novelty or variety shop, retail sales",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Department store, novelty or variety shop, retail sales"
+    },
+    {
+      "text": "Drug store, retail sales",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Drug store, retail sales"
+    },
+    {
+      "text": "Electrical goods, retail sales",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Electrical goods, retail sales"
+    },
+    {
+      "text": "Electrical repairing, domestic equipment and autos, retail sales",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Electrical repairing - domestic equipment and autos"
+    },
+    {
+      "text": "Exterminating company, retail",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Exterminating company, retail"
+    },
+    {
+      "text": "Film developing and printing",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Film developing and printing"
+    },
+    {
+      "text": "Fix-it shop, bicycle repair, saw filing, lawn mower sharpening (retail only, with no outside storage)",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Fix-it shops, bicycle repairs, saw filing, lawn mower"
+    },
+    {
+      "text": "Florist, retail sales only",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Florist, retail sales only"
+    },
+    {
+      "text": "Furniture repair and upholstering, retail sales only",
+      "note": "All storage and display must be inside the building.",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Furniture repairs and upholstering, retail sales only"
+    },
+    {
+      "text": "Frozen food lockers, retail",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Frozen food lockers, retail"
+    },
+    {
+      "text": "Grocery store, retail sales only",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Grocery store, retail sales only"
+    },
+    {
+      "text": "Hardware, sporting goods, toys, paints, wallpaper, clothing, retail sales only",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Hardware, sporting goods, toys, paints, wallpaper"
+    },
+    {
+      "text": "Household and office furniture, furnishings and appliances, retail",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Household and office furniture, furnishings and"
+    },
+    {
+      "text": "Hotel or motel",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "appliances, retail Hotel/Motel Ice delivery station"
+    },
+    {
+      "text": "Ice delivery station",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Ice delivery station Job printing"
+    },
+    {
+      "text": "Job printing",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Job printing Jewelry, optical goods"
+    },
+    {
+      "text": "Jewelry, optical goods, photographic supplies, retail sales only",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Jewelry, optical goods, photographic supplies, retail"
+    },
+    {
+      "text": "Letter and mimeograph shop",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Letter and mimeograph shop"
+    },
+    {
+      "text": "Library, rental",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Library, rental Meat market"
+    },
+    {
+      "text": "Meat market, retail sales only",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Meat market, retail sales only"
+    },
+    {
+      "text": "Mortuary",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Mortuary Office building"
+    },
+    {
+      "text": "Office building",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Office building Parking lot without"
+    },
+    {
+      "text": "Parking lot, passenger cars and trucks under 1 ton only",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Parking lot without public garage or automobile facilities for the parking of passenger cars"
+    },
+    {
+      "text": "Photographer's or artist's studio",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Photographers or artists studio"
+    },
+    {
+      "text": "Professional offices for architect, attorney, engineer and real estate",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Professional offices for architect, attorney, engineer"
+    },
+    {
+      "text": "Public garage, parking, no repairs",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Public garage, parking, no repairs"
+    },
+    {
+      "text": "Piano and musical instruments, retail sales only",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Piano and musical instruments, retail sales only"
+    },
+    {
+      "text": "Plumbing shop, retail sales only",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Plumbing shop, retail sales only, without warehouse"
+    },
+    {
+      "text": "Retail shop for custom work or making articles sold on the premises",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Retail store or shop for custom work or the making of"
+    },
+    {
+      "text": "Restaurant",
+      "permission": "S",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Restaurant (requires a Special Use Permit)"
+    },
+    {
+      "text": "Sale of alcohol for on-premises consumption",
+      "permission": "S",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Sale of alcohol for on-premises consumption (requires a"
+    },
+    {
+      "text": "Seamstress, dressmaker or tailor",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Seamstress, dressmaker, or tailor"
+    },
+    {
+      "text": "Seed store",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Seed store Shoe repair shop"
+    },
+    {
+      "text": "Shoe repair shop, retail sales only",
+      "ordinance": "094-052",
+      "page": 4,
+      "quote": "Shoe repair shop, retail sales only"
+    },
+    {
+      "text": "Studio for dance, music, drama, health and reducing",
+      "ordinance": "094-052",
+      "page": 5,
+      "quote": "Studios, dance, music, drama, health, and reducing"
+    },
+    {
+      "text": "Studio for the display and sale of glass, china, art objects, cloth and draperies",
+      "ordinance": "094-052",
+      "page": 5,
+      "quote": "Studio for the display and sale of glass, china, art"
+    },
+    {
+      "text": "Taxi stand",
+      "ordinance": "094-052",
+      "page": 5,
+      "quote": "Taxi Stand Washateria, equipped"
+    },
+    {
+      "text": "Washateria",
+      "note": "Home-type automatic washers, where customers handle their own laundry.",
+      "ordinance": "094-052",
+      "page": 5,
+      "quote": "Washateria, equipped with automatic washing machines of"
+    },
+    {
+      "text": "Wearing apparel, including clothing, shoes, hats, millinery and accessories",
+      "ordinance": "094-052",
+      "page": 5,
+      "quote": "Wearing apparel, including clothing, shoes, hats"
+    }
+  ],
+  "dimensions": {
+    "heightMaxStories": {
+      "value": 6,
+      "note": "A building may be taller if the extra height is set back from the street line 1 ft for each 2 ft above 6 stories.",
+      "ordinance": "094-052",
+      "page": 5,
+      "quote": "No building or structure shall exceed six (6) standard stories in height"
+    },
+    "frontSetbackMin": {
+      "value": 25,
+      "ordinance": "094-052",
+      "page": 5,
+      "quote": "front yard having a minimum depth of not less than twenty-five (25) feet"
+    },
+    "sideSetbackMin": {
+      "value": {
+        "Next to a street": 25,
+        "Next to residential": 10
+      },
+      "ordinance": "094-052",
+      "page": 5,
+      "quote": "The building side yard setback should be twenty-five feet (25') from the property line when adjacent to a street."
+    },
+    "rearSetbackMin": {
+      "value": {
+        "Next to residential": 10,
+        "Elsewhere": "none"
+      },
+      "ordinance": "094-052",
+      "page": 5,
+      "quote": "There shall be no rear yard depth required unless this District adjoins a single family or an apartment district. In this case, a ten"
+    },
+    "masonryAllWallsMin": {
+      "value": 80,
+      "note": "Masonry includes stucco, EIFS, brick, stone and plate or block glass.",
+      "ordinance": "094-052",
+      "page": 8,
+      "quote": "At least eighty (80%) per cent of the exterior walls of all structures shall be of masonry construction."
+    }
+  },
+  "parking": [
+    {
+      "use": "General retail",
+      "requirement": "5 per 1,000 sq ft floor area",
+      "rates": [{ "spaces": 1, "per": 200, "unit": "sq ft floor area" }],
+      "ordinance": "094-052",
+      "page": 6,
+      "quote": "General retail: (1/200 s.f.) One space per each two hundred square feet of floor area."
+    },
+    {
+      "use": "Furniture store",
+      "requirement": "1 per 1,000 sq ft floor area",
+      "rates": [{ "spaces": 1, "per": 1000, "unit": "sq ft floor area" }],
+      "ordinance": "094-052",
+      "page": 6,
+      "quote": "One space per each one thousand square feet of floor area."
+    },
+    {
+      "use": "Medical or dental clinic",
+      "requirement": "5 per 1,000 sq ft floor area",
+      "rates": [{ "spaces": 1, "per": 200, "unit": "sq ft floor area" }],
+      "ordinance": "094-052",
+      "page": 6,
+      "quote": "Medical or Dental Clinics: (1/200 s.f.) One space per each two hundred square feet of floor area."
+    },
+    {
+      "use": "Bank or savings and loan",
+      "requirement": "3.3 per 1,000 sq ft floor area",
+      "rates": [{ "spaces": 1, "per": 300, "unit": "sq ft floor area" }],
+      "ordinance": "094-052",
+      "page": 6,
+      "quote": "Banks or Savings and Loans: (1/300 s.f.) One space per each three hundred square feet of floor area."
+    },
+    {
+      "use": "Office",
+      "requirement": "3.3 per 1,000 sq ft floor area",
+      "rates": [{ "spaces": 1, "per": 300, "unit": "sq ft floor area" }],
+      "ordinance": "094-052",
+      "page": 6,
+      "quote": "Office: (1/300 s.f.) One space per each three hundred square feet of floor area."
+    },
+    {
+      "use": "Office complex of 50,000 sq ft or more",
+      "requirement": "3.3 per 1,000 sq ft gross leasable area",
+      "rates": [
+        { "spaces": 1, "per": 300, "unit": "sq ft gross leasable area" }
+      ],
+      "ordinance": "094-052",
+      "page": 6,
+      "quote": "An office complex of 50,000 square feet or more: (1/300 s.f.) square feet of gross leasable area."
+    },
+    {
+      "use": "Movie theater",
+      "requirement": "1 per 4 seats",
+      "rates": [{ "spaces": 1, "per": 4, "unit": "seats" }],
+      "ordinance": "094-052",
+      "page": 7,
+      "quote": "Motion Picture Theater: (1/4 seats) One space per each four seats based on maximum occupancy load."
+    },
+    {
+      "use": "Freestanding restaurant",
+      "requirement": "14.3 per 1,000 sq ft floor area",
+      "rates": [{ "spaces": 1, "per": 70, "unit": "sq ft floor area" }],
+      "ordinance": "094-052",
+      "page": 7,
+      "quote": "Restaurants: (1/70 sq.ft.) One space for seventy (70) square feet of floor area for all free standing buildings"
+    },
+    {
+      "use": "Restaurant in a mixed-use development",
+      "requirement": "10 per 1,000 sq ft floor area",
+      "rates": [{ "spaces": 1, "per": 100, "unit": "sq ft floor area" }],
+      "ordinance": "094-052",
+      "page": 7,
+      "quote": "One space for one hundred (100) square feet of floor area."
+    },
+    {
+      "use": "Bowling alley",
+      "requirement": "5 per alley",
+      "rates": [{ "spaces": 5, "per": 1, "unit": "alley" }],
+      "ordinance": "094-052",
+      "page": 7,
+      "quote": "Bowling Alleys: (5/1 alley) Five spaces per each alley"
+    }
+  ],
+  "sectionNotes": {
+    "parking": "Restaurants in a mixed-use development need 14.3 per 1,000 sq ft, not 10, in 3 cases: (1) the development is under 30,000 sq ft and over 40% of it is restaurant space; (2) the restaurant is freestanding and has no deed restriction or covenant giving it use of the site's parking; (3) the center is unfinished."
+  },
+  "otherRequirements": [
+    "Outdoor lighting must be placed and aimed so it creates no nuisance or hazard.",
+    "Signs must be parapet wall, marquee or flat wall signs. Pole signs for drive-in facilities are allowed up to 36 sq ft.",
+    "Refuse containers must sit on a reinforced concrete pad, screened from public rights-of-way by an enclosure built of the same material as the building and large enough for all dumpsters and recycling containers.",
+    "Retail and service buildings need a 10 by 25 ft loading space for each 20,000 sq ft of floor area, or part of it, above 3,000 sq ft.",
+    "A building more than 100 ft from a public street needs a 24 ft wide emergency access easement within 30 ft of it, connecting to a street at each end or ending in an 80 ft turnaround.",
+    "Outside sales and promotions need a permit, for up to 14 days a year and two permits per business a year, on a sidewalk within 10 ft of the building. Sales during special events need a permit at least 10 days ahead.",
+    "Long-term outside storage is prohibited.",
+    "Mechanical equipment must be screened, must not disturb neighbors, and must not be visible from any public street. Roof-mounted equipment must be screened by a parapet wall or an architecturally compatible screening device.",
+    {
+      "heading": "Hotel plan, ordinance 000-039",
+      "items": [
+        "Facades must be at least 90% brick.",
+        "A 5 ft sidewalk is required along all street frontages.",
+        "On-site detention must hold back storm water, sized for the difference between 100-year and 25-year runoff.",
+        "The building must cut outside noise by 30 dB, certified by an acoustical expert before the building permit and after completion. An avigation easement to the town is required.",
+        "The east entrance must line up with the median opening in Quorum Drive, with deceleration lanes off Edwin Lewis Drive and Quorum Drive.",
+        "Landscaping is required on both sides of the drive to Quorum Drive, and at least turf and irrigation on the two outparcels."
+      ]
+    }
+  ],
+  "history": {
+    "092-020": "Rezoned 6.3 acres from Commercial-1 for a home improvement center and lumber yard",
+    "092-066": "Replaced the lumber yard with a local retail and office use list and standards",
+    "094-052": "Rezoned 4.04 acres at Arapaho and Quorum to a PD that adds hotels",
+    "097-028": "Approved plans for an office and mail distribution building on the 094-052 site",
+    "000-039": "Approved the SpringHill Suites plan, a 5-story hotel with two outparcels and 90% brick"
+  },
+  "ordinances": [
+    {
+      "id": "092-020",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1992/092-020%20-%201992.pdf",
+      "date": "1992-04-14",
+      "description": "Change zoning from Commercial-1 to Planned Development"
+    },
+    {
+      "id": "092-066",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1992/092-066%20-%201992.pdf",
+      "date": "1992-11-10",
+      "description": "Amend ORD 092-020 to provide for deletion of home improvement center, lumber yard as an allowed use; add local retail uses, and the addition of development standards"
+    },
+    {
+      "id": "094-052",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1994/094-052%20-%201994.pdf",
+      "date": "1994-08-09",
+      "description": "Amend so as to Change the zoning from Planned Development and Commercial-2 to Planned Development (PD) to allow for hotel use"
+    },
+    {
+      "id": "097-028",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1997/097-028%20-%201997.pdf",
+      "date": "1997-06-24",
+      "description": "Approve devleopment plans for the property described in ORD 094-052"
+    },
+    {
+      "id": "000-039",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2000/000-039%20-%202000.pdf",
+      "date": "2000-10-10",
+      "description": "Approve development plan in an existing Planned Development (PD), which has a hotel/motel as an allowed use."
+    }
+  ]
+}
