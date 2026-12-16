@@ -2230,13 +2230,26 @@
   },
   "PD 84-067": {
     "kind": "pd",
-    "name": "",
+    "name": "Ida Claire",
     "base": null,
-    "done": false,
-    "file": "PD-84-067.json",
+    "done": true,
+    "file": "PD-84-067-Ida-Claire.json",
     "acres": 0.7,
     "mainOrdinance": "084-067",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "S",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD 83-047": {
     "kind": "pd",
