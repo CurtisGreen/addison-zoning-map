@@ -1456,13 +1456,26 @@
   },
   "PD 94-076": {
     "kind": "pd",
-    "name": "",
+    "name": "Hyatt House",
     "base": null,
-    "done": false,
-    "file": "PD-94-076.json",
+    "done": true,
+    "file": "PD-94-076-Hyatt-House.json",
     "acres": 4.0,
     "mainOrdinance": "094-076",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "",
+      "office": "P",
+      "industry": "",
+      "hotel": "P",
+      "daycare": "",
+      "limits": "Max height 6 stories, Front 25 ft"
+    }
   },
   "PD 84-010": {
     "kind": "pd",
@@ -1522,10 +1535,10 @@
   },
   "PD 92-020": {
     "kind": "pd",
-    "name": "Hyatt House",
+    "name": "SpringHill Suites",
     "base": null,
     "done": true,
-    "file": "PD-92-020-Hyatt-House.json",
+    "file": "PD-92-020-SpringHill-Suites.json",
     "acres": 3.4,
     "mainOrdinance": "092-020",
     "placeTypes": ["Urban Village"],

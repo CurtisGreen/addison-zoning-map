@@ -1,0 +1,427 @@
+{
+  "id": "PD 94-076",
+  "originalName": "Summerfield Suites",
+  "name": "Hyatt House",
+  "base": null,
+  "family": "commercial",
+  "purpose": "",
+  "pdUsesOnly": true,
+  "uses": [
+    {
+      "text": "Antique shop",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Antique shop Aquarium Art gallery"
+    },
+    {
+      "text": "Aquarium",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Aquarium Art gallery Baker"
+    },
+    {
+      "text": "Art gallery",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Art gallery Baker Bank"
+    },
+    {
+      "text": "Baker",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Baker Bank, office, wholesale sales office"
+    },
+    {
+      "text": "Bank, office, wholesale sales office or sample room",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Bank, office, wholesale sales office or sample room"
+    },
+    {
+      "text": "Barber and beauty shop",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Barber and beauty shop"
+    },
+    {
+      "text": "Bird and pet shop",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Bird and pet shops Book"
+    },
+    {
+      "text": "Book or stationery store",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Book or stationery store"
+    },
+    {
+      "text": "Camera shop",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Camera shop Candy, cigars"
+    },
+    {
+      "text": "Candy, cigars and tobacco",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Candy, cigars and tobaccos"
+    },
+    {
+      "text": "Caterer and wedding service",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Caterer and wedding service"
+    },
+    {
+      "text": "Cleaning and pressing shop (up to 6,000 sq ft)",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Cleaning and pressing shops having an area of not more than 6,000 square feet"
+    },
+    {
+      "text": "Drug store",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Drug store Electrical lighting"
+    },
+    {
+      "text": "Electrical lighting fixtures and supplies for consumer use",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Electrical lighting fixtures and supplies for consumer use"
+    },
+    {
+      "text": "Exterminating company",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Exterminating company"
+    },
+    {
+      "text": "Film developing and printing",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Film developing and printing"
+    },
+    {
+      "text": "Fix-it shop, bicycle repair, saw filing, lawn mower sharpening",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Fix-it shops, bicycle repairs, saw filing, lawn mower"
+    },
+    {
+      "text": "Florist",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Florist Furniture repairs"
+    },
+    {
+      "text": "Furniture repair and upholstering",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Furniture repairs and upholstering"
+    },
+    {
+      "text": "Frozen food lockers",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Frozen food lockers"
+    },
+    {
+      "text": "Gallery for the display and sale of artworks",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Gallery, for the display and sale of artworks"
+    },
+    {
+      "text": "General services shop for maids, tax preparers, bookkeeping",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "General Services shops for maids, tax preparers"
+    },
+    {
+      "text": "Grocery store",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Grocery store Hardware"
+    },
+    {
+      "text": "Hardware, sporting goods, toys, paints, wallpaper, clothing",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Hardware, sporting goods, toys, paints, wallpaper, clothing,"
+    },
+    {
+      "text": "Hotel and motel",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Hotel and Motel Health Club"
+    },
+    {
+      "text": "Health club, public or private",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Health Club, public or private"
+    },
+    {
+      "text": "Household and office furniture, furnishings and appliances",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Household and office furniture, furnishings and appliances"
+    },
+    {
+      "text": "Jewelry, optical goods, photographic supplies",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Jewelry, optical goods, photographic supplies"
+    },
+    {
+      "text": "Laundromat (self-service)",
+      "note": "Home-type automatic washers, where customers handle their own laundry.",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Laundromat, equipped with automatic washing machines of the"
+    },
+    {
+      "text": "Meat market",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Meat market Medical and Dental"
+    },
+    {
+      "text": "Medical and dental offices",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Medical and Dental offices"
+    },
+    {
+      "text": "Mortuary",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Mortuary Novelty or variety store"
+    },
+    {
+      "text": "Novelty or variety store",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Novelty or variety store"
+    },
+    {
+      "text": "Office building",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Office building Office/service/showroom"
+    },
+    {
+      "text": "Office/service/showroom",
+      "note": "The service part may take up to 75% of the use's floor area. The showroom part displays uncontainerized merchandise in a finished building.",
+      "ordinance": "094-076",
+      "page": 3,
+      "quote": "Office/service/showroom, the office/showroom component is"
+    },
+    {
+      "text": "Photographer's or artist's studio",
+      "ordinance": "094-076",
+      "page": 4,
+      "quote": "Photographers or artists studio"
+    },
+    {
+      "text": "Public garage, parking, no repairs",
+      "ordinance": "094-076",
+      "page": 4,
+      "quote": "Public garage, parking no repairs"
+    },
+    {
+      "text": "Piano and musical instruments",
+      "ordinance": "094-076",
+      "page": 4,
+      "quote": "Piano and musical instruments"
+    },
+    {
+      "text": "Plumbing shop (no warehouse)",
+      "note": "Storage only for ordinary repairs, not for contracting materials.",
+      "ordinance": "094-076",
+      "page": 4,
+      "quote": "Plumbing shop, without warehouse"
+    },
+    {
+      "text": "Retail shop for custom work or making articles sold on the premises",
+      "ordinance": "094-076",
+      "page": 4,
+      "quote": "Retail shop for custom work or the making of"
+    },
+    {
+      "text": "Seamstress, dressmaker or tailor",
+      "ordinance": "094-076",
+      "page": 4,
+      "quote": "Seamstress, dressmaker or tailor"
+    },
+    {
+      "text": "Shoe repair shop",
+      "ordinance": "094-076",
+      "page": 4,
+      "quote": "Shoe repair shop Studios"
+    },
+    {
+      "text": "Studio for dance, music, drama, health and reducing",
+      "ordinance": "094-076",
+      "page": 4,
+      "quote": "Studios, dance, music, drama, health, and reducing"
+    },
+    {
+      "text": "Studio for the display and sale of glass, china, sculpture, art objects, cloth and draperies",
+      "ordinance": "094-076",
+      "page": 4,
+      "quote": "Studio for the display and sale of glass, china, sculpture,"
+    },
+    {
+      "text": "Video equipment and cassettes, sales and rental",
+      "ordinance": "094-076",
+      "page": 4,
+      "quote": "Video equipment and cassettes, sales and rental"
+    },
+    {
+      "text": "Wearing apparel, including clothing, shoes, hats, millinery and accessories",
+      "ordinance": "094-076",
+      "page": 4,
+      "quote": "Wearing apparel, including clothing, shoes, hats, millinery,"
+    }
+  ],
+  "dimensions": {
+    "heightMaxStories": {
+      "value": 6,
+      "note": "A building may be taller if the extra height is set back from the street line 1 ft for each 2 ft above 6 stories.",
+      "ordinance": "094-076",
+      "page": 4,
+      "quote": "No building or structure shall exceed six (6) standard stories in height"
+    },
+    "frontSetbackMin": {
+      "value": 25,
+      "note": "A lot that runs through to a second street needs this setback on both streets.",
+      "ordinance": "094-076",
+      "page": 4,
+      "quote": "The minimum required front yard is twenty-five (25) feet"
+    },
+    "sideSetbackMin": {
+      "value": {
+        "Next to a side street": 25,
+        "Next to residential": 10,
+        "Elsewhere": "none"
+      },
+      "ordinance": "094-076",
+      "page": 4,
+      "quote": "On a corner lot, a minimum required side yard of twenty-five (25) feet must be provided on the side street"
+    },
+    "rearSetbackMin": {
+      "value": {
+        "Next to residential": 10,
+        "Elsewhere": "none"
+      },
+      "ordinance": "094-076",
+      "page": 5,
+      "quote": "abuts an \"apartment district, a minimum required rear yard of ten"
+    },
+    "masonryAllWallsMin": {
+      "value": 80,
+      "note": "Doors and windows are not counted. Glass tile, glass block, plate glass, stucco 3/8 in or thicker, and EIFS count as masonry.",
+      "ordinance": "094-076",
+      "page": 6,
+      "quote": "At least eighty (80) per cent of the exterior walls of all structures shall be of masonry construction"
+    }
+  },
+  "parking": [
+    {
+      "use": "General retail",
+      "requirement": "5 per 1,000 sq ft floor area",
+      "rates": [{ "spaces": 1, "per": 200, "unit": "sq ft floor area" }],
+      "ordinance": "094-076",
+      "page": 5,
+      "quote": "General retail: (1/200 s.f.) One space per each two hundred square feet of floor area."
+    },
+    {
+      "use": "Furniture store",
+      "requirement": "1 per 1,000 sq ft floor area",
+      "rates": [{ "spaces": 1, "per": 1000, "unit": "sq ft floor area" }],
+      "ordinance": "094-076",
+      "page": 5,
+      "quote": "Furniture Store: (i/i000 s.f.) One space per each one thousand square feet of floor area."
+    },
+    {
+      "use": "Medical or dental clinic",
+      "requirement": "5 per 1,000 sq ft floor area",
+      "rates": [{ "spaces": 1, "per": 200, "unit": "sq ft floor area" }],
+      "ordinance": "094-076",
+      "page": 5,
+      "quote": "Medical or Dental Clinics: (1/200 s.f.) One space per each two hundred square feet of floor area."
+    },
+    {
+      "use": "Bank or savings and loan",
+      "requirement": "3.3 per 1,000 sq ft floor area",
+      "rates": [{ "spaces": 1, "per": 300, "unit": "sq ft floor area" }],
+      "ordinance": "094-076",
+      "page": 5,
+      "quote": "Banks or Savings and Loans: (1/300 s.f.) One space per each three hundred square feet of floor area"
+    },
+    {
+      "use": "Office",
+      "requirement": "3.3 per 1,000 sq ft GFA",
+      "rates": [{ "spaces": 1, "per": 300, "unit": "sq ft GFA" }],
+      "ordinance": "094-076",
+      "page": 5,
+      "quote": "Office: (1/300 s.f.) One space per each three hundred square feet of gross floor area."
+    },
+    {
+      "use": "Office building or group of 50,000 sq ft or more",
+      "requirement": "3.3 per 1,000 sq ft net usable area",
+      "rates": [{ "spaces": 1, "per": 300, "unit": "sq ft net usable area" }],
+      "ordinance": "094-076",
+      "page": 5,
+      "quote": "(1/300 s.f.) One space per 300 square feet of net usable area."
+    },
+    {
+      "use": "Service",
+      "requirement": "1 per 1,000 sq ft floor area",
+      "rates": [{ "spaces": 1, "per": 1000, "unit": "sq ft floor area" }],
+      "ordinance": "094-076",
+      "page": 5,
+      "quote": "Service: (1/1,000 s.f.) one space per each one thousand square feet of floor area."
+    },
+    {
+      "use": "Health club or studio for dance, music, drama, health and reducing",
+      "requirement": "10 per 1,000 sq ft",
+      "rates": [{ "spaces": 1, "per": 100, "unit": "sq ft" }],
+      "ordinance": "094-076",
+      "page": 5,
+      "quote": "Health Club or Studio for dance, music, drama, health, and reducing: (i/i00 s.f.)"
+    },
+    {
+      "use": "Hotel or motel",
+      "requirement": "1 per room",
+      "rates": [{ "spaces": 1, "per": 1, "unit": "room" }],
+      "ordinance": "094-076",
+      "page": 5,
+      "quote": "Hotel and Motel: (i/room) One space per each room"
+    }
+  ],
+  "otherRequirements": [
+    "The site must be developed with a hotel.",
+    "At least 20% of the site must be landscaped, including a landscape buffer at least 20 ft wide along Arapaho Road.",
+    "The Addison Road driveway must be 30 ft wide.",
+    "The building must cut outside noise by 30 dB, certified by an acoustical expert before the building permit and before the certificate of occupancy. An avigation easement to the town is required.",
+    "Emergency vehicles must be able to reach the interior courtyard, to the Fire Department's satisfaction.",
+    "Refuse containers must sit on a reinforced concrete pad, screened from public rights-of-way by walls of an attractive material.",
+    "Mechanical equipment must be screened, must not disturb neighbors, and must not be visible from any public street.",
+    "Long-term outside storage is prohibited."
+  ],
+  "history": {
+    "094-076": "Rezoned 4 acres from Commercial-2 for a Summerfield Suites hotel with local retail uses"
+  },
+  "ordinances": [
+    {
+      "id": "094-076",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1994/094-076%20-%201994.pdf",
+      "date": "1994-11-08",
+      "description": "Change zoning from Commercial-2 (C-2) to Planned Development (PD) to allow for hotel use"
+    }
+  ]
+}
