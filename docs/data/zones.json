@@ -1625,13 +1625,26 @@
   },
   "PD 93-008": {
     "kind": "pd",
-    "name": "",
+    "name": "MainStay Suites",
     "base": null,
-    "done": false,
-    "file": "PD-93-008.json",
+    "done": true,
+    "file": "PD-93-008-MainStay-Suites.json",
     "acres": 2.9,
     "mainOrdinance": "093-008",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "S",
+      "office": "P",
+      "industry": "",
+      "hotel": "P",
+      "daycare": "",
+      "limits": "Max height 6 stories, Front 25 ft"
+    }
   },
   "PD 84-098": {
     "kind": "pd",
