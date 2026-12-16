@@ -1,0 +1,62 @@
+{
+  "id": "PD 005-014",
+  "originalName": "On the Border",
+  "name": "On the Border",
+  "base": "CG",
+  "legacyBase": "Commercial-1 (C-1)",
+  "family": "commercial",
+  "purpose": "",
+  "uses": [
+    {
+      "name": "Alcohol sales, on-premise consumption",
+      "permission": "S",
+      "text": "Sale of alcoholic beverages for on-premises consumption",
+      "ordinance": "005-014",
+      "page": 4,
+      "quote": "adds the uses of \"sale of alcoholic beverages for on-premises consumption\" and \"brewpub\", subject to the approval of a Special Use Permit"
+    },
+    {
+      "name": "Brewpub, distillery, or winery",
+      "permission": "S",
+      "text": "Brewpub",
+      "note": "The permit is required for a brewpub; distilleries and wineries keep the base district's permission.",
+      "ordinance": "005-014",
+      "page": 4,
+      "quote": "on-premises consumption\" and \"brewpub\", subject to the approval of a Special Use Permit"
+    }
+  ],
+  "dimensions": {},
+  "changesFromBase": {
+    "rows": [
+      {
+        "item": "Sale of alcoholic beverages for on-premises consumption",
+        "permission": {
+          "before": "A",
+          "after": "S"
+        },
+        "ordinance": "005-014",
+        "page": 4
+      },
+      {
+        "item": "Brewpub",
+        "permission": {
+          "before": "P",
+          "after": "S"
+        },
+        "ordinance": "005-014",
+        "page": 4
+      }
+    ]
+  },
+  "history": {
+    "005-014": "Rezoned 1.76 acres from Commercial-1, adding brewpubs and alcohol sales by special use permit"
+  },
+  "ordinances": [
+    {
+      "id": "005-014",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2005/005-014%20-%202005.pdf",
+      "date": "2005-04-12",
+      "description": "Change zoning from C-1 to PD with restaurant; also SUP for the sale of alcoholic beverages for on-premises consumption"
+    }
+  ]
+}

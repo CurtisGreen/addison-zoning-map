@@ -1744,13 +1744,26 @@
   },
   "PD 02-020": {
     "kind": "pd",
-    "name": "",
-    "base": null,
-    "done": false,
-    "file": "PD-02-020.json",
+    "name": "BJ's Restaurant",
+    "base": "CG",
+    "done": true,
+    "file": "PD-02-020-BJ-s-Restaurant.json",
     "acres": 2.3,
     "mainOrdinance": "002-020",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "S",
+      "hotel": "S",
+      "daycare": "P",
+      "limits": "No height limit, Front 25 ft"
+    }
   },
   "PD 004-048": {
     "kind": "pd",
@@ -1777,13 +1790,26 @@
   },
   "PD 005-014": {
     "kind": "pd",
-    "name": "",
-    "base": null,
-    "done": false,
-    "file": "PD-005-014.json",
+    "name": "On the Border",
+    "base": "CG",
+    "done": true,
+    "file": "PD-005-014-On-the-Border.json",
     "acres": 2.1,
     "mainOrdinance": "005-014",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "S",
+      "hotel": "S",
+      "daycare": "P",
+      "limits": "No height limit, Front 25 ft"
+    }
   },
   "PD O23-48": {
     "kind": "pd",

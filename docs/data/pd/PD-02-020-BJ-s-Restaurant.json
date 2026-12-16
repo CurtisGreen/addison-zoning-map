@@ -1,0 +1,62 @@
+{
+  "id": "PD 02-020",
+  "originalName": "BJ's Restaurant",
+  "name": "BJ's Restaurant",
+  "base": "CG",
+  "legacyBase": "Commercial-1 (C-1)",
+  "family": "commercial",
+  "purpose": "",
+  "uses": [
+    {
+      "name": "Alcohol sales, on-premise consumption",
+      "permission": "S",
+      "text": "Sale of alcoholic beverages for on-premises consumption",
+      "ordinance": "002-020",
+      "page": 3,
+      "quote": "adds the uses of \"sale of alcoholic beverages for on-premises consumption\" and \"brewpub\", subject to the approval of a Special Use Permit"
+    },
+    {
+      "name": "Brewpub, distillery, or winery",
+      "permission": "S",
+      "text": "Brewpub",
+      "note": "The permit is required for a brewpub; distilleries and wineries keep the base district's permission.",
+      "ordinance": "002-020",
+      "page": 3,
+      "quote": "on-premises consumption\" and \"brewpub\", subject to the approval of a Special Use Permit"
+    }
+  ],
+  "dimensions": {},
+  "changesFromBase": {
+    "rows": [
+      {
+        "item": "Sale of alcoholic beverages for on-premises consumption",
+        "permission": {
+          "before": "A",
+          "after": "S"
+        },
+        "ordinance": "002-020",
+        "page": 3
+      },
+      {
+        "item": "Brewpub",
+        "permission": {
+          "before": "P",
+          "after": "S"
+        },
+        "ordinance": "002-020",
+        "page": 3
+      }
+    ]
+  },
+  "history": {
+    "002-020": "Rezoned from Commercial-1, adding brewpubs and alcohol sales by special use permit"
+  },
+  "ordinances": [
+    {
+      "id": "002-020",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2002/002-020%20-%202002.pdf",
+      "date": "2002-06-11",
+      "description": "Change from C-1 to PD, with sale of alcoholic beverages for on-premises consumption &  brewpub as allowed uses."
+    }
+  ]
+}
