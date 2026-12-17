@@ -1,0 +1,63 @@
+{
+  "id": "PD 84-100",
+  "ordinances": [
+    {
+      "id": "084-100",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-100%20-%201984.pdf",
+      "date": "1984-12-11",
+      "description": "Changing the zoning from 'I-1' Industrial to 'PD' Planned Development"
+    },
+    {
+      "id": "095-012",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1995/095-012%20-%201995.pdf",
+      "date": "1995-03-14",
+      "description": "Special use permit for a hotel"
+    },
+    {
+      "id": "097-026",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1997/097-026%20-%201997.pdf",
+      "date": "1997-06-10",
+      "description": "Amend ORD 084-100 to provide for revised legal description, development plans & Special Conditions"
+    }
+  ],
+  "originalName": "",
+  "name": "Corporate Centre",
+  "base": null,
+  "family": "commercial",
+  "pdUsesOnly": true,
+  "mustFollowPlan": true,
+  "purpose": "",
+  "uses": [
+    {
+      "text": "Hotel (north lot)",
+      "permission": "S",
+      "ordinance": "095-012",
+      "page": 2,
+      "quote": "grant a special use permit to a hotel"
+    },
+    {
+      "text": "Office building with parking garage (south lot)",
+      "ordinance": "097-026",
+      "page": 7,
+      "quote": "QUORUM OFFICE BUILDING Landscape Plan"
+    }
+  ],
+  "dimensions": {},
+  "otherRequirements": [
+    "An avigation easement to the town is required before development.",
+    "Buildings must cut outside noise by 25 dB, certified by an acoustical expert before the building permit and before occupancy.",
+    {
+      "heading": "Office lot (south)",
+      "items": [
+        "The parking garage must be finished with pre-cast panels on all sides, with no cable.",
+        "The building height must be reduced if an FAA airspace study finds it harms the airspace around the airport.",
+        "The plat must show a mutual access easement from the northern driveway to the hotel lot, for access to the median openings on Quorum Drive."
+      ]
+    }
+  ],
+  "history": {
+    "084-100": "Rezoned 7.1 acres from Industrial to PD, following its development plans",
+    "095-012": "Special use permit for a hotel on the north 3.47 acres",
+    "097-026": "Narrowed the PD to the south 3.63 acres for an office building and garage"
+  }
+}

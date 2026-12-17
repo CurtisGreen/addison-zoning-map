@@ -24,6 +24,7 @@ import gis_api
 DATA = Path(__file__).resolve().parent.parent / "docs" / "data"
 
 TOWN_WIDE_ORDINANCES = {"025-015"}  # O25-015 rezoned the whole town to UDC districts; not PD-specific
+NOT_PD_ORDINANCES = {"092-075"}  # sign exceptions the town map uses as a PD polygon's code
 NOT_PARKS = ("Elmntry",)  # school grounds in the parks layer stay zoned
 # Zones that stay on the map even where the parks layer covers them
 # Ordinances that amend a PD but are missing from the town map's ordinance list for it
@@ -51,6 +52,9 @@ MERGED_ZONES = {
     "PD 12-039": "PD 011-002",
     # Ordinance O26-007 (2026) replaced PD 23-08 with the Addison Junction PD; the town map has not caught up
     "PD 23-08": "PD O26-007",
+    # 086-023 zoned one 3.5-acre tract; the town map codes its south part (15209 and 15215 Addison Road) with 92-075, a
+    # sign exception on Dallas Parkway
+    "PD 92-075": "PD 86-023",
 }
 # Town polygons, by OBJECTID, that the ordinances treat as separate PDs although the town map gives them one ordinance chain
 # (and, for 92 and 198, one code, 96-006; 199 has none). 095-054 and 099-025 each rezoned a piece of the same earlier PD to a
@@ -308,7 +312,7 @@ def main():
         record = feature["properties"]
         district = record["ZONE_UDC"].strip()
         chain = [c.strip() for c in zone_chain(record).split("/")
-                 if c.strip() and ordinance_id_options(c)[0] not in TOWN_WIDE_ORDINANCES]
+                 if c.strip() and ordinance_id_options(c)[0] not in TOWN_WIDE_ORDINANCES | NOT_PD_ORDINANCES]
         pd_code = record["ZONE_CODE"].strip().removeprefix("PD ")
         separate = SEPARATE_PDS.get(record.get("OBJECTID"))
         if separate:

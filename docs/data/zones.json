@@ -1070,13 +1070,28 @@
   },
   "PD 84-100": {
     "kind": "pd",
-    "name": "",
+    "name": "Corporate Centre",
     "base": null,
-    "done": false,
-    "file": "PD-84-100.json",
+    "done": true,
+    "file": "PD-84-100-Corporate-Centre.json",
     "acres": 7.2,
     "mainOrdinance": "084-100",
-    "placeTypes": ["High Intensity Urban Center"]
+    "placeTypes": ["High Intensity Urban Center"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "residentialCode": "P*",
+      "mustFollowPlan": true,
+      "retail": "",
+      "restaurant": "",
+      "office": "P*",
+      "industry": "",
+      "hotel": "S",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD 011-002": {
     "kind": "pd",
@@ -1248,13 +1263,26 @@
   },
   "PD 01-002": {
     "kind": "pd",
-    "name": "",
+    "name": "Plaza at the Quorum II",
     "base": null,
-    "done": false,
-    "file": "PD-01-002.json",
+    "done": true,
+    "file": "PD-01-002-Plaza-at-the-Quorum-II.json",
     "acres": 5.5,
     "mainOrdinance": "001-002",
-    "placeTypes": ["Urban Village", "High Intensity Urban Center"]
+    "placeTypes": ["Urban Village", "High Intensity Urban Center"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "S",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Max height 2.5 stories, Front 25 ft"
+    }
   },
   "PD 760": {
     "kind": "pd",
@@ -1646,6 +1674,29 @@
       "limits": "Max height 6 stories, Front 25 ft"
     }
   },
+  "PD 86-023": {
+    "kind": "pd",
+    "name": "Waterworks Car Wash",
+    "base": null,
+    "done": true,
+    "file": "PD-86-023-Waterworks-Car-Wash.json",
+    "acres": 2.8,
+    "mainOrdinance": "086-023",
+    "placeTypes": ["Aviation and Industry"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": ""
+    }
+  },
   "PD 84-098": {
     "kind": "pd",
     "name": "",
@@ -1973,16 +2024,6 @@
     "mainOrdinance": "085-049",
     "placeTypes": ["Aviation and Industry"]
   },
-  "PD 86-023": {
-    "kind": "pd",
-    "name": "",
-    "base": null,
-    "done": false,
-    "file": "PD-86-023.json",
-    "acres": 1.5,
-    "mainOrdinance": "086-023",
-    "placeTypes": ["Aviation and Industry"]
-  },
   "PD O21-037": {
     "kind": "pd",
     "name": "Frost Bank",
@@ -2052,16 +2093,6 @@
       "daycare": "",
       "limits": "Max height 6 stories, Front 25 ft"
     }
-  },
-  "PD 92-075": {
-    "kind": "pd",
-    "name": "",
-    "base": null,
-    "done": false,
-    "file": "PD-92-075.json",
-    "acres": 1.3,
-    "mainOrdinance": "092-075",
-    "placeTypes": ["Aviation and Industry"]
   },
   "PD 84-027": {
     "kind": "pd",
@@ -2220,13 +2251,26 @@
   },
   "PD 91-025": {
     "kind": "pd",
-    "name": "",
+    "name": "The Quarter",
     "base": null,
-    "done": false,
-    "file": "PD-91-025.json",
+    "done": true,
+    "file": "PD-91-025-The-Quarter.json",
     "acres": 0.7,
     "mainOrdinance": "091-025",
-    "placeTypes": ["Aviation and Industry"]
+    "placeTypes": ["Aviation and Industry"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "S",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD 84-067": {
     "kind": "pd",

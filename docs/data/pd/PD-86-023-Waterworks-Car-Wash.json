@@ -1,0 +1,103 @@
+{
+  "id": "PD 86-023",
+  "ordinances": [
+    {
+      "id": "086-023",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1986/086-023%20-%201986.pdf",
+      "date": "1986-03-11",
+      "description": "Change zoning from Industrial to Planned Development"
+    },
+    {
+      "id": "086-024",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1986/086-024%20-%201986.pdf",
+      "date": "1986-03-11",
+      "description": "Special Use Permit for a gasoline station"
+    },
+    {
+      "id": "087-032",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1987/087-032%20-%201987.pdf",
+      "date": "1987-06-09",
+      "description": "Amendment to a Planned Development (PD) - amend ORD 086-023"
+    },
+    {
+      "id": "087-033",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1987/087-033%20-%201987.pdf",
+      "date": "1987-06-09",
+      "description": "Amending (Ord. 086-084), For a car wash and gasoline service station"
+    },
+    {
+      "id": "087-034",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1987/087-034%20-%201987.pdf",
+      "date": "1987-06-09",
+      "description": "SUP for a restaurant"
+    },
+    {
+      "id": "088-003",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1988/088-003%20-%201988.pdf",
+      "date": "1988-01-12",
+      "description": "Amendment to a Planned Development (PD) - amend ORD 086-023, is hereby amended by providing for new development plans"
+    },
+    {
+      "id": "090-007",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1990/090-007%20-%201990.pdf",
+      "date": "1990-02-13",
+      "description": "Amendment to a Planned Development (PD) - amend ORD 088-003 & 086-023"
+    },
+    {
+      "id": "091-014",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1991/091-014%20-%201991.pdf",
+      "date": "1990-04-09",
+      "description": "Amendment to a Planned Development (PD) - amend ORD 088-003 & 086-023 add an additional use: hair and manicure salon."
+    }
+  ],
+  "originalName": "Waterworks Car Wash",
+  "name": "Waterworks Car Wash",
+  "base": null,
+  "family": "commercial",
+  "pdUsesOnly": true,
+  "purpose": "",
+  "acresWithRoads": 3.5,
+  "uses": [
+    {
+      "text": "Restaurant",
+      "ordinance": "091-014",
+      "page": 2,
+      "quote": "or converted to any use other than: Restaurant"
+    },
+    {
+      "text": "Office",
+      "ordinance": "091-014",
+      "page": 2,
+      "quote": "Restaurant. 2. Office."
+    },
+    {
+      "text": "Car wash",
+      "ordinance": "091-014",
+      "page": 2,
+      "quote": "3. Car Wash."
+    },
+    {
+      "text": "Automotive service and repair",
+      "ordinance": "091-014",
+      "page": 2,
+      "quote": "Automotive Service and Repair."
+    },
+    {
+      "text": "Hair and manicure salon",
+      "ordinance": "091-014",
+      "page": 2,
+      "quote": "Hair and Manicure Salon."
+    }
+  ],
+  "dimensions": {},
+  "history": {
+    "086-023": "Rezoned 3.5 acres from Industrial to PD for restaurants, office, and car wash",
+    "086-024": "Special use permit for a gasoline station on the whole tract",
+    "087-032": "Car wash site plan with extra requirements, later repealed by 088-003",
+    "087-033": "Updated the gasoline station permit's site plan",
+    "087-034": "Restaurant permit for up to 1,380 sq ft, banning dancing and gaming machines",
+    "088-003": "New development plans; uses limited to restaurant, office, car wash, and auto repair",
+    "090-007": "Replaced the special conditions with a $3,000 letter of credit for replanting",
+    "091-014": "Added hair and manicure salon to the allowed uses"
+  }
+}

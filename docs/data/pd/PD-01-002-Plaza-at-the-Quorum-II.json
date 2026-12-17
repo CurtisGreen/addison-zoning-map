@@ -1,0 +1,384 @@
+{
+  "id": "PD 01-002",
+  "ordinances": [
+    {
+      "id": "001-002",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2001/001-002%20-%202001.pdf",
+      "date": "2001-01-09",
+      "description": "Change zoning from local retail (LR) to a Planned Development (PD)"
+    },
+    {
+      "id": "010-039",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2010/010-039%20SUP%20for%207-11.pdf",
+      "date": "2010-11-09",
+      "description": "SUP for a convenience store"
+    },
+    {
+      "id": "011-016",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2011/011-016%20SUP%20Beer_Wine%20Sales%207-11%204900%20Belt%20Line%20Road.pdf",
+      "date": "2011-03-08",
+      "description": "Amend PD ORD 001-002 to allow for sale of beer and wine for off-premises consumption only"
+    }
+  ],
+  "originalName": "Plaza at the Quorum II",
+  "name": "Plaza at the Quorum II",
+  "base": null,
+  "legacyBase": "Local Retail (LR)",
+  "legacyUdc": "CL",
+  "family": "commercial",
+  "pdUsesOnly": true,
+  "purpose": "",
+  "uses": [
+    {
+      "text": "Antique shop",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Antique shop Aquarium Art gallery"
+    },
+    {
+      "text": "Aquarium",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Aquarium Art gallery Automotive"
+    },
+    {
+      "text": "Art gallery",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Art gallery Automotive goods"
+    },
+    {
+      "text": "Automotive goods, retail sales only",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Automotive goods, retail sales only"
+    },
+    {
+      "text": "Automotive service (K-Mart store only)",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Automotive service, limited to the K-Mart store only"
+    },
+    {
+      "text": "Bakery, retail sales only",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Bakery, retail sales only"
+    },
+    {
+      "text": "Bank, office, wholesale sales office or sample room",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Bank, office, wholesale sales office or sample room"
+    },
+    {
+      "text": "Barber and beauty shop",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Barber and beauty shops"
+    },
+    {
+      "text": "Bird and pet shop, retail",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Bird and pet shops, retail"
+    },
+    {
+      "text": "Book or stationery store",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Book or stationery store"
+    },
+    {
+      "text": "Camera shop",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Camera shop Candy, cigars"
+    },
+    {
+      "text": "Candy, cigars and tobacco, retail sales only",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Candy, cigars and tobaccos, retail sales only"
+    },
+    {
+      "text": "Caterer and wedding service, offices only",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Caterer and wedding service, offices only"
+    },
+    {
+      "text": "Cleaning, dyeing and laundry pick-up station",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Cleaning, dyeing and laundry pick-up station for receiving and delivery of articles to be cleaned"
+    },
+    {
+      "text": "Cleaning and pressing shop (up to 6,000 sq ft)",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Cleaning and pressing shops having an area of not more than 6,000 square feet"
+    },
+    {
+      "text": "Curtain cleaning shop (up to 6,000 sq ft)",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Curtain cleaning shop having an area of not more than 6,000 square feet"
+    },
+    {
+      "text": "Department store, novelty or variety shop, retail sales only",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Department store, novelty or variety shop, retail sales only"
+    },
+    {
+      "text": "Drug store, retail sales only",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Drug store, retail sales only"
+    },
+    {
+      "text": "Florist, retail sales only",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Florist, retail sales only"
+    },
+    {
+      "text": "Furniture store, retail only",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Furniture store, retail only"
+    },
+    {
+      "text": "Grocery store, retail sales only",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Grocery store, retail sales only"
+    },
+    {
+      "text": "Hardware, sporting goods, toys, paints, wallpaper, clothing, retail sales only",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Hardware, sporting goods, toys, paints, wallpaper, clothing, retail sales only"
+    },
+    {
+      "text": "Household and office furniture, furnishings and appliances, retail only",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Household and office furniture, furnishings, and appliances, retail only"
+    },
+    {
+      "text": "Job printing",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Job printing Jewelry, optical goods"
+    },
+    {
+      "text": "Jewelry, optical goods, photographic supplies, retail sales only",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Jewelry, optical goods, photographic supplies, retail sales only"
+    },
+    {
+      "text": "Library, rental",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "retail sales only Library, rental Meat market"
+    },
+    {
+      "text": "Meat market, retail sales only",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Meat market, retail sales only"
+    },
+    {
+      "text": "Office building",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Office building Photographers or artists studio"
+    },
+    {
+      "text": "Photographer's or artist's studio",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Photographers or artists studio"
+    },
+    {
+      "text": "Parking lot, passenger cars and trucks under 1 ton only",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "passenger cars and trucks of less than one (1) ton capacity only"
+    },
+    {
+      "text": "Professional offices for architect, attorney, engineer and real estate",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Professional offices for architect, attorney, engineer, and real estate"
+    },
+    {
+      "text": "Piano and musical instruments, retail sales only",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Piano and musical instruments, retail sales only"
+    },
+    {
+      "text": "Restaurant, with or without alcohol for on-premises consumption",
+      "permission": "S",
+      "ordinance": "011-016",
+      "page": 2,
+      "quote": "Restaurant with or without sale of alcohol for on-premises consumption (subject to Special Use Permit approval)"
+    },
+    {
+      "text": "Retail shop for custom work or making articles sold on the premises",
+      "ordinance": "011-016",
+      "page": 3,
+      "quote": "Retail store/shop for custom work or the making of articles to be sold for retail on the premises"
+    },
+    {
+      "text": "Sale of beer and wine for off-premises consumption only",
+      "permission": "S",
+      "ordinance": "011-016",
+      "page": 3,
+      "quote": "Sale of beer and wine for off-premises consumption only (subject to Special Use Permit approval)"
+    },
+    {
+      "text": "Seamstress, dressmaker or tailor",
+      "ordinance": "011-016",
+      "page": 3,
+      "quote": "Seamstress, dressmaker or tailor"
+    },
+    {
+      "text": "Shoe repair shop, retail sales only",
+      "ordinance": "011-016",
+      "page": 3,
+      "quote": "Shoe repair shop, retail sales only"
+    },
+    {
+      "text": "Studio for dance, music, drama, health and reducing",
+      "ordinance": "011-016",
+      "page": 3,
+      "quote": "Studios, dance, music, drama, health, reducing"
+    },
+    {
+      "text": "Studio for the display and sale of glass, china, art objects, cloth and draperies",
+      "ordinance": "011-016",
+      "page": 3,
+      "quote": "Studio for the display and sale of glass, china, art objects, cloth and draperies"
+    },
+    {
+      "text": "Taxi stand",
+      "ordinance": "011-016",
+      "page": 3,
+      "quote": "Taxi stand Video stores"
+    },
+    {
+      "text": "Video store, sales and rental of video cassettes and players",
+      "ordinance": "011-016",
+      "page": 3,
+      "quote": "Video stores, sales and rental of video cassettes and players"
+    },
+    {
+      "text": "Washateria (self-service)",
+      "ordinance": "011-016",
+      "page": 3,
+      "quote": "Washateria, equipped with automatic washing machines of the type customarily found in a home"
+    },
+    {
+      "text": "Wearing apparel, including clothing, shoes, hats, millinery and accessories",
+      "ordinance": "011-016",
+      "page": 3,
+      "quote": "Wearing apparel, including clothing, shoes, hats, millinery and accessories"
+    },
+    {
+      "text": "Accessory buildings and uses",
+      "permission": "A",
+      "ordinance": "011-016",
+      "page": 3,
+      "quote": "Accessory buildings and uses customarily incident to the above uses"
+    },
+    {
+      "text": "Convenience store",
+      "permission": "S",
+      "ordinance": "010-039",
+      "page": 3,
+      "quote": "CASE NO 1608 SUP 7-Eleven Convenience Stores"
+    }
+  ],
+  "dimensions": {
+    "heightMaxStories": {
+      "value": 2.5,
+      "ordinance": "001-002",
+      "page": 5,
+      "quote": "No building or structure shall exceed two and one half (2 1/2) stories in height."
+    },
+    "frontSetbackMin": {
+      "value": 25,
+      "ordinance": "001-002",
+      "page": 5,
+      "quote": "The minimum required front yard is twenty-five (25) feet, such distance shall be measured from the property line."
+    },
+    "sideSetbackMin": {
+      "value": {
+        "Next to a street": 25
+      },
+      "ordinance": "001-002",
+      "page": 5,
+      "quote": "On a corner lot, a side yard of twenty-five (25) feet shall be required on the side street."
+    },
+    "rearSetbackMin": {
+      "value": "none",
+      "ordinance": "001-002",
+      "page": 5,
+      "quote": "There is no minimum required rear yard."
+    },
+    "masonryAllWallsMin": {
+      "value": 80,
+      "ordinance": "001-002",
+      "page": 6,
+      "quote": "At least eighty (80) per cent of the exterior walls of all structures shall be of masonry materials."
+    }
+  },
+  "parking": [
+    {
+      "use": "Restaurant",
+      "requirement": "6.2 per 1,000 sq ft",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 160,
+          "unit": "sq ft"
+        }
+      ],
+      "ordinance": "001-002",
+      "page": 5,
+      "quote": "Restaurant: 1 space per 160 square feet"
+    },
+    {
+      "use": "Restaurant with designated valet parking",
+      "requirement": "10 per 1,000 sq ft",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 100,
+          "unit": "sq ft"
+        }
+      ],
+      "ordinance": "001-002",
+      "page": 5,
+      "quote": "designated valet parking: 1 space per 100 square feet"
+    }
+  ],
+  "otherRequirements": [
+    "Front and side walls must be brick or stone veneer.",
+    "Outside sales and promotions need a permit, for up to 14 days a year and two permits per business a year, on a sidewalk within 10 ft of the building. Sales during special events need a permit at least 10 days ahead.",
+    "Loading areas must be screened.",
+    "Long-term outside storage is prohibited.",
+    "Mechanical equipment must be screened, must not disturb neighbors, and must not be visible from any public street.",
+    "Refuse containers must sit on a reinforced concrete pad, screened from public rights-of-way by walls of an attractive material."
+  ],
+  "history": {
+    "001-002": "Rezoned 5.7 acres from Local Retail to a 2.5-story retail and office PD",
+    "010-039": "Special use permit for a 7-Eleven convenience store",
+    "011-016": "Replaced the use list; adds off-premises beer and wine sales by permit"
+  }
+}
