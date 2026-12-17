@@ -41,6 +41,8 @@ Each ordinance says the property must follow its attached development plans, but
 | Development plan approval for Tract II (the lot south of Sojourn Dr), if one exists                                                                                                 | PD 829     | 009-004 bars developing Tract II until a development plan is approved after public hearings; 012-039's Exhibit D concept plan shows a surface lot there, but the town map has no later ordinance or plan for it                                                                                                                                                                     |
 | Missing page of ordinance 010-039 (7-Eleven convenience store permit)                                                                                                               | PD 01-002  | The PDF jumps from "grant a special use permit" (page 1) to the middle of the legal description (page 2); the rest of Section 1, and any conditions, would be on the missing page                                                                                                                                                                                                   |
 | Ordinance or variance allowing the 9-story office building at 14901 Quorum Dr                                                                                                       | PD 760     | 081-760 sets only Local Retail (LR) standards, with no height rule of its own; no height variance or ordinance for 14901 Quorum Dr is on the town map (the Board of Zoning Adjustment layer has one only for 14881 Quorum Dr, BZA-032). The 1981 LR height limit is also unconfirmed: check the Comprehensive Zoning Ordinance of 1981, BZA records and the building permit         |
+| 081-666                                                                                                                                                                             | PD 566     | Town document server at a guessed URL (1981/666 - 1981.pdf); the town map codes this PD as 566 by mistake (566 is the 1980 electrical code)                                                                                                                                                                                                                                         |
+| 081-667                                                                                                                                                                             | PD 566     | Town document server at a guessed URL (1981/667 - 1981.pdf); cited by 086-014 and 014-018                                                                                                                                                                                                                                                                                           |
 
 ## Codes in the zoning layer that match no ordinance
 
@@ -49,7 +51,6 @@ Probably old-style numbers or typos in the town data. Check what each one is.
 | PD         | Code   |
 | ---------- | ------ |
 | PD 007-034 | 84     |
-| PD 566     | 566    |
 | PD 86-023  | O      |
 | PD 92-058  | 92-058 |
 | PD O16-003 | O25    |

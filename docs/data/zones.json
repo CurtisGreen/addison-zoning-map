@@ -1164,13 +1164,26 @@
   },
   "PD 566": {
     "kind": "pd",
-    "name": "",
+    "name": "Marriott Hotel",
     "base": null,
-    "done": false,
-    "file": "PD-566.json",
+    "done": true,
+    "file": "PD-566-Marriott-Hotel.json",
     "acres": 6.2,
     "mainOrdinance": null,
-    "placeTypes": ["High Intensity Urban Center"]
+    "placeTypes": ["High Intensity Urban Center"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "",
+      "hotel": "P",
+      "daycare": "",
+      "limits": "Front 25–125 ft"
+    }
   },
   "PD O26-034": {
     "kind": "pd",

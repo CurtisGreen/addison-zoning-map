@@ -1,0 +1,215 @@
+{
+  "id": "PD 566",
+  "ordinances": [
+    {
+      "id": "081-666",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1981/666%20-%201981.pdf",
+      "date": "1981-04-14",
+      "description": "Change zoning from Industrial (I-1) to Planned Development (PD) No. 20 for the Marriott Hotel"
+    },
+    {
+      "id": "081-667",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1981/667%20-%201981.pdf",
+      "date": "1981-04-14",
+      "description": "Special use permit for three restaurants with alcohol sales for on-premises consumption in the Marriott Hotel"
+    },
+    {
+      "id": "086-014",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1986/086-014%20-%201986.pdf",
+      "date": "1986-02-11",
+      "description": "SUP to add 8385 square feet to the total area allowed for restaurant uses and the sale of alcoholic beverages"
+    },
+    {
+      "id": "094-022",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1994/094-022%20-%201994.pdf",
+      "date": "1994-04-12",
+      "description": "Special use permit for a billiard hall"
+    },
+    {
+      "id": "014-018",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2014/O14-018%20Amending%20Zoning%20to%20Allow%20Marriott%20Convert%20Pool%20to%20Ballroom.pdf",
+      "date": "2014-04-08",
+      "description": "Amending PD 666 to removal of the swimming pool facility thereon and the addition in its place of additional meeting space."
+    }
+  ],
+  "originalName": "Marriott Hotel",
+  "name": "Marriott Hotel",
+  "base": null,
+  "pdUsesOnly": true,
+  "family": "commercial",
+  "purpose": "",
+  "uses": [
+    {
+      "text": "Office",
+      "ordinance": "081-666",
+      "page": 2,
+      "quote": "Office 2. Hotel (including related restaurants"
+    },
+    {
+      "text": "Hotel (including related restaurants, alcoholic beverage sales, and retail sales facilities)",
+      "ordinance": "081-666",
+      "page": 2,
+      "quote": "Hotel (including related restaurants, alcoholic beverage sales"
+    },
+    {
+      "text": "General retail",
+      "ordinance": "081-666",
+      "page": 3,
+      "quote": "3. General retail;"
+    },
+    {
+      "text": "Restaurant (including related alcoholic beverage sales for on-premises consumption)",
+      "ordinance": "081-666",
+      "page": 3,
+      "quote": "Restaurant (including related alcoholic beverage sales for on premises consumption)"
+    },
+    {
+      "text": "Surface parking to meet off-street parking requirements",
+      "ordinance": "081-666",
+      "page": 3,
+      "quote": "Surface parking to meet off-street parking requirements"
+    },
+    {
+      "text": "Parking structure to meet off-street parking requirements",
+      "ordinance": "081-666",
+      "page": 3,
+      "quote": "Parking structure to meet off-street parking requirements"
+    },
+    {
+      "text": "Access, utility, and drainage easements",
+      "ordinance": "081-666",
+      "page": 3,
+      "quote": "Access, utility, and drainage easements"
+    },
+    {
+      "text": "Accessory buildings, equipment, and uses customarily incident to the above uses",
+      "ordinance": "081-666",
+      "page": 3,
+      "quote": "Accessory buildings, equipment, and uses customarily"
+    },
+    {
+      "text": "Exterior recreational facilities",
+      "ordinance": "081-666",
+      "page": 3,
+      "quote": "9. Exterior recreational facilities."
+    },
+    {
+      "text": "Billiard hall (one pool table)",
+      "permission": "S",
+      "ordinance": "094-022",
+      "page": 3,
+      "quote": "the billiard hall shall be limited to one pool table"
+    }
+  ],
+  "dimensions": {
+    "frontSetbackMin": {
+      "value": {
+        "Dallas Parkway (from its center line)": 125,
+        "Major access drive": 25
+      },
+      "ordinance": "081-666",
+      "page": 3,
+      "quote": "125 feet from the center line of Dallas Parkway"
+    },
+    "sideSetbackMin": {
+      "value": 10,
+      "ordinance": "081-666",
+      "page": 3,
+      "quote": "Minimum 10 feet side yard set-back"
+    },
+    "lotCoverageMax": {
+      "value": 75,
+      "ordinance": "081-666",
+      "page": 3,
+      "quote": "Maximum land coverage for any use shall be 75%"
+    }
+  },
+  "parking": [
+    {
+      "use": "Office",
+      "requirement": "3.3 per 1,000 sq ft net floor area",
+      "rates": [{ "spaces": 1, "per": 300, "unit": "sq ft net floor area" }],
+      "ordinance": "081-666",
+      "page": 3,
+      "quote": "space for each 300 square feet of net floor"
+    },
+    {
+      "use": "Hotel guest rooms",
+      "requirement": "1 per guest room",
+      "rates": [{ "spaces": 1, "per": 1, "unit": "guest room" }],
+      "ordinance": "081-666",
+      "page": 4,
+      "quote": "One space per each guest room"
+    },
+    {
+      "use": "Hotel meeting areas",
+      "requirement": "10 per 1,000 sq ft net floor area",
+      "rates": [{ "spaces": 1, "per": 100, "unit": "sq ft net floor area" }],
+      "ordinance": "081-666",
+      "page": 4,
+      "quote": "One space per each 100 square feet of net floor area in meeting areas"
+    },
+    {
+      "use": "Hotel dining rooms and cocktail lounges",
+      "requirement": "10 per 1,000 sq ft net floor area",
+      "rates": [{ "spaces": 1, "per": 100, "unit": "sq ft net floor area" }],
+      "ordinance": "081-666",
+      "page": 4,
+      "quote": "One space per each 100 square feet of net floor area in dining rooms"
+    },
+    {
+      "use": "Hotel sales and retail areas",
+      "requirement": "5 per 1,000 sq ft",
+      "rates": [{ "spaces": 1, "per": 200, "unit": "sq ft" }],
+      "ordinance": "081-666",
+      "page": 4,
+      "quote": "space for 200 sq. ft. for sales & retail areas"
+    },
+    {
+      "use": "General retail",
+      "requirement": "5 per 1,000 sq ft floor area",
+      "rates": [{ "spaces": 1, "per": 200, "unit": "sq ft floor area" }],
+      "ordinance": "081-666",
+      "page": 4,
+      "quote": "one space per each 200 square feet of floor area"
+    },
+    {
+      "use": "Restaurants",
+      "requirement": "10 per 1,000 sq ft floor area",
+      "rates": [{ "spaces": 1, "per": 100, "unit": "sq ft floor area" }],
+      "ordinance": "081-666",
+      "page": 4,
+      "quote": "ratio of one space per each 100 square feet of floor area"
+    }
+  ],
+  "sectionNotes": {
+    "parking": "The retail and restaurant ratios do not apply to facilities inside an office building or hotel, and a hotel needs no spaces for its sundries shop, malls, atriums, patios, lobbies or circulation areas."
+  },
+  "otherRequirements": [
+    "No structure, including mechanical penthouses and antennas, may exceed the height the FAA allows.",
+    "All driveways, parking areas, access easements and walkways must be illuminated.",
+    "All building sides must be faced with face brick, stone, concrete, aluminum, glass or similar quality face materials.",
+    "Wood frame construction of exterior walls is prohibited.",
+    "All public and private utilities must be underground.",
+    "Mechanical equipment must be located and screened so it does not disturb occupants of adjoining buildings.",
+    "Refuse containers must be screened from public streets by a solid fence or wall at least 6 ft high.",
+    "Landscaping is required on every site within 180 days of first occupancy or completion of the buildings, with automatic underground sprinklers for landscaped areas.",
+    {
+      "heading": "Hotel restaurants and alcohol sales (special use permit)",
+      "items": [
+        "Restaurants and alcohol sales for on-premises consumption are limited to the area outlined on the site plan, up to 273,385 sq ft.",
+        "Alcohol may be sold only in restaurants that get at least 60% of gross revenue from food, and the bookkeeping records must be open to the Town for inspection.",
+        "All signs must be shown on the elevation drawings, and signs may advertise alcohol sales only as state law and the Town's sign rules allow.",
+        "Gaming devices such as pool tables and pinball machines are prohibited, except music machines and one pool table in the billiard hall.",
+        "Dancing is prohibited where alcohol is sold or served."
+      ]
+    }
+  ],
+  "history": {
+    "081-666": "Rezoned 7 acres from Industrial (I-1) to PD No. 20 for a hotel, office and retail",
+    "081-667": "Allowed three hotel restaurants with alcohol sales in up to 265,000 sq ft",
+    "086-014": "Enlarged the hotel's restaurant and alcohol area to 273,385 sq ft",
+    "094-022": "Allowed a billiard hall with one pool table in the hotel",
+    "014-018": "Replaced the hotel's indoor pool with about 3,000 sq ft of meeting space"
+  }
+}
