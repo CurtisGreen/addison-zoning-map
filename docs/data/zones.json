@@ -1419,13 +1419,26 @@
   },
   "PD 95-011": {
     "kind": "pd",
-    "name": "",
+    "name": "La Quinta",
     "base": null,
-    "done": false,
-    "file": "PD-95-011.json",
+    "done": true,
+    "file": "PD-95-011-La-Quinta.json",
     "acres": 4.2,
     "mainOrdinance": "095-011",
-    "placeTypes": ["Inwood Innovation Area"]
+    "placeTypes": ["Inwood Innovation Area"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "",
+      "industry": "",
+      "hotel": "P",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD 626": {
     "kind": "pd",
