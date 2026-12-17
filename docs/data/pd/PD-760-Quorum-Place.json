@@ -1,0 +1,23 @@
+{
+  "id": "PD 760",
+  "ordinances": [
+    {
+      "id": "081-760",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1981/760%20-%201981.pdf",
+      "date": "1981-12-22",
+      "description": "Change zoning from Industrial to Planned Development (PD), allowing local retail uses"
+    }
+  ],
+  "originalName": "Commerce Parkway Bank Building",
+  "name": "Quorum Place",
+  "base": "CL",
+  "legacyBase": "Local Retail (LR)",
+  "purpose": "",
+  "curtisNotes": "The current office building is 9 stories but zoning doesn't allow that height, so an ordinance is probably missing.",
+  "uses": [],
+  "dimensions": {},
+  "otherRequirements": [],
+  "history": {
+    "081-760": "Rezoned Industrial land to a PD with Local Retail (LR) uses and standards"
+  }
+}
