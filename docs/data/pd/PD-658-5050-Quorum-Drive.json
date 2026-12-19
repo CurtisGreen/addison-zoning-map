@@ -1,0 +1,185 @@
+{
+  "id": "PD 658",
+  "originalName": "5050 Quorum Drive",
+  "name": "5050 Quorum Drive",
+  "base": null,
+  "family": "commercial",
+  "purpose": "",
+  "uses": [
+    {
+      "text": "Office",
+      "ordinance": "080-658",
+      "page": 3,
+      "quote": "Office 2. Hotel (including related restaurants"
+    },
+    {
+      "text": "Hotel (including related restaurants, alcoholic beverage sales, and retail sales facilities)",
+      "ordinance": "080-658",
+      "page": 3,
+      "quote": "Hotel (including related restaurants, alcoholic beverage sales, and retail sales facilities)"
+    },
+    {
+      "text": "General retail",
+      "ordinance": "080-658",
+      "page": 3,
+      "quote": "3. General retail"
+    },
+    {
+      "text": "Restaurant (including related alcoholic beverage sales for on premises consumption)",
+      "ordinance": "080-658",
+      "page": 3,
+      "quote": "Restaurant (including related alcoholic beverage sales for on premises consumption)"
+    },
+    {
+      "text": "Accessory buildings, equipment, and uses customarily incident to the above uses",
+      "ordinance": "080-658",
+      "page": 3,
+      "quote": "Accessory buildings, equipment, and uses customarily incident to the above uses"
+    },
+    {
+      "text": "Motor bank facilities",
+      "ordinance": "080-658",
+      "page": 3,
+      "quote": "9. Motor bank facilities"
+    }
+  ],
+  "dimensions": {
+    "frontSetbackMin": {
+      "value": {
+        "Dallas Parkway (from its center line)": 125,
+        "Major access drive": 25
+      },
+      "ordinance": "080-658",
+      "page": 3,
+      "quote": "125 feet from the center line of Dallas Parkway"
+    },
+    "sideSetbackMin": {
+      "value": 10,
+      "ordinance": "080-658",
+      "page": 3,
+      "quote": "Minimum 10 feet side yard set-back"
+    },
+    "rearSetbackMin": {
+      "value": 10,
+      "ordinance": "080-658",
+      "page": 3,
+      "quote": "Minimum 10 feet rear yard set-back"
+    },
+    "lotCoverageMax": {
+      "value": 75,
+      "ordinance": "080-658",
+      "page": 3,
+      "quote": "Maximum land coverage for any use shall be 75%"
+    }
+  },
+  "parking": [
+    {
+      "use": "Office",
+      "requirement": "3.3 per 1,000 sq ft net floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 300,
+          "unit": "sq ft net floor area"
+        }
+      ],
+      "ordinance": "080-658",
+      "page": 3,
+      "quote": "space for each 300 square feet of net floor"
+    },
+    {
+      "use": "Hotel guest rooms",
+      "requirement": "1 per guest room",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 1,
+          "unit": "guest room"
+        }
+      ],
+      "ordinance": "080-658",
+      "page": 4,
+      "quote": "One space per each guest room"
+    },
+    {
+      "use": "Hotel meeting areas",
+      "requirement": "10 per 1,000 sq ft net floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 100,
+          "unit": "sq ft net floor area"
+        }
+      ],
+      "ordinance": "080-658",
+      "page": 4,
+      "quote": "each 100 square feet of net floor area in meeting areas"
+    },
+    {
+      "use": "Hotel dining rooms and cocktail lounges",
+      "requirement": "10 per 1,000 sq ft net floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 100,
+          "unit": "sq ft net floor area"
+        }
+      ],
+      "ordinance": "080-658",
+      "page": 4,
+      "quote": "each 100 square feet of net floor area in dining rooms and cocktail lounges"
+    },
+    {
+      "use": "General retail",
+      "requirement": "5 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 200,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "080-658",
+      "page": 4,
+      "quote": "one space per each 200 square feet of floor area"
+    },
+    {
+      "use": "Restaurants",
+      "requirement": "10 per 1,000 sq ft floor area",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 100,
+          "unit": "sq ft floor area"
+        }
+      ],
+      "ordinance": "080-658",
+      "page": 4,
+      "quote": "ratio of one space per each 100 square feet of floor area"
+    }
+  ],
+  "sectionNotes": {
+    "parking": "The retail ratio does not apply inside an office building or hotel, and the restaurant ratio does not apply inside a hotel. A hotel needs no spaces for its sundries shop, malls, atriums, patios, lobbies or circulation areas."
+  },
+  "otherRequirements": [
+    "No structure, including mechanical penthouses and antennas, may exceed the height the FAA allows.",
+    "All driveways, parking areas, access easements and walkways must be illuminated.",
+    "All building sides must be faced with face brick, stone, concrete, aluminum, glass or similar quality face materials.",
+    "Wood frame construction of exterior walls is prohibited.",
+    "All public and private utilities must be underground.",
+    "Mechanical equipment must be located and screened so it does not disturb occupants of adjoining buildings.",
+    "Refuse containers must be screened from public streets by a solid fence or wall at least 6 ft high.",
+    "Landscaping is required on every site within 180 days of first occupancy or completion of the buildings, with automatic underground sprinklers for landscaped areas."
+  ],
+  "history": {
+    "080-658": "Rezoned 4.441 acres from Industrial to PD for office, hotel, retail, and motor banks"
+  },
+  "ordinances": [
+    {
+      "id": "080-658",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1981/658%20-%201981.pdf",
+      "date": "1981-02-10",
+      "description": "Change zoning from Industrial (I-1) to Planned Development (PD)"
+    }
+  ]
+}
