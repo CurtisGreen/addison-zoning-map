@@ -1823,13 +1823,26 @@
   },
   "PD 84-095": {
     "kind": "pd",
-    "name": "",
+    "name": "The Landmark",
     "base": null,
-    "done": false,
-    "file": "PD-84-095.json",
+    "done": true,
+    "file": "PD-84-095-The-Landmark.json",
     "acres": 2.4,
     "mainOrdinance": "084-095",
-    "placeTypes": ["High Intensity Urban Center"]
+    "placeTypes": ["High Intensity Urban Center"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "S",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD 02-020": {
     "kind": "pd",

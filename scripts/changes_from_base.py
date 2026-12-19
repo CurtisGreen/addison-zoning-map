@@ -67,7 +67,7 @@ def evidence(entry):
 
 
 def use_rows(pd, base):
-    if pd.get("pdUsesOnly") or pd.get("mustFollowPlan"):  # shown once, under Allowed uses
+    if not pd.get("base") or pd.get("pdUsesOnly") or pd.get("mustFollowPlan"):  # shown once, under Allowed uses
         return []
     rows, seen = [], set()
     for use in pd.get("uses", []):
@@ -76,12 +76,8 @@ def use_rows(pd, base):
         if key in seen:
             continue
         seen.add(key)
-        after = permission
-        states = {"after": after}
-        if pd.get("base"):
-            before = base["districts"][pd["base"]]["uses"].get(use.get("name"), "none")
-            states = {"before": before, "after": after}
-        rows.append({"item": key[0], "permission": states, **evidence(use)})
+        before = base["districts"][pd["base"]]["uses"].get(use.get("name"), "none")
+        rows.append({"item": key[0], "permission": {"before": before, "after": permission}, **evidence(use)})
     return rows
 
 

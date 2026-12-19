@@ -328,6 +328,9 @@ def check_changes_table(pd_data, base, ordinance_ids, pages_by_ordinance, errors
         if expected is not None:
             errors.append(f"changesFromBase is missing: run python scripts/changes_from_base.py --write \"{pd_data['id']}\"")
         return
+    if not pd_data.get("base"):
+        errors.append("changesFromBase needs a base district: delete it and list the uses with pdUsesOnly")
+        return
 
     def check_source(label, row):
         ordinance_id, page = row.get("ordinance"), row.get("page")
@@ -341,8 +344,8 @@ def check_changes_table(pd_data, base, ordinance_ids, pages_by_ordinance, errors
                 errors.append(f"{label}: page {page} is outside 1-{len(pages)}")
 
     def check_change(label, entry):
-        if not isinstance(entry, dict) or not isinstance(entry.get("after"), str) or not isinstance(entry.get("before", ""), str):
-            errors.append(f"{label}: needs text `after` and, with a base district, text `before`")
+        if not isinstance(entry, dict) or not isinstance(entry.get("after"), str) or not isinstance(entry.get("before"), str):
+            errors.append(f"{label}: needs text `before` and `after`")
 
     for i, row in enumerate(table.get("rows", [])):
         label = f"changesFromBase.rows[{i}] {row.get('item')!r}"
@@ -352,9 +355,9 @@ def check_changes_table(pd_data, base, ordinance_ids, pages_by_ordinance, errors
             errors.append(f"{label}: needs exactly one of `permission` (a use) or `change` (text)")
         elif "permission" in row:
             codes = PERMISSIONS | {"none", "P*"}
-            if not set(row["permission"]) <= {"before", "after"} or row["permission"].get("after") not in codes \
-                    or row["permission"].get("before", "none") not in codes:
-                errors.append(f"{label}: permission needs `after` and optionally `before`, each one of {sorted(codes)}")
+            if set(row["permission"]) != {"before", "after"} or row["permission"]["after"] not in codes \
+                    or row["permission"]["before"] not in codes:
+                errors.append(f"{label}: permission needs `before` and `after`, each one of {sorted(codes)}")
         else:
             check_change(label, row["change"])
         check_source(label, row)
@@ -523,6 +526,8 @@ def check(pd_id, pd):
         errors.append(f"id should be {pd_id!r}")
     if pd_data.get("base") is None:
         warnings.append("base is null: the site shows only this PD's own uses and dimensions")
+        if pd_data.get("uses") and not (pd_data.get("pdUsesOnly") or pd_data.get("mustFollowPlan")):
+            errors.append("base is null: set pdUsesOnly so the uses show under Allowed uses")
     elif pd_data["base"] not in base["districts"]:
         errors.append(f"base {pd_data['base']!r} is not a district in base.json")
     # An entry with a UDC `name` changes the base; one with only `text` is a use with no UDC match

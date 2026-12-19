@@ -4,6 +4,7 @@
   "base": null,
   "family": "commercial",
   "purpose": "",
+  "pdUsesOnly": true,
   "uses": [
     {
       "text": "Office",
@@ -35,34 +36,6 @@
       "page": 3,
       "quote": "limited to 2,330 square feet of inside space and 640 square feet of patio dining area"
     }
-  },
-  "changesFromBase": {
-    "rows": [
-      {
-        "item": "Office",
-        "permission": {
-          "after": "P"
-        },
-        "ordinance": "086-036",
-        "page": 1
-      },
-      {
-        "item": "Restaurant",
-        "permission": {
-          "after": "P"
-        },
-        "ordinance": "086-036",
-        "page": 3
-      },
-      {
-        "item": "Sale of alcohol for on-premises consumption",
-        "permission": {
-          "after": "S"
-        },
-        "ordinance": "086-037",
-        "page": 3
-      }
-    ]
   },
   "parking": [
     {

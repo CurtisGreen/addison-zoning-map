@@ -1,0 +1,58 @@
+{
+  "id": "PD 84-095",
+  "originalName": "14800 Landmark Boulevard",
+  "name": "The Landmark",
+  "base": null,
+  "family": "commercial",
+  "purpose": "",
+  "pdUsesOnly": true,
+  "uses": [
+    {
+      "text": "Restaurant",
+      "permission": "S",
+      "ordinance": "084-096",
+      "page": 2,
+      "quote": "grant a special use permit for a restaurant to Super Sandwich Shop"
+    },
+    {
+      "text": "Office",
+      "ordinance": "084-095",
+      "page": 3,
+      "quote": "2. Office - 161,239 square feet."
+    }
+  ],
+  "dimensions": {
+    "floorAreaMax": {
+      "value": {
+        "Restaurant": 741,
+        "Office": 161239
+      },
+      "ordinance": "084-095",
+      "page": 3,
+      "quote": "Restaurant - 741 square feet. 2. Office - 161,239 square feet."
+    }
+  },
+  "otherRequirements": [
+    "Landscaping must be kept as approved before the certificate of occupancy.",
+    "No pool tables, pinball machines or other coin-operated amusement machines, except music machines.",
+    "No dancing where food is sold or served."
+  ],
+  "history": {
+    "084-095": "Rezoned from Commercial to PD for office and a 741 sq ft restaurant",
+    "084-096": "Special use permit for the restaurant, banning dancing and gaming machines"
+  },
+  "ordinances": [
+    {
+      "id": "084-095",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-095%20-%201984.pdf",
+      "date": "1984-11-27",
+      "description": "Changing the zoning from 'C' Commercial to 'PD' Planned Development"
+    },
+    {
+      "id": "084-096",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-096%20-%201984.pdf",
+      "date": "1984-11-27",
+      "description": "Special Use Permit for a restaurant"
+    }
+  ]
+}

@@ -136,12 +136,9 @@ function dimensionRows(
   });
 }
 
-/** One change as the table shows it: the base value in grey with an arrow, then the new value. With no base value, only the new one. */
+/** One change as the table shows it: the base value in grey with an arrow, then the new value */
 function changeCell({ before, after }) {
-  const to = escapeHtml(after);
-  return before === undefined
-    ? to
-    : `<span class="before">${escapeHtml(before)} →</span> ${to}`;
+  return `<span class="before">${escapeHtml(before)} →</span> ${escapeHtml(after)}`;
 }
 
 /** A use's permission before and after, as marks: "✓ → S" */
@@ -153,7 +150,6 @@ function permissionCell({ before, after }, baseId) {
     now === PERMISSIONS.none
       ? notAllowed(now.label, "denied")
       : `<span class="${now.className} mark" title="${now.label}">${now.mark}</span>`;
-  if (before === undefined) return afterMark;
   const was = PERMISSIONS[before];
   const beforeMark =
     was === PERMISSIONS.none
@@ -176,7 +172,7 @@ function renderChangesFromBase(zoneData, base) {
   );
   const itemTable = rows.length
     ? tableOf([
-        `<tr class="head"><th>Item</th><th class="nowrap">${pd.base ? "Before → after" : "Permission"}</th><th></th></tr>`,
+        `<tr class="head"><th>Item</th><th class="nowrap">Before → after</th><th></th></tr>`,
         ...rows,
       ])
     : "";
@@ -189,8 +185,7 @@ function renderChangesFromBase(zoneData, base) {
       ),
     ]),
   );
-  const defaultTitle = pd.base ? "Changes from base" : "Other uses and rules";
-  return `<h2>${escapeHtml(pd.customTitle ?? defaultTitle)}</h2>${itemTable}${splitTables.join("")}`;
+  return `<h2>${escapeHtml(pd.customTitle ?? "Changes from base")}</h2>${itemTable}${splitTables.join("")}`;
 }
 
 /** A PD's ordinances, oldest first. A PD's data file can give a shorter description than the town map's. */
