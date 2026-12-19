@@ -1,0 +1,108 @@
+{
+  "id": "PD 86-036",
+  "name": "The Quorum",
+  "base": null,
+  "family": "commercial",
+  "purpose": "",
+  "uses": [
+    {
+      "text": "Office",
+      "ordinance": "086-036",
+      "page": 1,
+      "quote": "LOCATED AT THE EXISTING OFFICE BUILDING"
+    },
+    {
+      "text": "Restaurant",
+      "ordinance": "086-036",
+      "page": 3,
+      "quote": "The proposed restaurant space in this \"PD\" District be limited to 2,330 square feet of inside space and 640 square feet of patio dining area"
+    },
+    {
+      "text": "Sale of alcohol for on-premises consumption",
+      "permission": "S",
+      "ordinance": "086-037",
+      "page": 3,
+      "quote": "special use permit for a restaurant and the sale of alcoholic beverages for on-premises consumption"
+    }
+  ],
+  "dimensions": {
+    "floorAreaMax": {
+      "value": {
+        "Restaurant, inside": 2330,
+        "Restaurant, patio dining": 640
+      },
+      "ordinance": "086-036",
+      "page": 3,
+      "quote": "limited to 2,330 square feet of inside space and 640 square feet of patio dining area"
+    }
+  },
+  "changesFromBase": {
+    "rows": [
+      {
+        "item": "Office",
+        "permission": {
+          "after": "P"
+        },
+        "ordinance": "086-036",
+        "page": 1
+      },
+      {
+        "item": "Restaurant",
+        "permission": {
+          "after": "P"
+        },
+        "ordinance": "086-036",
+        "page": 3
+      },
+      {
+        "item": "Sale of alcohol for on-premises consumption",
+        "permission": {
+          "after": "S"
+        },
+        "ordinance": "086-037",
+        "page": 3
+      }
+    ]
+  },
+  "parking": [
+    {
+      "use": "Restaurant",
+      "requirement": "3.3 per 1,000 sq ft",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 300,
+          "unit": "sq ft restaurant floor area"
+        }
+      ],
+      "ordinance": "086-036",
+      "page": 3,
+      "quote": "space for every (300) square feet of restaurant floor area"
+    }
+  ],
+  "otherRequirements": [
+    "The office building's parking garage must connect to the adjoining building's garage, with the extra parking open to restaurant patrons, recorded as a deed restriction.",
+    "Exterior colors need City Council approval.",
+    "Landscaping must be kept as shown on the landscape plan reviewed by the City Council.",
+    "No pool tables, pinball machines or other coin-operated amusement machines, except music machines.",
+    "No dancing where alcohol is sold or served."
+  ],
+  "history": {
+    "086-036": "Rezoned an office building from Industrial to PD for a 2,330 sq ft restaurant",
+    "086-037": "Special use permit for alcohol sales in the restaurant, banning dancing and gaming machines"
+  },
+  "ordinances": [
+    {
+      "id": "086-036",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1986/086-036%20-%201986.pdf",
+      "date": "1986-04-22",
+      "description": "Change zoning from Industrial to Planned Development"
+    },
+    {
+      "id": "086-037",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1986/086-037%20-%201986.pdf",
+      "date": "1986-04-22",
+      "description": "SUP for a restaurant and the sale of alcoholic beverages for on-premises consumption"
+    }
+  ]
+}

@@ -1989,13 +1989,26 @@
   },
   "PD 86-036": {
     "kind": "pd",
-    "name": "",
+    "name": "The Quorum",
     "base": null,
-    "done": false,
-    "file": "PD-86-036.json",
+    "done": true,
+    "file": "PD-86-036-The-Quorum.json",
     "acres": 1.7,
     "mainOrdinance": "086-036",
-    "placeTypes": ["High Intensity Urban Center"]
+    "placeTypes": ["High Intensity Urban Center"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD 95-007": {
     "kind": "pd",
