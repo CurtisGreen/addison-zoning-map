@@ -129,8 +129,9 @@ export async function getZoneData(zoneId) {
   const pdFile = await loadJson(`data/pd/${zone.file}`);
   // A PD that isn't finished has a file that only lists its ordinances
   const pdData = zone.done ? pdFile : null;
-  // A PD that must follow its plan allows only the uses the plan shows, not its base district's uses
-  if (pdData?.mustFollowPlan) pdData.pdUsesOnly = true;
+  // A PD with no base district, or one that must follow its plan, allows only the uses it lists
+  if (pdData && (!pdData.base || pdData.mustFollowPlan))
+    pdData.pdUsesOnly = true;
   return {
     zoneId,
     kind: "pd",

@@ -19,7 +19,6 @@
   "family": "residential",
   "base": null,
   "purpose": "",
-  "pdUsesOnly": true,
   "uses": [
     {
       "text": "Townhome",

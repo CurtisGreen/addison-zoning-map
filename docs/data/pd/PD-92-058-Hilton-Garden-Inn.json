@@ -3,7 +3,6 @@
   "name": "Hilton Garden Inn",
   "base": null,
   "family": "commercial",
-  "pdUsesOnly": true,
   "purpose": "",
   "uses": [
     {

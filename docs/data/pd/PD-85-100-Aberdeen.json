@@ -23,7 +23,6 @@
   "name": "Aberdeen",
   "family": "commercial",
   "purpose": "",
-  "pdUsesOnly": true,
   "dimensions": {},
   "uses": [
     {

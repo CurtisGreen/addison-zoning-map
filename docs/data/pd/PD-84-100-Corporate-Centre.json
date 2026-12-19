@@ -24,7 +24,6 @@
   "name": "Corporate Centre",
   "base": null,
   "family": "commercial",
-  "pdUsesOnly": true,
   "mustFollowPlan": true,
   "purpose": "",
   "uses": [

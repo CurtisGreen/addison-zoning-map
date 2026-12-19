@@ -24,7 +24,6 @@
   "name": "Methodist Hospital Tract 2",
   "base": null,
   "family": "commercial",
-  "pdUsesOnly": true,
   "purpose": "",
   "uses": [
     {

@@ -17,7 +17,6 @@
   "name": "Town Lake Townhomes",
   "family": "residential",
   "purpose": "",
-  "pdUsesOnly": true,
   "uses": [
     {
       "text": "Attached single-family townhomes",

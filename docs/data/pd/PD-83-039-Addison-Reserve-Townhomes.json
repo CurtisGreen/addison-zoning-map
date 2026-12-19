@@ -24,7 +24,6 @@
   "family": "residential",
   "base": null,
   "purpose": "",
-  "pdUsesOnly": true,
   "uses": [
     {
       "text": "Single-family residence, detached",

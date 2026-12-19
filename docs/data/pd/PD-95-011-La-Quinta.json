@@ -18,7 +18,6 @@
   "name": "La Quinta",
   "base": null,
   "family": "commercial",
-  "pdUsesOnly": true,
   "purpose": "",
   "uses": [
     {

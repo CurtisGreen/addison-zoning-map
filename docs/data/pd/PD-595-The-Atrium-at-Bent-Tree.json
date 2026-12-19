@@ -17,7 +17,6 @@
   "name": "The Atrium at Bent Tree",
   "family": "commercial",
   "purpose": "",
-  "pdUsesOnly": true,
   "uses": [
     {
       "text": "Antique shop",

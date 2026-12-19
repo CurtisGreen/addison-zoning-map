@@ -67,7 +67,7 @@ def evidence(entry):
 
 
 def use_rows(pd, base):
-    if not pd.get("base") or pd.get("pdUsesOnly") or pd.get("mustFollowPlan"):  # shown once, under Allowed uses
+    if not pd.get("base") or pd.get("pdUsesOnly") or pd.get("mustFollowPlan"):  # list-only: shown under Allowed uses
         return []
     rows, seen = [], set()
     for use in pd.get("uses", []):

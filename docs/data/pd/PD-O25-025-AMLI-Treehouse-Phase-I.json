@@ -23,7 +23,6 @@
   "name": "AMLI Treehouse Phase I",
   "family": "mixed",
   "purpose": "",
-  "pdUsesOnly": true,
   "uses": [
     {
       "text": "Single-family residence (detached)",

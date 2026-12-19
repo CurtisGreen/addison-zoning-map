@@ -41,7 +41,6 @@
   "name": "Addison Restaurant Park",
   "base": null,
   "family": "commercial",
-  "pdUsesOnly": true,
   "purpose": "",
   "uses": [
     {

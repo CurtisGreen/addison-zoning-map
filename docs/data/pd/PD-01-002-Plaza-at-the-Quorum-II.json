@@ -26,7 +26,6 @@
   "legacyBase": "Local Retail (LR)",
   "legacyUdc": "CL",
   "family": "commercial",
-  "pdUsesOnly": true,
   "purpose": "",
   "uses": [
     {

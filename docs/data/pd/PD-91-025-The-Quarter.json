@@ -12,7 +12,6 @@
   "name": "The Quarter",
   "base": null,
   "family": "commercial",
-  "pdUsesOnly": true,
   "purpose": "",
   "uses": [
     {

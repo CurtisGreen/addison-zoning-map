@@ -24,7 +24,6 @@
   "base": null,
   "family": "mixed",
   "purpose": "",
-  "pdUsesOnly": true,
   "uses": [
     {
       "text": "Single-family residence (attached or detached)",

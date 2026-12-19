@@ -54,7 +54,6 @@
   "name": "Waterworks Car Wash",
   "base": null,
   "family": "commercial",
-  "pdUsesOnly": true,
   "purpose": "",
   "acresWithRoads": 3.5,
   "uses": [

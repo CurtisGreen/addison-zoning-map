@@ -329,7 +329,7 @@ def check_changes_table(pd_data, base, ordinance_ids, pages_by_ordinance, errors
             errors.append(f"changesFromBase is missing: run python scripts/changes_from_base.py --write \"{pd_data['id']}\"")
         return
     if not pd_data.get("base"):
-        errors.append("changesFromBase needs a base district: delete it and list the uses with pdUsesOnly")
+        errors.append("changesFromBase needs a base district: delete it")
         return
 
     def check_source(label, row):
@@ -526,8 +526,8 @@ def check(pd_id, pd):
         errors.append(f"id should be {pd_id!r}")
     if pd_data.get("base") is None:
         warnings.append("base is null: the site shows only this PD's own uses and dimensions")
-        if pd_data.get("uses") and not (pd_data.get("pdUsesOnly") or pd_data.get("mustFollowPlan")):
-            errors.append("base is null: set pdUsesOnly so the uses show under Allowed uses")
+        if "pdUsesOnly" in pd_data:
+            warnings.append("pdUsesOnly: a PD with no base lists only its own uses already; remove the flag")
     elif pd_data["base"] not in base["districts"]:
         errors.append(f"base {pd_data['base']!r} is not a district in base.json")
     # An entry with a UDC `name` changes the base; one with only `text` is a use with no UDC match
