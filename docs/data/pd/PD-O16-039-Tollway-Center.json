@@ -1,0 +1,103 @@
+{
+  "id": "PD O16-039",
+  "originalName": "Tollway Center",
+  "name": "Tollway Center",
+  "family": "commercial",
+  "base": null,
+  "ordinances": [
+    {
+      "id": "085-001",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-001%20-%201985.pdf",
+      "date": "1985-01-08",
+      "description": "Case 884-Z: Rezoning from I-1 to PD with development plans"
+    },
+    {
+      "id": "014-056",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2014/O14-056%20Planned%20Development%20Case%201702-Z%20Tollway%20Center.pdf",
+      "date": "2014-12-09",
+      "description": "Repealing O85-001 to create a new PD for office uses with approved site plan"
+    },
+    {
+      "id": "016-039",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2016/O16-039%2010112016%20Tollway%20Center%20Cafe.pdf",
+      "date": "2016-10-11",
+      "description": "Case 1748-Z: Amend PD O14-056 to provide additional use and grant SUP for sale of alcohol beverages for on-premises consumption only"
+    }
+  ],
+  "uses": [
+    {
+      "text": "Office",
+      "group": "Office uses",
+      "ordinance": "016-039",
+      "page": 1,
+      "quote": "The Property shall be developed for Office uses as defined in the Zoning Ordinance"
+    },
+    {
+      "text": "Rooftop conference center and terrace",
+      "group": "Support uses",
+      "ordinance": "016-039",
+      "page": 1,
+      "quote": "Rooftop conference center and terrace"
+    },
+    {
+      "text": "Fitness center",
+      "group": "Support uses",
+      "ordinance": "016-039",
+      "page": 1,
+      "quote": "with the following support uses: i. Rooftop conference center and terrace ii. Fitness center"
+    },
+    {
+      "text": "Café",
+      "group": "Support uses",
+      "ordinance": "016-039",
+      "page": 1,
+      "quote": "ii. Fitness center iii. Café"
+    },
+    {
+      "text": "Alcohol sales for on-premises consumption",
+      "permission": "S",
+      "group": "Support uses",
+      "ordinance": "016-039",
+      "page": 1,
+      "quote": "The sale of alcoholic beverages for on-premises consumption only upon the issuance of a Special Use Permit"
+    }
+  ],
+  "dimensions": {
+    "heightMaxStories": {
+      "value": {
+        "Phase I office building": 6
+      },
+      "ordinance": "014-056",
+      "page": 6,
+      "quote": "The Phase I office building shall have a maximum height of six stories"
+    }
+  },
+  "parking": [
+    {
+      "use": "All uses",
+      "requirement": "3.3 per 1,000 sq ft",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 300,
+          "unit": "sq ft"
+        }
+      ],
+      "ordinance": "014-056",
+      "page": 6,
+      "quote": "Parking shall be provided at not less than 1 space per 300 square feet."
+    }
+  ],
+  "otherRequirements": [
+    "Development must follow the approved site plan, landscape plan and building elevations.",
+    "The Phase I office building is to be about 200,000 sq ft.",
+    "Exterior facades include stone and stucco with aluminum accents.",
+    "The parking garage is shared with the Phase II office building in Farmers Branch and built so 2.5 floors can be added later.",
+    "Before a building permit, an FAA height determination (Form 7460-1) and an avigation easement must be submitted to the Town."
+  ],
+  "history": {
+    "085-001": "Rezoned industrial land to a PD for office towers with structured parking",
+    "014-056": "Replaced the 1985 PD with a six-story, 200,000 sq ft office building and garage",
+    "016-039": "Allowed alcohol sales by special use permit in a café up to 2,100 sq ft"
+  }
+}

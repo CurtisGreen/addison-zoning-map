@@ -515,13 +515,8 @@ def check(pd_id, pd):
                 warnings.append(f"VERIFY {label}: {number} on {ordinance_id} p.{page} is read differently by the text layer "
                                 f"and OCR; look at it with pd.py view")
 
-    purpose = pd_data.get("purpose", "")
-    if purpose:
-        # Exact wording, possibly shortened with "…": every piece must appear in the ordinance text
-        all_text = " ".join(" ".join(pages) for pages in pages_by_ordinance.values())
-        for piece in re.split(r"…|\.\.\.", purpose):
-            if normalize(piece) and normalize(piece) not in normalize(all_text):
-                errors.append(f"purpose: not found word for word in the ordinances: {piece.strip()[:80]!r}")
+    if pd_data.get("purpose"):
+        errors.append("purpose: PDs have no purpose statement (only base districts do); remove the field")
     if pd_data.get("id") != pd_id:
         errors.append(f"id should be {pd_id!r}")
     if pd_data.get("base") is None:

@@ -923,13 +923,26 @@
   },
   "PD O16-039": {
     "kind": "pd",
-    "name": "",
+    "name": "Tollway Center",
     "base": null,
-    "done": false,
-    "file": "PD-O16-039.json",
+    "done": true,
+    "file": "PD-O16-039-Tollway-Center.json",
     "acres": 8.8,
     "mainOrdinance": "016-039",
-    "placeTypes": ["High Intensity Urban Center"]
+    "placeTypes": ["High Intensity Urban Center"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "A",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Max height 6 stories"
+    }
   },
   "PD 84-097": {
     "kind": "pd",
