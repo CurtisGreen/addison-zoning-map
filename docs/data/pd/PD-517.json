@@ -1,5 +1,9 @@
 {
   "id": "PD 517",
+  "originalName": "",
+  "name": "",
+  "family": "commercial",
+  "base": null,
   "ordinances": [
     {
       "id": "079-517",
@@ -13,5 +17,155 @@
       "date": "1986-07-22",
       "description": "Amending PD Ordinance No. 517 by amending the site plan to add a drive-thru banking facility."
     }
-  ]
+  ],
+  "uses": [
+    {
+      "text": "Office",
+      "ordinance": "079-517",
+      "page": 3,
+      "quote": "converted to any use other than: Office"
+    },
+    {
+      "text": "Hotel (including related restaurants, alcoholic beverage sales, and retail sales facilities)",
+      "ordinance": "079-517",
+      "page": 3,
+      "quote": "Hotel (including related restaurants, alcoholic beverage sales, and retail sales facilities)"
+    },
+    {
+      "text": "Retail",
+      "ordinance": "079-517",
+      "page": 3,
+      "quote": "retail sales facilities) 3. Retail"
+    },
+    {
+      "text": "Restaurant",
+      "ordinance": "079-517",
+      "page": 3,
+      "quote": "3. Retail 4. Restaurant 5. Surface parking"
+    },
+    {
+      "text": "Drive-thru banking facility",
+      "ordinance": "086-058",
+      "page": 2,
+      "quote": "9. Drive-thru banking facility"
+    },
+    {
+      "text": "Surface parking to meet off street parking requirements",
+      "ordinance": "079-517",
+      "page": 3,
+      "quote": "Surface parking to meet off street parking requirements"
+    },
+    {
+      "text": "Parking structure to meet off street parking requirements",
+      "ordinance": "079-517",
+      "page": 3,
+      "quote": "Parking structure to meet off street parking requirements"
+    },
+    {
+      "text": "Access, utility, and drainage easements",
+      "ordinance": "079-517",
+      "page": 3,
+      "quote": "Access, utility, and drainage easements"
+    },
+    {
+      "text": "Accessory buildings, equipment, and uses customarily incident to the above uses",
+      "permission": "A",
+      "ordinance": "079-517",
+      "page": 3,
+      "quote": "Accessory buildings, equipment, and uses customarily incident to the above uses"
+    }
+  ],
+  "dimensions": {
+    "frontSetbackMin": {
+      "value": {
+        "Dallas Parkway (from its center line)": 125,
+        "Major access drive": 25
+      },
+      "ordinance": "079-517",
+      "page": 3,
+      "quote": "125 feet from the center line of Dallas Parkway (a 120 foot right-of-way) b. 25 feet from major access drive"
+    },
+    "heightMax": {
+      "value": 117,
+      "note": "Includes mechanical penthouses and antennas. The FAA may approve a different height.",
+      "ordinance": "079-517",
+      "page": 3,
+      "quote": "No structure shall exceed 117 feet in total height (or as approved by FAA) including mechanical penthouses, antennas"
+    },
+    "lotCoverageMax": {
+      "value": 50,
+      "ordinance": "079-517",
+      "page": 4,
+      "quote": "Maximum land coverage for any use shall be 50% (first floor of building)"
+    }
+  },
+  "parking": [
+    {
+      "use": "Office",
+      "requirement": "3.3 per 1,000 sq ft net floor area",
+      "rates": [{ "spaces": 1, "per": 300, "unit": "sq ft net floor area" }],
+      "ordinance": "079-517",
+      "page": 4,
+      "quote": "one (1) space for each 300 square feet of net floor area"
+    },
+    {
+      "use": "Hotel guest rooms",
+      "requirement": "1 per guest room",
+      "rates": [{ "spaces": 1, "per": 1, "unit": "guest room" }],
+      "ordinance": "079-517",
+      "page": 4,
+      "quote": "One space per each guest room"
+    },
+    {
+      "use": "Hotel meeting areas",
+      "requirement": "10 per 1,000 sq ft net floor area",
+      "rates": [{ "spaces": 1, "per": 100, "unit": "sq ft net floor area" }],
+      "ordinance": "079-517",
+      "page": 4,
+      "quote": "One space per each 100 square feet of net floor area in meeting areas"
+    },
+    {
+      "use": "Hotel dining rooms and cocktail lounges",
+      "requirement": "10 per 1,000 sq ft net floor area",
+      "rates": [{ "spaces": 1, "per": 100, "unit": "sq ft net floor area" }],
+      "ordinance": "079-517",
+      "page": 4,
+      "quote": "One space per each 100 square feet of net floor area in dining rooms and cocktail lounges"
+    },
+    {
+      "use": "General retail (outside a hotel)",
+      "requirement": "5 per 1,000 sq ft floor area",
+      "rates": [{ "spaces": 1, "per": 200, "unit": "sq ft floor area" }],
+      "ordinance": "079-517",
+      "page": 4,
+      "quote": "one space per each 200 square feet of floor area"
+    },
+    {
+      "use": "Restaurant (outside a hotel)",
+      "requirement": "10 per 1,000 sq ft floor area",
+      "rates": [{ "spaces": 1, "per": 100, "unit": "sq ft floor area" }],
+      "ordinance": "079-517",
+      "page": 4,
+      "quote": "of one space per each 100 square feet of floor area (exclusive of facilities within a hotel or motel)"
+    }
+  ],
+  "sectionNotes": {
+    "parking": "Net floor area is gross floor area less air and elevator shafts, stairwells, and mechanical, electrical, telephone and storage rooms. A hotel needs no spaces for its complimentary breakfast and cocktail areas, sundries shop, malls, atriums, patios, lobbies or circulation areas."
+  },
+  "otherRequirements": [
+    "All driveways, parking areas, access easements and walkways must be lit, with lights placed so they cause no nuisance or hazard.",
+    "All building sides must be faced with brick, stone, concrete, aluminum, glass, stucco or similar materials; wood veneer over an approved structural frame is allowed where the building code allows it.",
+    "Wood frame construction of exterior walls is prohibited.",
+    "All public and private utilities must be underground.",
+    "Mechanical equipment must be located and screened so it does not disturb occupants of adjoining buildings.",
+    "Refuse containers must be screened from adjacent public streets by a solid fence or wall at least 6 ft high.",
+    "Landscaping must be finished with the other improvements, and no later than 180 days after first occupancy or building completion, with automatic underground sprinklers.",
+    "Nothing may block sight lines at street or driveway intersections.",
+    "Owners and occupants must keep buildings, grounds, parking areas and fire lane markings maintained.",
+    "A sidewalk is required along the Dallas Parkway frontage."
+  ],
+  "history": {
+    "079-517": "Rezoned industrial land to a PD for office, hotel, retail, and restaurants",
+    "086-058": "Added a drive-thru bank and required a sidewalk along Dallas Parkway"
+  }
 }

@@ -1004,11 +1004,24 @@
     "kind": "pd",
     "name": "",
     "base": null,
-    "done": false,
+    "done": true,
     "file": "PD-517.json",
     "acres": 7.9,
     "mainOrdinance": "079-517",
-    "placeTypes": ["High Intensity Urban Center"]
+    "placeTypes": ["High Intensity Urban Center"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "",
+      "hotel": "P",
+      "daycare": "",
+      "limits": "Max height 117 ft, Front 25–125 ft"
+    }
   },
   "PD 004-001": {
     "kind": "pd",
