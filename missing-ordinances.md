@@ -14,19 +14,20 @@ Last checked against the Town GIS: 2026-12-01.
 
 Each ordinance says the property must follow its attached development plans, but the town PDF does not include them.
 
-| Ordinance | PD                      | Notes                                                                                                                                                  |
-| --------- | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 077-386   | Oaks North              | Attachment "A" also holds the preliminary plat, whose building lines are minimums (Section 3(b)). The PDF has only two field-note pages after the text |
-| 082-847   | Jani King               | Section 2 allows only a 4 story office building. Page 5 is blank except a "published" note                                                             |
-| 083-033   | Broadway                | Also Attachment "A". Following them is the only use rule                                                                                               |
-| 083-043   | Sunbelt Shopping Center | The PDF is 4 pages                                                                                                                                     |
-| 084-010   | The Madison             | Following them is the only use rule                                                                                                                    |
-| 084-076   | PD 84-076               | No uses listed. Pages 5-6 are blank                                                                                                                    |
-| 084-093   | Celestial Place         | Sections 2 and 4 cite the plan for the Buffer Zone and Zone A and B heights; page 7 is blank. 094-006 replaced Sections 2 and 3, not 4                 |
-| 084-095   | The Landmark            | The PDF is 4 pages of text and a blank page                                                                                                            |
-| 084-096   | The Landmark            | Restaurant permit cites a site plan (red outline), landscape plan and elevations; the PDF has none                                                     |
-| 001-002   | Plaza at the Quorum II  | The PDF is 8 pages of text                                                                                                                             |
-| 005-014   | On the Border           | The PDF has only sheet 1 of 2 of the Beltway-Quorum Addition replat (page 6). The restaurant's site plan is in same-day permit 005-015                 |
+| Ordinance | PD                      | Notes                                                                                                                                                         |
+| --------- | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 077-386   | Oaks North              | Attachment "A" also holds the preliminary plat, whose building lines are minimums (Section 3(b)). The PDF has only two field-note pages after the text        |
+| 082-847   | Jani King               | Section 2 allows only a 4 story office building. Page 5 is blank except a "published" note                                                                    |
+| 083-033   | Broadway                | Also Attachment "A". Following them is the only use rule                                                                                                      |
+| 083-043   | Sunbelt Shopping Center | The PDF is 4 pages                                                                                                                                            |
+| 084-010   | The Madison             | Following them is the only use rule                                                                                                                           |
+| 084-076   | PD 84-076               | No uses listed. Pages 5-6 are blank                                                                                                                           |
+| 084-092   | Greenhill Park          | The text cites no plans; only the town map's description says it approves development plans. No setbacks or height. Page 6 is blank except a "published" note |
+| 084-093   | Celestial Place         | Sections 2 and 4 cite the plan for the Buffer Zone and Zone A and B heights; page 7 is blank. 094-006 replaced Sections 2 and 3, not 4                        |
+| 084-095   | The Landmark            | The PDF is 4 pages of text and a blank page                                                                                                                   |
+| 084-096   | The Landmark            | Restaurant permit cites a site plan (red outline), landscape plan and elevations; the PDF has none                                                            |
+| 001-002   | Plaza at the Quorum II  | The PDF is 8 pages of text                                                                                                                                    |
+| 005-014   | On the Border           | The PDF has only sheet 1 of 2 of the Beltway-Quorum Addition replat (page 6). The restaurant's site plan is in same-day permit 005-015                        |
 
 ## Other documents to find
 
@@ -45,6 +46,7 @@ Each ordinance says the property must follow its attached development plans, but
 | Ordinance or variance allowing the 9-story office building at 14901 Quorum Dr                                                                                                       | PD 760     | 081-760 sets only Local Retail (LR) standards, with no height rule of its own; no height variance or ordinance for 14901 Quorum Dr is on the town map (the Board of Zoning Adjustment layer has one only for 14881 Quorum Dr, BZA-032). The 1981 LR height limit is also unconfirmed: check the Comprehensive Zoning Ordinance of 1981, BZA records and the building permit         |
 | 081-666                                                                                                                                                                             | PD 566     | Town document server at a guessed URL (1981/666 - 1981.pdf); the town map codes this PD as 566 by mistake (566 is the 1980 electrical code)                                                                                                                                                                                                                                         |
 | 081-667                                                                                                                                                                             | PD 566     | Town document server at a guessed URL (1981/667 - 1981.pdf); cited by 086-014 and 014-018                                                                                                                                                                                                                                                                                           |
+| Quorum South restrictions (guidelines on file in the City Secretary's office, 1980)                                                                                                 | PD 625     | 080-625 Section 3(11) requires the Council to approve similar restrictions for the PD before building permits; the PDF does not attach them, and no later ordinance records the approval                                                                                                                                                                                            |
 
 ## Codes in the zoning layer that match no ordinance
 

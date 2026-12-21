@@ -1,0 +1,57 @@
+{
+  "id": "PD 84-092",
+  "originalName": "Greenhill Park",
+  "name": "Greenhill Park",
+  "base": null,
+  "family": "commercial",
+  "uses": [
+    {
+      "text": "Office",
+      "ordinance": "084-092",
+      "page": 3,
+      "quote": "Office 809,000"
+    },
+    {
+      "text": "Restaurant",
+      "ordinance": "084-092",
+      "page": 3,
+      "quote": "Restaurant 55,000"
+    },
+    {
+      "text": "Specialty retail",
+      "ordinance": "084-092",
+      "page": 3,
+      "quote": "Specialty Retail 18,250"
+    },
+    {
+      "text": "Support retail",
+      "ordinance": "084-092",
+      "page": 3,
+      "quote": "Support Retail 18,250"
+    }
+  ],
+  "dimensions": {
+    "floorAreaMax": {
+      "value": {
+        "Office": 809000,
+        "Restaurant": 55000,
+        "Specialty retail": 18250,
+        "Support retail": 18250
+      },
+      "ordinance": "084-092",
+      "page": 3,
+      "quote": "Office 809,000 Restaurant 55,000 Specialty Retail 18,250 Support Retail 18,250"
+    }
+  },
+  "history": {
+    "084-092": "Rezoned from R-1 to PD for office, restaurant, and retail, with floor-area caps"
+  },
+  "ordinances": [
+    {
+      "id": "084-092",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-092%20-%201984.pdf",
+      "date": "1984-11-27",
+      "description": "Change zoning from R-1 to PD and approve development plans"
+    }
+  ]
+}

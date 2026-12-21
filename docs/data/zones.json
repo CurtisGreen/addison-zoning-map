@@ -522,11 +522,24 @@
     "kind": "pd",
     "name": "",
     "base": null,
-    "done": false,
+    "done": true,
     "file": "PD-625.json",
     "acres": 21.2,
     "mainOrdinance": "080-625",
-    "placeTypes": ["Urban Village", "Residential Living"]
+    "placeTypes": ["Urban Village", "Residential Living"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "",
+      "office": "P",
+      "industry": "",
+      "hotel": "P",
+      "daycare": "",
+      "limits": "Max height 2–4 stories"
+    }
   },
   "PD 84-007": {
     "kind": "pd",
@@ -607,13 +620,26 @@
   },
   "PD 84-092": {
     "kind": "pd",
-    "name": "",
+    "name": "Greenhill Park",
     "base": null,
-    "done": false,
-    "file": "PD-84-092.json",
+    "done": true,
+    "file": "PD-84-092-Greenhill-Park.json",
     "acres": 14.5,
     "mainOrdinance": "084-092",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD O16-003": {
     "kind": "pd",
@@ -1091,7 +1117,7 @@
       "industry": "",
       "hotel": "",
       "daycare": "S",
-      "limits": "Max floor area: office 458,937 sq ft, retail 50,000 sq ft, restaurant 20,000 sq ft"
+      "limits": ""
     }
   },
   "PD 84-100": {

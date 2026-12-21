@@ -46,14 +46,14 @@ After the chain, `fetch` lists the town-map ordinances whose point lies inside t
 - Read the full text of every one. The printed Section 1 and the title are not enough: 011-062, titled a beer and wine permit, restates PD 626's use list.
 - It belongs if it amends or restates the PD, is a site plan for it, or changes how a use is treated on the PD's land (not allowed to special use permit, or allowed to permit required). A permit, sign exception or other approval for one tenant that changes nothing for the PD does not.
 - Add the ones that belong to the PD's `ordinances` (id, url, date and description from `gis_api.py ordinances`) and read them with the rest. Say if the PD is made of separate ordinances for different lots.
-- The step 6 report lists every polygon ordinance with belongs or skipped and one reason.
+- Mention a polygon ordinance in the step 6 report only when you are unsure whether it belongs.
 
 ## 3. Read
 
 - Read every ordinance, oldest first. A later ordinance amends earlier ones; the latest wording wins.
 - Some ordinances in the chain are the zoning before the PD existed (for example, an old apartment rezoning). Ignore their standards.
 - Read the page text files. OCR drops lines silently (tables, page bottoms) and misreads digits, so for every page you take a value from, compare the text with the PDF page itself (Read tool on the PDF with `pages`).
-- Verify every number you take. `fetch` reads each page's numbers three ways (text layer, OCR at 200 and 300 dpi) and lists the ones that differ in `pdfs/<id>/<ordinance>/numbers.txt`. View each listed number, and every number you put in the PD file, at 300 dpi: `fetch` saves each page as `pNNN.png` (Read it), and `pd.py view "PD 461" <ordinance> <page> <number>...` crops around each number. Do not render pages at any other resolution. State in the report which numbers you viewed this way. 1/7/2, 0/O, 3/8 and 5/6 are easy to confuse. If you cannot read a number with certainty, leave it out and list it in the report under "Numbers to check" (ordinance, page, each reading). Never call a number clear from the text alone.
+- Verify every number you take. `fetch` reads each page's numbers three ways (text layer, OCR at 200 and 300 dpi) and lists the ones that differ in `pdfs/<id>/<ordinance>/numbers.txt`. View each listed number, and every number you put in the PD file, at 300 dpi: `fetch` saves each page as `pNNN.png` (Read it), and `pd.py view "PD 461" <ordinance> <page> <number>...` crops around each number. Do not render pages at any other resolution. 1/7/2, 0/O, 3/8 and 5/6 are easy to confuse. If you cannot read a number with certainty, leave it out and list it in the report under "Numbers to check" (ordinance, page, each reading). Never call a number clear from the text alone.
 - Exhibits (site plans, development standards tables) are often at the end. Read them.
 
 ## 4. Fill in the PD's file in `docs/data/pd/`
@@ -118,10 +118,10 @@ Rules:
 - **`dimensions`**: keys must be one of `base.json` → `dimensionFields` (for example `heightMax`, `frontSetbackMin`, `buildTo`, `lotCoverageMax`, `unitSizeMin`, `floorAreaMax`); each field there has its label and unit. `value` is a number, `"none"`, a range `{"min": 5, "max": 15}`, a choice `{"options": [10, 20]}`, or an object of those for values that vary by area, use, or building type (`{"Tract A": 70, "Tract B": 45}`). Values are always stored as numbers so they can drive calculations later; the page builds the display text from them. Add `"except": ["Block 211"]` when named areas are exempt. Use `masonryMin` only when the ordinance limits the masonry rule to walls facing or visible from a street; when it applies to all exterior walls, use `masonryAllWallsMin`. Include only values the PD itself sets, and leave out a value equal to the base district's (the checker rejects it). Compare with the current base in `base.json` and `docs/data/udc/`, never with the legacy district the UDC replaced: a standard only the legacy district had (UC's 40 ft minimum height, which M-4 does not have) is not a change, so say in `sectionNotes.dimensions` that the base already covers it. A clause that modifies standards "as shown on Exhibit B" grants relief and sets no limit by itself. A value you calculate (e.g. 70% from "no more than 30% may vary") needs a `note` on the dimension showing the math.
 - **Notes on a value** are for readers of the site, shown as a footnote on what they are about. Put each on the thing it explains: `note` on a dimension (one text for the row), `partNotes` on a dimension split by area (`{"North side": "text"}`, marking that column), or `sectionNotes` for a whole section (keys `uses`, `dimensions`, `parking`). A note must add something the table cannot show: a condition, an exception, a conflict in the ordinance, or a calculation. Do not restate a value, or a split by zone or area, that the table already displays. Do not define a term the table already uses (net or gross floor area). Do not describe how you got the data (OCR, text quality, reading page images, the ordinance's history, or how the base district was chosen). Put anything the user should verify in your report instead: amendments that cover only part of the PD, unreadable pages, values only shown on a site plan, guessed mappings.
 - **`acresWithRoads`** = the acreage the ordinance states, only when its boundary encloses the roads inside the PD (the map's acreage leaves roads out). The site shows it as "46.4 acres (59.6 including roads)". Leave it out otherwise.
-- **`acres` in `zones.json`** = the area of the PD's polygon on the town map, which is the value already there; leave it unchanged. Compare it with the acreage in the latest ordinance that states one, rounded to 0.1 (31.608 -> 31.6). When the two differ, say so in the step 6 report, with both numbers. Do not change `acres` to match the ordinance, and add no note for it.
+- **`acres` in `zones.json`** = the area of the PD's polygon on the town map, which is the value already there; leave it unchanged. Do not change `acres` to match the ordinance, and add no note for it.
 - **`curtisNotes`** = the user's own commentary, shown above Allowed uses. Never write or change one, even to flag a missing exhibit or an undecided base: put that in the report, and log missing documents in `missing-ordinances.md`. Only the user, in so many words, may ask for one.
 - **`history`** (optional) = a short description per ordinance, keyed by ordinance id, for the "History" list at the bottom of the page. Without it the page shows the town map's own description of the ordinance. Write what the ordinance did, in under 15 words, leading with its most substantive change (height or parking only when that was the change). No trailing period on a single sentence. Do not count conditions or items (not "three conditions"); say "extra requirements" and use a comma before the last item of a list of three or more. Read each ordinance's exhibit pages and say what changed from the ordinance before it (size, stories, parking, conditions); two lines in one PD must not read alike.
-- **`originalName`** = the development name the PD's own ordinance uses, if any. If it uses none, pick the name the development was known by when the PD was created, looking only in the ordinances themselves (plan and exhibit titles, the applicant's business name, the town map's descriptions and addresses); do not search the web for it unless the user asks. Say in the report where the name came from. If you find none, use `""`. The site shows it as "Originally ..." under the title when it differs from `name`.
+- **`originalName`** = the development name the PD's own ordinance uses, if any. If it uses none, pick the name the development was known by when the PD was created, looking only in the ordinances themselves (plan and exhibit titles, the applicant's business name, the town map's descriptions and addresses); do not search the web for it unless the user asks. If you find none, use `""`. The site shows it as "Originally ..." under the title when it differs from `name`.
 - **`name`** = the development's current name. Only the user knows it: when they have not given one, set it to `originalName`. Never replace a `name` the user set. The PD's file is named from `name`.
 - **No `purpose`.** Purpose statements are only for base districts. Leave the field out of a PD file, even when the ordinance states one; the checker rejects it.
 - Plain short text in neutral terms (house, townhouse, apartment, condominium), except inside quotes. No marketing words.
@@ -167,16 +167,13 @@ It sets `done`, `name`, `base`, `family` and `file` in `zones.json`, renames the
 
 ## 6. Report
 
-Tell the user, in a few lines:
+Report only what the user must verify by hand, one short line each, within the reply limit in `CLAUDE.md`:
 
-- every polygon ordinance, read in full, with belongs or skipped and why
-- numbers to check (see step 3), first
-- base district (and the old district it came from), or why it is `null`
-- number of use changes (or allowed uses, if list-only) and dimension values
-- every note (`note`, `partNotes` and `sectionNotes`)
-- any acreage discrepancy: the map polygon's acres in `zones.json` against the ordinance's stated acres
-- the local preview command: `python scripts/serve.py` then open `zone.html?id=<id>`
+- unreadable: numbers or pages you could not read with certainty (ordinance, page, each reading)
+- unsure: judgment calls, such as a `null` or doubtful base, an ambiguous clause, a polygon ordinance that may or may not belong, or a checker `WARN` left in place
+- missing: ordinances, exhibits or documents you could not get
+- different from other PDs: anything handled unlike the existing PD files
 
-Remind them the file is a draft to check against the PDFs. Do not commit or push.
+Report nothing else. With nothing to report, say the checker passes. Do not commit or push.
 
 Then ask once, as the last thing you say: keep the name "X" (file `PD-<id>-X.json`) or rename it? If none, ask whether they want to give one. On a new name, update `name` in the PD file and run `apply` again; it renames the file.

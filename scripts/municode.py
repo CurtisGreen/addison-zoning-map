@@ -88,8 +88,10 @@ SUP = re.compile(r"SP[E3]C[IT1L!]{1,2}A[IL1]?\.?\s*US[E3]|US[E3]\s*P[E3]RM[I1T]T
 # Any other zoning ordinance (text amendments, a rezoning whose change wording OCR lost). A bare "zoning"
 # also appears in penalty and fee ordinances, so it needs ORDINANCE, MAP, DISTRICT, REGULATIONS or CODE after
 # it. MPREHE catches COMPREHENSIVE (ZONING ORDINANCE) when OCR loses ZONING, but not the Comprehensive Code
+# or the Comprehensive Plan (O23-25, a budget amendment, funds plan updates)
 ZONING = re.compile(
-    r"Z[O0Q]N[IL1|T!]NG\W{0,3}(?:[O0]RD|MAP|D[I1]STR|R[E3]GUL|C[O0]D)|MPR[E3]H[E3]\w*\b(?!\W{0,3}C[O0]D[E3])",
+    r"Z[O0Q]N[IL1|T!]NG\W{0,3}(?:[O0]RD|MAP|D[I1]STR|R[E3]GUL|C[O0]D)"
+    r"|MPR[E3]H[E3]\w*\b(?!\W{0,3}(?:C[O0]D[E3]|PLAN))",
     re.I,
 )
 KEEP = {"zoning", "unreadable"}

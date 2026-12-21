@@ -23,7 +23,7 @@ For each zoning ordinance, search `scripts/gis_api.py ordinances` by id in both 
 - **GIS row with a link:** the PD file's `url` is the GIS link. Still read the downloaded PDF, but do not store the Municode link.
 - **No row, or no link:** the PD file's `url` is the Municode link the user supplied.
 
-Record which source each ordinance used, for the report.
+Record which source each ordinance used, for `missing-ordinances.md` in step 4.
 
 ## 3. Match to PDs
 
@@ -46,8 +46,8 @@ Use one fork per PD, in parallel. A fork's brief names the PD, the ordinance id 
 
 - Edit only its own PD file, `pdfs/` and `tmp/`. Never touch `zones.json`, `docs/index.html`, `missing-ordinances.md`, `scripts/`, skills, popups or git, and never run prettier.
 - Never write `curtisNotes`.
-- Read every polygon ordinance in full and report each with belongs or skipped and why.
-- Report in short: base, counts, every note, acreage (map against ordinance), the checker's `zones.json` UPDATE lines, popup values, the name and its source, and anything unverified.
+- Read every polygon ordinance in full; report one only when unsure whether it belongs.
+- Report in short: the checker's `zones.json` UPDATE lines, popup values, the name, and the add-pd step 6 items.
 
 An ordinance that only adds history to a PD (no new rules) needs no fork.
 
@@ -57,13 +57,13 @@ For every PD touched, run `python scripts/pd.py apply "<PD>"` (`zones.json`, fil
 
 ## 7. Report
 
-Lead with what was done. Then, in order:
+Lead with one line naming the PDs added or updated. Then report only what the user must verify by hand, one short line each, within the reply limit in `CLAUDE.md`:
 
-- Per ordinance: skipped (and why), or the PD it went to.
-- Per ordinance: its link source, the town GIS or the Municode link (not on the GIS).
-- Per PD: the add-pd report, short.
-- Problems found: wrong chain ids, acreage differences, anything unverified.
-- One question per new PD name.
+- an ordinance you are unsure is zoning, or unsure which PD it belongs to
+- a wrong or doubtful chain id
+- per PD, the items add-pd step 6 lists (unreadable, unsure, missing, different from other PDs)
+
+Report nothing else. Then ask one question per new PD name.
 
 Do not commit or push.
 
