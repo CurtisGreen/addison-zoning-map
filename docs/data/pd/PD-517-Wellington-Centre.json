@@ -1,7 +1,7 @@
 {
   "id": "PD 517",
   "originalName": "",
-  "name": "",
+  "name": "Wellington Centre",
   "family": "commercial",
   "base": null,
   "ordinances": [
@@ -50,24 +50,6 @@
       "quote": "9. Drive-thru banking facility"
     },
     {
-      "text": "Surface parking to meet off street parking requirements",
-      "ordinance": "079-517",
-      "page": 3,
-      "quote": "Surface parking to meet off street parking requirements"
-    },
-    {
-      "text": "Parking structure to meet off street parking requirements",
-      "ordinance": "079-517",
-      "page": 3,
-      "quote": "Parking structure to meet off street parking requirements"
-    },
-    {
-      "text": "Access, utility, and drainage easements",
-      "ordinance": "079-517",
-      "page": 3,
-      "quote": "Access, utility, and drainage easements"
-    },
-    {
       "text": "Accessory buildings, equipment, and uses customarily incident to the above uses",
       "permission": "A",
       "ordinance": "079-517",
@@ -87,7 +69,6 @@
     },
     "heightMax": {
       "value": 117,
-      "note": "Includes mechanical penthouses and antennas. The FAA may approve a different height.",
       "ordinance": "079-517",
       "page": 3,
       "quote": "No structure shall exceed 117 feet in total height (or as approved by FAA) including mechanical penthouses, antennas"
@@ -150,7 +131,7 @@
     }
   ],
   "sectionNotes": {
-    "parking": "Net floor area is gross floor area less air and elevator shafts, stairwells, and mechanical, electrical, telephone and storage rooms. A hotel needs no spaces for its complimentary breakfast and cocktail areas, sundries shop, malls, atriums, patios, lobbies or circulation areas."
+    "parking": "A hotel needs no spaces for its complimentary breakfast and cocktail areas, sundries shop, malls, atriums, patios, lobbies or circulation areas."
   },
   "otherRequirements": [
     "All driveways, parking areas, access easements and walkways must be lit, with lights placed so they cause no nuisance or hazard.",

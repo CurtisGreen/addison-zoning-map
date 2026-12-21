@@ -1002,10 +1002,10 @@
   },
   "PD 517": {
     "kind": "pd",
-    "name": "",
+    "name": "Wellington Centre",
     "base": null,
     "done": true,
-    "file": "PD-517.json",
+    "file": "PD-517-Wellington-Centre.json",
     "acres": 7.9,
     "mainOrdinance": "079-517",
     "placeTypes": ["High Intensity Urban Center"],
