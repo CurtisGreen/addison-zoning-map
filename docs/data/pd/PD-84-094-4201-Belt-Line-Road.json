@@ -1,0 +1,71 @@
+{
+  "id": "PD 84-094",
+  "originalName": "4201 Belt Line Road",
+  "name": "4201 Belt Line Road",
+  "base": null,
+  "family": "commercial",
+  "ordinances": [
+    {
+      "id": "084-094",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-094%20-%201984.pdf",
+      "date": "1984-11-27",
+      "description": "Change zoning from LR to PD and approve development plans for office building"
+    },
+    {
+      "id": "086-068",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1986/086-068%20-%201986.pdf",
+      "date": "1986-09-09",
+      "description": "SUP for a restaurant and the sale of alcoholic beverages for on-premises consumption"
+    }
+  ],
+  "uses": [
+    {
+      "text": "Office",
+      "ordinance": "084-094",
+      "page": 3,
+      "quote": "161,622 square feet of office space"
+    },
+    {
+      "text": "Restaurant",
+      "ordinance": "084-094",
+      "page": 3,
+      "quote": "6,800 square feet of restaurant space"
+    },
+    {
+      "text": "Retail",
+      "ordinance": "084-094",
+      "page": 3,
+      "quote": "3,700 square feet of retail space"
+    },
+    {
+      "text": "Sale of alcohol for on-premises consumption",
+      "permission": "S",
+      "ordinance": "086-068",
+      "page": 3,
+      "quote": "special use permit for a restaurant and the sale of alcoholic beverages for on-premises consumption"
+    }
+  ],
+  "dimensions": {
+    "heightMaxStories": {
+      "value": 8,
+      "ordinance": "084-094",
+      "page": 3,
+      "quote": "The maximum building height be no greater than eight stories."
+    },
+    "floorAreaMax": {
+      "value": { "Office": 161622, "Restaurant": 6800, "Retail": 3700 },
+      "ordinance": "084-094",
+      "page": 3,
+      "quote": "161,622 square feet of office space, b. 6,800 square feet of restaurant space, c. 3,700 square feet of retail space."
+    }
+  },
+  "otherRequirements": [
+    "The site must have a right-turn lane, designed with the City Engineer.",
+    "Utility relocation and placement must follow the electric company's recommendations.",
+    "The developer pays to relocate any existing water or sewer lines."
+  ],
+  "history": {
+    "084-094": "Rezoned from Local Retail to PD for one 8-story office tower with a restaurant and shops",
+    "086-068": "Special use permit for the Le Peep restaurant and alcohol sales"
+  }
+}

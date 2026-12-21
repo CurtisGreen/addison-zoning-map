@@ -1930,13 +1930,26 @@
   },
   "PD 85-009": {
     "kind": "pd",
-    "name": "",
+    "name": "The Addison Hotel",
     "base": null,
-    "done": false,
-    "file": "PD-85-009.json",
+    "done": true,
+    "file": "PD-85-009-The-Addison-Hotel.json",
     "acres": 2.5,
     "mainOrdinance": "085-009",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "",
+      "industry": "",
+      "hotel": "P",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD 829": {
     "kind": "pd",

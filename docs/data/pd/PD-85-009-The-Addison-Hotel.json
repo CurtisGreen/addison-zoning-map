@@ -1,0 +1,38 @@
+{
+  "id": "PD 85-009",
+  "originalName": "Hampton Inn Hotel",
+  "name": "The Addison Hotel",
+  "base": null,
+  "family": "commercial",
+  "ordinances": [
+    {
+      "id": "083-021",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1983/083-021%20-%201983.pdf",
+      "date": "1983-04-12",
+      "description": "Change zoning from \"LR\" (Local Retail) to \"PD\" (Planned Development)"
+    },
+    {
+      "id": "085-009",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-009%20-%201985.pdf",
+      "date": "1985-02-12",
+      "description": "Amend ORD 083-021 to amend site development plans"
+    }
+  ],
+  "uses": [
+    {
+      "text": "Hotel",
+      "ordinance": "085-009",
+      "page": 7,
+      "quote": "HAMPTON INN HOTEL"
+    }
+  ],
+  "dimensions": {},
+  "otherRequirements": [
+    "The hotel must be built as the approved plans show: 4 stories, with a landscaped open space and jogging track.",
+    "Changes to the landscaping or the open space need town approval."
+  ],
+  "history": {
+    "083-021": "Rezoned from Local Retail to PD for the Guesthouse Suites Hotel",
+    "085-009": "Replaced the plans with a 4-story Hampton Inn and landscaped open space"
+  }
+}
