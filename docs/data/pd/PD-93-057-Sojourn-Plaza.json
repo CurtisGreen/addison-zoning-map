@@ -52,6 +52,12 @@
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2008/008-018%20BestPress,%20Inc..pdf",
       "date": "2008-05-13",
       "description": "Amending Ordinance 093-057, sections 3 and 5 to provide for allowed uses, development standards and approval of development plans."
+    },
+    {
+      "id": "016-45",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/66bc9172656e3/pdf",
+      "date": "2016-11-14",
+      "description": "Creating Planned Development District 016-45 based on the Commercial-1 district regulations with modified uses on about 2.011 acres at the southeast corner of Westgrove Drive and Sojourn Drive"
     }
   ],
   "uses": [
@@ -368,6 +374,7 @@
     "002-018": "Approved development plans for 1.067 acres on Airborne Drive",
     "002-037": "Replaced the special condition with civil design drawings at building permit",
     "007-022": "Approved revised plans for 1.236 acres at 16800 Westgrove, with airport conditions",
-    "008-018": "Revised the allowed uses and replaced Commercial-1 standards with the drawings"
+    "008-018": "Revised the allowed uses and replaced Commercial-1 standards with the drawings",
+    "016-45": "Rezoned 2.011 acres at 4200 Sojourn Dr (Knight Renovation) out of the PD"
   }
 }

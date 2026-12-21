@@ -283,6 +283,27 @@
       "ordinance": "094-076",
       "page": 4,
       "quote": "Wearing apparel, including clothing, shoes, hats, millinery,"
+    },
+    {
+      "text": "Restaurant",
+      "permission": "S",
+      "ordinance": "014-026",
+      "page": 1,
+      "quote": "Restaurant upon the approval of a Special Use Permit"
+    },
+    {
+      "text": "Sale of beer and wine for off-premises consumption",
+      "permission": "S",
+      "ordinance": "014-026",
+      "page": 1,
+      "quote": "The sale of beer and wine for off-premises consumption upon the approval of a"
+    },
+    {
+      "text": "Sale of alcoholic beverages for on-premises consumption",
+      "permission": "S",
+      "ordinance": "014-026",
+      "page": 1,
+      "quote": "The sale of alcoholic beverages for on-premises consumption upon the approval of a"
     }
   ],
   "dimensions": {
@@ -412,7 +433,8 @@
     "Long-term outside storage is prohibited."
   ],
   "history": {
-    "094-076": "Rezoned 4 acres from Commercial-2 for a Summerfield Suites hotel with local retail uses"
+    "094-076": "Rezoned 4 acres from Commercial-2 for a Summerfield Suites hotel with local retail uses",
+    "014-026": "Added restaurant, off-premises beer and wine, and on-premises alcohol sales by special use permit"
   },
   "ordinances": [
     {
@@ -420,6 +442,12 @@
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1994/094-076%20-%201994.pdf",
       "date": "1994-11-08",
       "description": "Change zoning from Commercial-2 (C-2) to Planned Development (PD) to allow for hotel use"
+    },
+    {
+      "id": "014-026",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/17510f0b47760/pdf",
+      "date": "2014-06-10",
+      "description": "Amending Planned Development District 094-076 to add additional uses on property located at 4900 Edwin Lewis Drive"
     }
   ]
 }

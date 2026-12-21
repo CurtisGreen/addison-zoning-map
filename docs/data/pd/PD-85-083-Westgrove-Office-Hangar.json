@@ -1,0 +1,57 @@
+{
+  "id": "PD 85-083",
+  "originalName": "Westgrove Office Hangar",
+  "name": "Westgrove Office Hangar",
+  "base": null,
+  "family": "airport",
+  "uses": [
+    {
+      "text": "Office",
+      "ordinance": "014-021",
+      "page": 1,
+      "quote": "REVISED DEVELOPMENT PLANS FOR AN OFFICE/ HANGER DEVELOPMENT"
+    },
+    {
+      "text": "Aircraft hangar",
+      "ordinance": "014-021",
+      "page": 1,
+      "quote": "REVISED DEVELOPMENT PLANS FOR AN OFFICE/ HANGER DEVELOPMENT"
+    },
+    {
+      "text": "Restaurant",
+      "permission": "S",
+      "ordinance": "085-084",
+      "page": 2,
+      "quote": "special use permit for a restaurant and the sale of alcoholic beverages for on-premises consumption to Deli Express"
+    }
+  ],
+  "dimensions": {},
+  "otherRequirements": [
+    "The mature trees in the landscaped area at the corner of the building must not be removed or damaged."
+  ],
+  "history": {
+    "085-083": "Rezoned Industrial land to PD for an office/hangar complex with a deli",
+    "085-084": "Special use permit for the Deli Express restaurant with alcohol sales",
+    "014-021": "Approved a revised facade with a tower, keeping the mature corner trees"
+  },
+  "ordinances": [
+    {
+      "id": "085-083",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-083%20-%201985.pdf",
+      "date": "1985-11-05",
+      "description": "Change zoning from Industrial (I) to Planned Development (PD)"
+    },
+    {
+      "id": "085-084",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-084%20-%201985.pdf",
+      "date": "1985-11-05",
+      "description": "Special Use Permit for a restaurant with the sale of alcoholic beverages"
+    },
+    {
+      "id": "014-021",
+      "date": "2014-05-27",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2014/O14-021%20Brick%20Facade%20at%20Westgrove%20Air%20Plaza_Guardian%20Texas%20Management.pdf",
+      "description": "Amend revised development plans for an office/hangar development and to revise facade materials"
+    }
+  ]
+}

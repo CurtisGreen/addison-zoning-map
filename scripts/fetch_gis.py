@@ -109,8 +109,11 @@ RECLASSIFIED_ZONES = {
 # PDs the town map has not drawn yet. Each is carved out of the polygon of the PD it replaced, along the lines of the
 # parcels that match `parcels` (parcel layer query), with gaps between parcels closed up to PARCEL_GAP degrees (~4 m).
 # O26-001 restated AMLI Treehouse Phase II (8.02 acres), which the map still draws inside PD 83-039. O25-025 restated Phase I
-# (13.78 acres), which it draws inside PD 387 and PD 83-039.
+# (13.78 acres), which it draws inside PD 387 and PD 83-039. O16-45 made Lots 2R and 3, Block A, Westgrove and Airborn
+# Addition (2.011 acres, 4200 Sojourn Dr) a PD of their own; the map still draws them inside PD 93-057.
 PARCEL_PDS = {
+    "O16-45": {"from_zones": ["93-057"],
+               "parcels": "CNVYNAME LIKE '%WESTGROVE & AIRBORN%' AND (PRPRTYDSCRP LIKE '%LT 2R %' OR PRPRTYDSCRP LIKE '%LT 3 %')"},
     "O26-001": {"from_zones": ["83-039"], "parcels": "CNVYNAME LIKE '%AMLI TREEHOUSE 2%'"},
     "O25-025": {"from_zones": ["387", "83-039"], "parcels": "CNVYNAME = 'AMLI TREEHOUSE'"},
 }

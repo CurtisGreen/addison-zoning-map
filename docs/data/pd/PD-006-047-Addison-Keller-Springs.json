@@ -23,6 +23,12 @@
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2011/011-056%20-%20Abandonment%20of%20sewer%20easement%20%28Addison%20Road%20%26%20Keller%20Springs%29.pdf",
       "date": "2011-09-13",
       "description": "The abandonment of the Town's interest in a portion of non-exclusive utility easement"
+    },
+    {
+      "id": "013-034",
+      "date": "2013-09-10",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2013/013-034,%20amendment%20Lofts%20at%20Addison%20Place.pdf",
+      "description": "Amending 006-047 to provide revised development plans for 353 multi-family units"
     }
   ],
   "uses": [
@@ -37,7 +43,8 @@
   ],
   "dimensions": {},
   "otherRequirements": [
-    "Development must follow the development plans attached to ordinances 006-047 and 011-044.",
+    "Development must follow the development plans attached to ordinances 006-047 and 011-044, and the revised parking plan of 013-034.",
+    "The parking area includes 13 carport-covered spaces against the east property line.",
     {
       "heading": "Fire lanes",
       "items": [
@@ -50,6 +57,7 @@
   "history": {
     "006-047": "Rezoned from Commercial-2 to PD for apartments, condominiums and local retail uses",
     "011-044": "Approved revised plans for Keller Springs Lofts, 353 multifamily units",
-    "011-056": "Abandoned part of the Town's utility easement"
+    "011-056": "Abandoned part of the Town's utility easement",
+    "013-034": "Revised the parking plan to add 13 carport spaces along the east property line"
   }
 }

@@ -407,7 +407,7 @@
     "base": null,
     "done": true,
     "file": "PD-93-057-Sojourn-Plaza.json",
-    "acres": 28.9,
+    "acres": 26.9,
     "mainOrdinance": "093-057",
     "placeTypes": ["Urban Village", "Aviation and Industry"],
     "family": "commercial",
@@ -787,6 +787,28 @@
       "hotel": "S",
       "daycare": "P",
       "limits": "Max 3 stories, Front 25 ft"
+    }
+  },
+  "PD O16-45": {
+    "kind": "pd",
+    "name": "Knight Renovation",
+    "base": "CG",
+    "done": true,
+    "file": "PD-O16-45-Knight-Renovation.json",
+    "acres": 2.0,
+    "mainOrdinance": null,
+    "placeTypes": ["Urban Village"],
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "No height limit, Front 25 ft"
     }
   },
   "PD 83-039": {
@@ -1603,7 +1625,7 @@
       "residentialPermit": "",
       "adu": "",
       "retail": "P",
-      "restaurant": "",
+      "restaurant": "S",
       "office": "P",
       "industry": "",
       "hotel": "P",
@@ -1636,13 +1658,26 @@
   },
   "PD 85-083": {
     "kind": "pd",
-    "name": "",
+    "name": "Westgrove Office Hangar",
     "base": null,
-    "done": false,
-    "file": "PD-85-083.json",
+    "done": true,
+    "file": "PD-85-083-Westgrove-Office-Hangar.json",
     "acres": 3.7,
     "mainOrdinance": "085-083",
-    "placeTypes": ["Aviation and Industry"]
+    "placeTypes": ["Aviation and Industry"],
+    "family": "airport",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "S",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD 92-058": {
     "kind": "pd",

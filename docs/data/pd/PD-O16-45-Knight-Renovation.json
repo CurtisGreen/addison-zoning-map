@@ -1,0 +1,34 @@
+{
+  "id": "PD O16-45",
+  "originalName": "Knight Renovation",
+  "name": "Knight Renovation",
+  "base": "CG",
+  "legacyBase": "Commercial-1 (C-1)",
+  "pdUsesOnly": true,
+  "uses": [
+    {
+      "text": "Office building",
+      "ordinance": "016-45",
+      "page": 1,
+      "quote": "to allow an office building and associated warehouse space"
+    },
+    {
+      "text": "Warehouse, only for the office's own business",
+      "ordinance": "016-45",
+      "page": 1,
+      "quote": "The warehouse use being approved is warehouse for the use of the approved office"
+    }
+  ],
+  "dimensions": {},
+  "history": {
+    "016-45": "Created a C-1-based PD on 2.011 acres for an office with its own warehouse"
+  },
+  "ordinances": [
+    {
+      "id": "016-45",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/66bc9172656e3/pdf",
+      "date": "2016-11-14",
+      "description": "Creating Planned Development District 016-45 based on the Commercial-1 district regulations with modified uses on about 2.011 acres at the southeast corner of Westgrove Drive and Sojourn Drive"
+    }
+  ]
+}
