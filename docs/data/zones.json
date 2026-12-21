@@ -2145,13 +2145,26 @@
   },
   "PD 84-094": {
     "kind": "pd",
-    "name": "",
+    "name": "4201 Belt Line Road",
     "base": null,
-    "done": false,
-    "file": "PD-84-094.json",
+    "done": true,
+    "file": "PD-84-094-4201-Belt-Line-Road.json",
     "acres": 1.7,
     "mainOrdinance": "084-094",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Max height 8 stories"
+    }
   },
   "PD 86-036": {
     "kind": "pd",
