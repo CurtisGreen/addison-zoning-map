@@ -2585,12 +2585,24 @@
   },
   "PD O15-035": {
     "kind": "pd",
-    "name": "",
-    "base": null,
-    "done": false,
-    "file": "PD-O15-035.json",
+    "name": "Axcess Catering and Events",
+    "base": "CL",
+    "done": true,
+    "file": "PD-O15-035-Axcess-Catering-and-Events.json",
     "acres": 0.5,
     "mainOrdinance": "015-035",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "",
+      "hotel": "S",
+      "daycare": "P",
+      "limits": "Max height 35 ft, Front 25 ft"
+    }
   }
 }

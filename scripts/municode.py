@@ -11,9 +11,9 @@ https://library.municode.com/tx/addison/munidocs/ , open the developer console (
 of `export-js` and press Enter. It saves municode-index.json to your Downloads folder (about a minute).
 The list has to come from a browser: Municode's list API answers scripts with a Cloudflare bot check.
 
-Step 2, `sync`: for each ordinance in the years asked for, skips it if it is already in a PD file in
-docs/data/pd, already downloaded under pdfs/, or already in municode/ordinances.json. Otherwise downloads
-it, reads page 1 (OCR when scanned) and checks the caption. A zoning ordinance goes to
+Step 2, `sync`: for each ordinance in the years asked for, skips it if it is already in the file of a
+finished PD (`done` in zones.json), already downloaded under pdfs/, or already in municode/ordinances.json.
+Otherwise downloads it, reads page 1 (OCR when scanned) and checks the caption. A zoning ordinance goes to
 pdfs/municode/<year>/<id>.pdf. A special use permit that changes no zoning, and any other ordinance, is
 deleted and recorded ("special use permit" or "not zoning") so later runs skip it; an SUP that also rezones
 or amends a PD is zoning. A page 1 that OCR cannot read is kept as "unreadable" for a person to check.
@@ -169,13 +169,16 @@ def latest_index():
     return read_json(INDEX, {})
 
 
-def keys_in_pd_files():
-    keys = set()
-    for path in (ROOT / "docs" / "data" / "pd").glob("*.json"):
-        for ordinance in json.loads(path.read_text(encoding="utf-8")).get("ordinances", []):
-            if key := ordinance_key(ordinance["id"]):
-                keys.add(key)
-    return keys
+def keys_in_finished_pds():
+    """Ordinances whose every PD is `done`. An unfinished PD's file lists its ordinances before anyone reads them."""
+    data = ROOT / "docs" / "data"
+    zones = read_json(data / "zones.json", {})
+    finished, unfinished = set(), set()
+    for path in (data / "pd").glob("*.json"):
+        pd = read_json(path, {})
+        keys = finished if zones.get(pd["id"], {}).get("done") else unfinished
+        keys.update(key for o in pd.get("ordinances", []) if (key := ordinance_key(o["id"])))
+    return finished - unfinished
 
 
 def local_pdfs():
@@ -334,7 +337,7 @@ def load_manifest():
     data = read_json(MANIFEST, {"ordinances": []})
     return {"about": ("Every Municode ordinance scripts/municode.py has seen. status: zoning (PDF at path), "
                       "not zoning (deleted, skipped from now on), special use permit (an SUP that changes "
-                      "no zoning; deleted, skipped from now on), processed (already in a PD file), "
+                      "no zoning; deleted, skipped from now on), processed (already in a finished PD's file), "
                       "unreadable (page 1 could not be read; PDF kept at path for a person to check), "
                       "missing (Municode has only a placeholder page), skipped (an index, not an ordinance), "
                       "failed (retried next run). url is the Municode download link."),
@@ -353,9 +356,9 @@ def sync(years, workers):
         print(f"Not in the exported list: {missing}. Export again if Municode has added them.")
     manifest = load_manifest()
     log(f"{len(manifest['ordinances'])} ordinances already recorded; scanning PD files and pdfs/")
-    in_pd = keys_in_pd_files()
+    in_pd = keys_in_finished_pds()
     local = local_pdfs()
-    log(f"{len(in_pd)} ordinances in PD files, {len(local)} PDFs under pdfs/; sorting the list")
+    log(f"{len(in_pd)} ordinances in finished PDs, {len(local)} PDFs under pdfs/; sorting the list")
 
     todo, counts, used_files = [], {}, {}
     for raw in sorted((e for e in index["entries"] if e["year"] in years), key=lambda e: (e["year"], e["heading"])):
@@ -376,20 +379,20 @@ def sync(years, workers):
                 continue
             if new in KEEP and status in DROP:
                 status = None  # deleted under an older rule that the current one disagrees with: download again
-        final = status in FINAL
+        key = ordinance_key(ordinance_id) if ordinance_id else None
+        final = status in FINAL and not (status == "processed" and key not in in_pd)
         if status in KEEP and old.get("path") and not (ROOT / old["path"]).is_file():
             final = False  # the PDF was deleted by hand: download it again
         if final:
             counts["already recorded"] = counts.get("already recorded", 0) + 1
             continue
-        key = ordinance_key(ordinance_id) if ordinance_id else None
         if ordinance_id is None:
             manifest["ordinances"][raw["node"]] = {**base, "status": "skipped", "path": None}
             counts["index documents"] = counts.get("index documents", 0) + 1
             continue
         if key in in_pd:
             manifest["ordinances"][raw["node"]] = {**base, "status": "processed", "path": relative(local.get(key))}
-            counts["in a PD file"] = counts.get("in a PD file", 0) + 1
+            counts["in a finished PD"] = counts.get("in a finished PD", 0) + 1
             continue
         if key in local:
             manifest["ordinances"][raw["node"]] = classify_local(base, local[key])

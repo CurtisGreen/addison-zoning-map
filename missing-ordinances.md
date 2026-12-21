@@ -6,11 +6,10 @@ Last checked against the Town GIS: 2026-12-01.
 
 ## Ordinances with no PDF on the Town GIS
 
-| Ordinance | PD                         | Where it is cited                                                                                                                                                          | Town GIS                                                       |
-| --------- | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
-| 2018-09   | Fourteen555 Dallas Parkway | Town map point inside the PD: special use permit for a restaurant with alcohol sales at 14555 Dallas Pkwy (Ascension, 2018-03-06). Not read; it may be a per-tenant permit | Row has a blank link                                           |
-| 26-050    | Vitruvian Park             | Town map point inside the PD: development plans for Blocks 300, 301 and 303 (2026-12-08). Not read; it probably belongs to the PD                                          | Link is a Municode page; the download failed with an SSL error |
-| 784       | Red Roof Inn               | The original PD ordinance; 083-010 replaces its Section 2 (uses). No document gives its year: ordinances 739 (1981-10-27) and 808 (1982-06-22) bracket it                  | No row; no URL guessed                                         |
+| Ordinance | PD                         | Where it is cited                                                                                                                                                          | Town GIS               |
+| --------- | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------- |
+| 2018-09   | Fourteen555 Dallas Parkway | Town map point inside the PD: special use permit for a restaurant with alcohol sales at 14555 Dallas Pkwy (Ascension, 2018-03-06). Not read; it may be a per-tenant permit | Row has a blank link   |
+| 784       | Red Roof Inn               | The original PD ordinance; 083-010 replaces its Section 2 (uses). No document gives its year: ordinances 739 (1981-10-27) and 808 (1982-06-22) bracket it                  | No row; no URL guessed |
 
 ## Development plans missing from ordinance PDFs
 
@@ -71,6 +70,7 @@ Probably old-style numbers or typos in the town data. Check what each one is.
 
 | Ordinance | PD         | Source                                                                                                  |
 | --------- | ---------- | ------------------------------------------------------------------------------------------------------- |
+| O26-050   | PD 007-034 | Municode (supplied by the user); permalink in the PD file                                               |
 | O26-043   | PD 85-006  | Municode (supplied by the user); permalink in the PD file                                               |
 | O26-044   | PD 85-006  | Municode (supplied by the user); permalink in the PD file                                               |
 | O24-022   | PD O26-007 | Municode (downloaded by hand); permalink in the PD file                                                 |

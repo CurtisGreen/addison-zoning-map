@@ -117,6 +117,12 @@
       "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/8a26b4e8497ed/pdf",
       "date": "2024-05-28",
       "description": "Amend PD O07-034 to approve a revised concept plan for a multifamily development of 1,144 dwelling units and associated amenity space on 15.2 acres at the terminus of Ponte Avenue, south of Vitruvian Park and west of Bella Lane"
+    },
+    {
+      "id": "026-050",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/9c3874e4ed1c2/pdf",
+      "date": "2026-12-08",
+      "description": "PD approval of development plans for Blocks 300, 301, & 303."
     }
   ],
   "uses": [
@@ -1082,6 +1088,7 @@
     "020-42": "Revised 3990 Vitruvian Way plans to turn amenity space into one more apartment",
     "021-045": "Revised concept plan and development plan for 85 apartments on 5.1 acres, with waivers for build-to line, materials, and colors",
     "016-018": "Development plan for a retail center on 11.5 acres, with a waiver for 6 building materials on Building B",
-    "024-028": "Revised concept plan: 1,144 multifamily units redistributed across Blocks 301, 302 and 303 on 15.2 acres"
+    "024-028": "Revised concept plan: 1,144 multifamily units redistributed across Blocks 301, 302 and 303 on 15.2 acres",
+    "026-050": "Development plan for 708 apartments and an amenity building, with waivers for garage length and build-to line"
   }
 }
