@@ -9,6 +9,7 @@ For each link the user supplies: download it, skip the ordinance if it is alread
 
 ## 1. Download and triage
 
+- **Years instead of links:** when the user names years rather than links, use `municode/ordinances.json`, written by `python scripts/municode.py sync <years>` (see its help; run it only if the user asks). Take the entries for those years with `status` "zoning": `path` is the PDF, already downloaded, and `url` is its Municode link. Then continue from "Identify" below.
 - **Download:** a link the user supplies is permission to download that one URL, once, into `tmp/<year>/<n>.pdf`. Download nothing else. The server ignores range and header requests, so use a plain GET. Two links to the same ordinance count as one.
 - **Identify:** extract each PDF with `pdftotext -layout` and read the id from the first page (`ORDINANCE NO. O24-032`). If the text layer is garbled, read the page image. PD files write ids with a leading zero (`024-032`); search both forms. Keep the link with its ordinance id.
 - **Already processed?** Search the id in `docs/data`, `scripts/` and `missing-ordinances.md`. In the PD files: note it as old and skip. Only in `missing-ordinances.md`: it is now found, so continue.
