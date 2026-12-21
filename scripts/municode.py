@@ -30,6 +30,7 @@ import re
 import shutil
 import sys
 import threading
+import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
@@ -103,6 +104,10 @@ READABLE = re.compile(r"[O0]RD[I1L]NANC[E3]|ADD[I1L]S[O0]N", re.I)
 PLACEHOLDER = re.compile(r"\bIS\s+MISSING\b", re.I)
 CAPTION_END = re.compile(r"WHEREAS|BE\s+IT\s+(?:HEREBY\s+)?ORDAINED|NOW,?\s+THEREFORE", re.I)
 MIN_LETTERS = 40
+
+
+def log(message):
+    print(f"[{time.strftime('%H:%M:%S')}] {message}", flush=True)
 
 
 # --- Ordinance ids ----------------------------------------------------------------------------
@@ -206,12 +211,16 @@ def read_page_one(pdf):
     text = run("pdftotext", "-enc", "UTF-8", "-layout", "-f", "1", "-l", "1", str(pdf), "-")
     letters = len(re.findall(r"[A-Za-z]", text))
     garbled = sum(text.count(c) for c in GARBLED_CHARACTERS) >= GARBLED_THRESHOLD
-    shaky = garbled or len(BROKEN_WORD.findall(text)) >= 3 or not READABLE.search(text)
     captions = []
     if letters >= MIN_LETTERS:
         caption = caption_of(text)
+        status = classify(caption)
+        # Judge the caption, not the page: some scans carry a text layer that is garbage only in the caption
+        # area while the body below reads cleanly (O11-020, O11-030)
+        shaky = (garbled or len(BROKEN_WORD.findall(caption)) >= 3 or not READABLE.search(caption)
+                 or status == "unreadable")
         if not shaky or ZONING_CHANGE.search(caption):
-            return classify(caption), caption, "text"
+            return status, caption, "text"
         captions.append(caption)
     for dpi in OCR_DPIS:
         captions.append(caption_of(ocr_page_one(pdf, dpi)))
@@ -264,11 +273,16 @@ def process(entry):
     """Download one ordinance, read page 1 and file it. Returns the updated entry."""
     INCOMING.mkdir(parents=True, exist_ok=True)
     temp = INCOMING / f"{entry['node']}.pdf"
+    label = entry["id"]
+    log(f"  {label}: downloading")
+    started = time.monotonic()
     try:
         with urllib.request.urlopen(entry["url"], timeout=180) as response:
             data = response.read()
     except OSError as error:
+        log(f"  {label}: download failed after {time.monotonic() - started:.1f}s: {error}")
         return {**entry, "status": "failed", "error": str(error)}
+    log(f"  {label}: downloaded {len(data) // 1024} KB in {time.monotonic() - started:.1f}s")
     if data[:4] != b"%PDF":
         return {**entry, "status": "failed", "error": f"not a PDF ({len(data)} bytes)"}
     temp.write_bytes(data)
@@ -287,9 +301,23 @@ def process(entry):
     return {**entry, **checked, "status": status, "path": relative(dest)}
 
 
+def read_saved_page_one(pdf):
+    """(status, caption, method) from the page 1 text pd.py fetch saved next to the PDF (<id>/p001.txt), or None
+    when there is none or it cannot be read, so the caller reads the PDF itself."""
+    saved = pdf.with_suffix("") / "p001.txt"
+    if not saved.is_file():
+        return None
+    caption = caption_of(saved.read_text(encoding="utf-8").removeprefix("[OCR]"))
+    status = classify(caption)
+    if status == "unreadable" or not READABLE.search(caption):
+        return None
+    return status, caption, "saved text"
+
+
 def classify_local(entry, path):
     """An ordinance already downloaded elsewhere under pdfs/ and not in a PD file: read it where it is."""
-    status, caption, method = read_page_one(path)
+    log(f"  {entry['id']}: reading the copy already at {relative(path)}")
+    status, caption, method = read_saved_page_one(path) or read_page_one(path)
     return {**entry, "status": status, "path": relative(path),
             "checked": datetime.date.today().isoformat(), "read": method, "caption": caption[:CAPTION_KEPT]}
 
@@ -314,16 +342,20 @@ def load_manifest():
 
 
 def sync(years, workers):
+    log("Checking pdftotext, pdftoppm and tesseract")
     for tool in REQUIRED_TOOLS:
         require(tool)
+    log("Loading the exported ordinance list")
     index = latest_index()
     available = {e["year"] for e in index["entries"]}
     missing = sorted(years - available)
     if missing:
         print(f"Not in the exported list: {missing}. Export again if Municode has added them.")
     manifest = load_manifest()
+    log(f"{len(manifest['ordinances'])} ordinances already recorded; scanning PD files and pdfs/")
     in_pd = keys_in_pd_files()
     local = local_pdfs()
+    log(f"{len(in_pd)} ordinances in PD files, {len(local)} PDFs under pdfs/; sorting the list")
 
     todo, counts, used_files = [], {}, {}
     for raw in sorted((e for e in index["entries"] if e["year"] in years), key=lambda e: (e["year"], e["heading"])):
@@ -371,6 +403,8 @@ def sync(years, workers):
     print(f"Years {', '.join(str(y) for y in sorted(years))}: {len(todo)} to download; skipped " +
           (", ".join(f"{n} {why}" for why, n in counts.items()) or "none"))
     save(manifest)
+    if todo:
+        log(f"Downloading and reading {len(todo)} with {workers} workers")
     done, lock = 0, threading.Lock()
     try:
         with ThreadPoolExecutor(max_workers=workers) as pool:

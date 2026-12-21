@@ -20,6 +20,12 @@
       "description": "Amend ORD 093-018 - to provide for development plans in an existing planned development district"
     },
     {
+      "id": "006-026-1",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2006/006-026-1%20Amend%20Zoning%20for%20Ashton-Woods%20Development.pdf",
+      "date": "2006-06-27",
+      "description": "Change zoning from PD (ORD 626, 093-018) to the Belt Line Rd Zoning District (BL) and approving a concept plan"
+    },
+    {
       "id": "011-010",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2011/011-010%20SUP%20Beer_Wine%20Sales%20Kroger.pdf",
       "date": "2011-02-08",
@@ -411,6 +417,7 @@
     "093-018": "Replaced PD 092-048 with a PD for Addison Town Center retail on 42.5 acres",
     "004-030": "Approved Bank One development plans at 3790 Belt Line Rd on 1.82 acres",
     "006-016": "Approved Capital One Bank development plans at 3790 Belt Line Rd",
+    "006-026-1": "Rezoned part of the PD into the Belt Line district (Ashton Woods, 8-acre tract)",
     "011-010": "Added off-premises beer and wine sales by special use permit for Kroger at 3770 Belt Line",
     "011-048": "Added a beverage container recycling facility by special use permit at 3770 Belt Line",
     "015-030": "Revised the permitted uses, the Kroger facade and total parking to 1,950 spaces",

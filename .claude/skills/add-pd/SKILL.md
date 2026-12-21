@@ -47,6 +47,7 @@ After the chain, `fetch` lists the town-map ordinances whose point lies inside t
 - It belongs if it amends or restates the PD, is a site plan for it, or changes how a use is treated on the PD's land (not allowed to special use permit, or allowed to permit required). A permit, sign exception or other approval for one tenant that changes nothing for the PD does not.
 - Add the ones that belong to the PD's `ordinances` (id, url, date and description from `gis_api.py ordinances`) and read them with the rest. Say if the PD is made of separate ordinances for different lots.
 - Mention a polygon ordinance in the step 6 report only when you are unsure whether it belongs.
+- `fetch` then lists ordinances whose town-map description names this PD but that lie outside its polygon. Read each in full. One that took land out of the PD (rezoned part of it to another district or a new PD) goes in the PD's `ordinances` with a `history` line such as "Rezoned 10.1 acres out of the PD into the Belt Line district (Trammell Crow)", and changes nothing else. One that amends the PD itself belongs as a polygon ordinance would.
 
 ## 3. Read
 

@@ -214,6 +214,33 @@ def ordinances_on_map(pd_id, ordinances):
     return found
 
 
+def id_forms(ordinance_id):
+    """Spellings a town-map description may use for an ordinance: '080-626' -> 080-626, 80-626, O80-626 and 626.
+    The bare number is only for numbers of three or more digits that don't start with 0 (old ordinances are cited
+    by it, 'ORD 626'); '018' alone would match too much."""
+    m = re.fullmatch(r"O?0?(\d{2})-(\d+)(?:-\d+)?", ordinance_id.strip(), re.IGNORECASE)
+    if not m:
+        return {ordinance_id.strip()}
+    year, number = m.groups()
+    forms = {f"0{year}-{number}", f"{year}-{number}", f"O{year}-{number}"}
+    if len(number) >= 3 and not number.startswith("0"):
+        forms.add(number)
+    return forms
+
+
+def ordinances_naming_pd(pd_id, main_id, skip_ids):
+    """Town-map ordinances whose description cites this PD's ordinance, other than skip_ids. They are not inside
+    the PD's polygon when they took land out of the PD (006-026-1 rezoned part of PDs 626 and 093-018 to Belt
+    Line), so ordinances_on_map cannot find them."""
+    forms = id_forms(main_id) | id_forms(pd_id.removeprefix("PD ").removesuffix("?"))
+    cites = re.compile(r"(?<![\w-])(?:" + "|".join(re.escape(f) for f in sorted(forms, key=len, reverse=True)) + r")(?![\w-])",
+                       re.IGNORECASE)
+    rows = gis_api.ordinances(" OR ".join(f"DESCRIPTIO LIKE '%{f}%'" for f in sorted(forms)))
+    found = {row["ORD_ID"].strip(): row for row in rows
+             if row["ORD_ID"].strip() not in skip_ids and cites.search(row["DESCRIPTIO"] or "")}
+    return sorted(found.values(), key=lambda row: row["DATE_"] or 0)
+
+
 def download(url, pdf):
     """Save a town PDF and return the url that worked, or None. The town map's year folder is sometimes off by one,
     so a 404 is retried with the year one later and one earlier."""
@@ -258,25 +285,36 @@ def fetch(pd_id, pd):
         print(f"  {ordinance['id']}  {ordinance['date']}  {len(texts)} pages{ocr_note}\n"
               f"     {ordinance['description'][:140]}\n"
               f"     text: {text_folder.relative_to(ROOT)}/pNNN.txt   pdf: {pdf.relative_to(ROOT)}")
+    # A PD the town map gives no code (mainOrdinance null) falls back to the oldest ordinance in its chain
+    main_id = pd.get("mainOrdinance") or ordinances[0]["id"]
+    names = {main_id, main_id.split("-")[-1].lstrip("0")}  # "078-459" and "459"
+    names_this_pd = re.compile(r"\b(?:" + "|".join(re.escape(name) for name in names if len(name) >= 3) + r")\b")
+
+    def show(row):
+        ordinance_id, link = row["ORD_ID"].strip(), row["HYPERLINK"]
+        print(f"  {ordinance_id}  {(row['DESCRIPTIO'] or '').strip()[:110]}  [{(row['ADDRESS'] or '').strip()}]  {link or 'no link'}")
+        pdf = folder / f"{ordinance_id}.pdf"
+        if link and not pdf.exists() and not download(link, pdf):
+            print("     not downloadable: open the link by hand")
+            return
+        text = " ".join(run("pdftotext", "-layout", str(pdf), "-").split()) if pdf.exists() else ""
+        section = re.search(r"SECTION\s*1\b.{0,300}", text, re.IGNORECASE)
+        print(f"     Section 1: {section[0] if section else text[:300] or '(no text layer: open the PDF)'}")
+        if names_this_pd.search(text):
+            print(f"     NAMES THIS PD ({main_id}): read it, it may amend the PD")
+
     extra = ordinances_on_map(pd_id, ordinances)
     if extra:
         print("\nOrdinances the town map places inside this PD that are not in its chain (read them; some may be per-tenant permits):")
-        # A PD the town map gives no code (mainOrdinance null) falls back to the oldest ordinance in its chain
-        main_id = pd.get("mainOrdinance") or ordinances[0]["id"]
-        names = {main_id, main_id.split("-")[-1].lstrip("0")}  # "078-459" and "459"
-        names_this_pd = re.compile(r"\b(?:" + "|".join(re.escape(name) for name in names if len(name) >= 3) + r")\b")
         for row in extra:
-            ordinance_id, link = row["ORD_ID"].strip(), row["HYPERLINK"]
-            print(f"  {ordinance_id}  {(row['DESCRIPTIO'] or '').strip()[:110]}  [{(row['ADDRESS'] or '').strip()}]  {link or 'no link'}")
-            pdf = folder / f"{ordinance_id}.pdf"
-            if link and not pdf.exists() and not download(link, pdf):
-                print("     not downloadable: open the link by hand")
-                continue
-            text = " ".join(run("pdftotext", "-layout", str(pdf), "-").split()) if pdf.exists() else ""
-            section = re.search(r"SECTION\s*1\b.{0,300}", text, re.IGNORECASE)
-            print(f"     Section 1: {section[0] if section else text[:300] or '(no text layer: open the PDF)'}")
-            if names_this_pd.search(text):
-                print(f"     NAMES THIS PD ({main_id}): read it, it may amend the PD")
+            show(row)
+    skip = {o["id"] for o in ordinances} | {row["ORD_ID"].strip() for row in extra}
+    named = ordinances_naming_pd(pd_id, main_id, skip)
+    if named:
+        print("\nOrdinances whose town-map description names this PD but that lie outside it (read them; one that took "
+              "land out of the PD goes in its History):")
+        for row in named:
+            show(row)
     print(f"\nData file {pd_file.relative_to(ROOT)}: add the rules to it from the schema in the add-pd skill. Nothing under docs/data was changed.")
 
 

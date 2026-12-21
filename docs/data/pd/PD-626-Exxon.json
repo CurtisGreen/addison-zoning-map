@@ -14,6 +14,12 @@
       "description": "Approval of revised development plans in a planned development district (ORD 626)"
     },
     {
+      "id": "006-026-1",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2006/006-026-1%20Amend%20Zoning%20for%20Ashton-Woods%20Development.pdf",
+      "date": "2006-06-27",
+      "description": "Change zoning from PD (ORD 626, 093-018) to the Belt Line Rd Zoning District (BL) and approving a concept plan"
+    },
+    {
       "id": "011-062",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2011/011-062,%20amend.%20ord.%20626,%20sup%20beer%20%26%20wine,%20wendys_exxon.pdf",
       "date": "2011-10-11",
@@ -400,6 +406,7 @@
   "history": {
     "080-626": "Rezoned Local Retail, Apartment and Residential land to PD No. 18 for local retail uses on 73.6 acres",
     "097-031": "Approved revised development plans for a 0.85-acre retail center",
+    "006-026-1": "Rezoned part of the PD into the Belt Line district (Ashton Woods, 8-acre tract)",
     "011-062": "Restated permitted uses: added restaurant and off-premises beer and wine by SUP, dropped hotel and movie theater"
   }
 }
