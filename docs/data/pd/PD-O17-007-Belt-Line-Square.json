@@ -1,0 +1,98 @@
+{
+  "id": "PD O17-007",
+  "originalName": "Belt Line Square",
+  "name": "Belt Line Square",
+  "base": "CL",
+  "legacyBase": "Local Retail (LR)",
+  "ordinances": [
+    {
+      "id": "017-007",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2017/O17-007.pdf",
+      "date": "2017-02-28",
+      "description": "Case 1751-Z: Rezone LR (571) to PD O17-007 based on LR regulations with modified uses and standards"
+    }
+  ],
+  "uses": [
+    {
+      "name": "Hospital",
+      "permission": "none",
+      "ordinance": "017-007",
+      "page": 1,
+      "quote": "There shall be no 24 hour medical uses."
+    }
+  ],
+  "changesFromBase": {
+    "rows": [
+      {
+        "item": "Hospital",
+        "permission": {
+          "before": "S",
+          "after": "none"
+        },
+        "ordinance": "017-007",
+        "page": 1
+      },
+      {
+        "item": "General retail parking",
+        "change": {
+          "before": "2.5",
+          "after": "3.3 per 1,000 sq ft"
+        },
+        "ordinance": "017-007",
+        "page": 1
+      }
+    ]
+  },
+  "dimensions": {},
+  "parking": [
+    {
+      "use": "Restaurant",
+      "requirement": "10 per 1,000 sq ft, up to 17,442 sq ft of restaurant space",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 100,
+          "unit": "sq ft"
+        }
+      ],
+      "ordinance": "017-007",
+      "page": 1,
+      "quote": "space per 100 square feet (up to a maximum of 17,442 square feet)"
+    },
+    {
+      "use": "General retail",
+      "requirement": "3.3 per 1,000 sq ft",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 300,
+          "unit": "sq ft"
+        }
+      ],
+      "ordinance": "017-007",
+      "page": 1,
+      "quote": "space per 300 square feet"
+    },
+    {
+      "use": "Medical and dental office",
+      "requirement": "3.3 per 1,000 sq ft",
+      "rates": [
+        {
+          "spaces": 1,
+          "per": 300,
+          "unit": "sq ft"
+        }
+      ],
+      "ordinance": "017-007",
+      "page": 1,
+      "quote": "space per 300 square feet"
+    }
+  ],
+  "otherRequirements": [
+    "No drug or alcohol rehabilitation uses.",
+    "No medical use may operate 24 hours a day."
+  ],
+  "history": {
+    "017-007": "Rezoned 3 acres from Local Retail to a PD allowing medical and dental offices"
+  }
+}
