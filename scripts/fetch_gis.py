@@ -55,6 +55,8 @@ MERGED_ZONES = {
     # 086-023 zoned one 3.5-acre tract; the town map codes its south part (15209 and 15215 Addison Road) with 92-075, a
     # sign exception on Dallas Parkway
     "PD 92-075": "PD 86-023",
+    # 084-007 and 091-021 rewrote the conditions of ordinance 623 for all 40 acres it zoned; the town map codes part as 84-007
+    "PD 84-007": "PD 623",
 }
 # Town polygons, by OBJECTID, that the ordinances treat as separate PDs although the town map gives them one ordinance chain
 # (and, for 92 and 198, one code, 96-006; 199 has none). 095-054 and 099-025 each rezoned a piece of the same earlier PD to a

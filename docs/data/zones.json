@@ -541,29 +541,6 @@
       "limits": "Max height 2–4 stories"
     }
   },
-  "PD 84-007": {
-    "kind": "pd",
-    "name": "Les Lacs Garden Homes",
-    "base": null,
-    "done": true,
-    "file": "PD-84-007-Les-Lacs-Garden-Homes.json",
-    "acres": 20.5,
-    "mainOrdinance": "084-007",
-    "placeTypes": ["Residential Living", "Urban Village"],
-    "family": "residential",
-    "popup": {
-      "residential": "1 unit",
-      "residentialPermit": "",
-      "adu": "",
-      "retail": "",
-      "restaurant": "",
-      "office": "",
-      "industry": "",
-      "hotel": "",
-      "daycare": "",
-      "limits": "Max height 36 ft, Front 20 ft"
-    }
-  },
   "PD 85-093": {
     "kind": "pd",
     "name": "Authentix",
@@ -1274,13 +1251,26 @@
   },
   "PD 623": {
     "kind": "pd",
-    "name": "",
+    "name": "Waterford Park",
     "base": null,
-    "done": false,
-    "file": "PD-623.json",
-    "acres": 6.0,
+    "done": true,
+    "file": "PD-623-Waterford-Park.json",
+    "acres": 26.4,
     "mainOrdinance": "080-623",
-    "placeTypes": ["Residential Living"]
+    "placeTypes": ["Residential Living", "Urban Village"],
+    "family": "residential",
+    "popup": {
+      "residential": "1 unit",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Max height 36 ft, Front 20 ft"
+    }
   },
   "PD 21-02": {
     "kind": "pd",
