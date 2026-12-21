@@ -1,7 +1,7 @@
 {
   "id": "PD 625",
   "originalName": "",
-  "name": "",
+  "name": "Hotel Dax",
   "base": null,
   "family": "commercial",
   "acresWithRoads": 22.8,
@@ -275,6 +275,13 @@
       "quote": "Accessory buildings and uses customarily incident to the above USeS Hotel/Motel"
     },
     {
+      "text": "Restaurant",
+      "permission": "S",
+      "ordinance": "084-034",
+      "page": 2,
+      "quote": "grant a special use permit for a restaurant and the sale of alcoholic beverages"
+    },
+    {
       "text": "Accessory buildings and uses customarily incident to the above uses",
       "permission": "A",
       "ordinance": "080-625",
@@ -294,7 +301,6 @@
     },
     "rearSetbackMin": {
       "value": 100,
-      "note": "The ordinance sets this in the same sentence as the 2-story limit north of Proton, so it may apply only there.",
       "ordinance": "080-625",
       "page": 4,
       "quote": "nor be within 100' of the rear property line"
@@ -329,9 +335,6 @@
       "quote": "Hotel/motel: One space per room. Banquet or meeting space in a hotel, one space per 500 square feet"
     }
   ],
-  "sectionNotes": {
-    "parking": "The ordinance heads the office ratio \"(1/400 s.f.)\" but then sets one space per 380 sq ft of floor area."
-  },
   "otherRequirements": [
     "No building may be within 100 ft of a residential lot.",
     "Refuse and refuse containers must be screened from adjacent public streets by a solid fence or wall at least 8 ft high.",
@@ -340,7 +343,7 @@
     "No mechanical equipment may be built to allow keeping articles, goods or materials in the open or in public view.",
     "Before building permits, the Council must approve restrictions for the land similar to those for Quorum South.",
     {
-      "heading": "Courtyard by Marriott site, north of Proton Drive (1985)",
+      "heading": "Courtyard by Marriott site",
       "items": [
         "A wall along Proton Drive must match the one across the street, with openings only at the driveway.",
         "An alternate access must lead from the northeast part of the property onto Midway Road, with signs on Midway.",
@@ -348,7 +351,7 @@
       ]
     },
     {
-      "heading": "1.87-acre site at the northwest corner of Midway Road and Proton Drive (1998)",
+      "heading": "Site at the NW corner of Midway and Proton",
       "items": [
         "The loading door on the east facade must be recessed into the building and covered by solid doors as tall as the opening.",
         "The drive on the east (front) side of the building must be a fire lane built to current specifications.",
@@ -358,9 +361,12 @@
   ],
   "history": {
     "080-625": "Rezoned residential land to PD No. 17 for local retail, office, and hotel uses",
+    "084-034": "Special use permit for the Harvey House restaurant with alcohol sales, banning gaming machines",
     "085-085": "Approved Courtyard by Marriott plans north of Proton, with wall and access requirements",
+    "085-086": "Special use permit for the Courtyard by Marriott restaurant with alcohol sales",
     "098-010": "Approved plans for a 1.87-acre site, with loading door, fire lane, and screening requirements",
-    "009-041": "Replaced Local Retail parking and area rules with office and hotel parking ratios"
+    "009-041": "Replaced Local Retail parking and area rules with office and hotel parking ratios",
+    "009-042": "Revised Crowne Plaza restaurant permit for a meeting room addition, dropping the gaming ban"
   },
   "ordinances": [
     {
@@ -370,10 +376,22 @@
       "description": "Change zoning from Residential to Planned Development"
     },
     {
+      "id": "084-034",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-034%20-%201984.pdf",
+      "date": "1984-05-22",
+      "description": "Special Use Permit for a restaurant and the sale of alcoholic beverages for on-premises consumption"
+    },
+    {
       "id": "085-085",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-085%20-%201985.pdf",
       "date": "1985-11-05",
       "description": "Amending PD Ordinance No. 625, by amending Section 3.1 to improve the said property."
+    },
+    {
+      "id": "085-086",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-086%20-%201985.pdf",
+      "date": "1985-11-05",
+      "description": "SUP for a restaurant and the sale of alcoholic beverages for on-premises consumption"
     },
     {
       "id": "098-010",
@@ -386,6 +404,12 @@
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2009/009-041%201588-Z%20SUP%20Crowne%20Plaza%20Parking.pdf",
       "date": "2009-12-08",
       "description": "Amend ORD 625, Sect 3, Para 4,  to provide for parking regulations"
+    },
+    {
+      "id": "009-042",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2009/009-042%201589%20SUP%20Crowne%20Plaza%20Rest%20%26%20Alcohol%20On-Premises.pdf",
+      "date": "2009-12-08",
+      "description": "Amending existing SUP for a restaurant and the sale of alcohol for on-premises consumption only"
     }
   ]
 }
