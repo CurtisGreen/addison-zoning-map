@@ -1,0 +1,58 @@
+{
+  "id": "PD 84-035",
+  "originalName": "Diana Cheng & Associates",
+  "name": "Valero",
+  "base": null,
+  "family": "commercial",
+  "ordinances": [
+    {
+      "id": "084-035",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-035%20-%201984.pdf",
+      "date": "1984-05-22",
+      "description": "Change zoning from Local Retail (LR) to Planned Development (PD)"
+    },
+    {
+      "id": "095-027",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1995/095-027%20-%201995.pdf",
+      "date": "1995-06-13",
+      "description": "Special use permit for a gasoline service station and convenience store"
+    }
+  ],
+  "uses": [
+    {
+      "text": "Office building",
+      "ordinance": "084-035",
+      "page": 3,
+      "quote": "story office building - 151,255 gross sq. ft."
+    },
+    {
+      "text": "Gasoline service station with convenience store",
+      "permission": "S",
+      "ordinance": "095-027",
+      "page": 2,
+      "quote": "to grant a special use permit to a gasoline service station with convenience store"
+    }
+  ],
+  "dimensions": {
+    "heightMaxStories": {
+      "value": { "Office": 10 },
+      "ordinance": "084-035",
+      "page": 3,
+      "quote": "Ten (10) story office building"
+    },
+    "floorAreaMax": {
+      "value": { "Office": 151255 },
+      "ordinance": "084-035",
+      "page": 3,
+      "quote": "story office building - 151,255 gross sq. ft."
+    }
+  },
+  "otherRequirements": [
+    "Utility relocation and placement must follow the electric company's recommendations.",
+    "The developer pays to relocate any existing water or sewer lines."
+  ],
+  "history": {
+    "084-035": "Rezoned from Local Retail to PD for one 10-story office building",
+    "095-027": "Special use permit for an Exxon station and convenience store on the corner lot"
+  }
+}

@@ -2100,13 +2100,26 @@
   },
   "PD 84-035": {
     "kind": "pd",
-    "name": "",
+    "name": "Valero",
     "base": null,
-    "done": false,
-    "file": "PD-84-035.json",
+    "done": true,
+    "file": "PD-84-035-Valero.json",
     "acres": 2.0,
     "mainOrdinance": "084-035",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Max height 10 stories"
+    }
   },
   "PD 89-011": {
     "kind": "pd",
