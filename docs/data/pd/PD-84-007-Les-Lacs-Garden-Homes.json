@@ -1,0 +1,143 @@
+{
+  "id": "PD 84-007",
+  "originalName": "Les Lacs Garden Homes",
+  "name": "Les Lacs Garden Homes",
+  "base": null,
+  "family": "residential",
+  "uses": [
+    {
+      "text": "Single-family detached",
+      "ordinance": "080-623",
+      "page": 3,
+      "quote": "Single-family detached"
+    },
+    {
+      "text": "Zero lot line/patio home",
+      "ordinance": "080-623",
+      "page": 3,
+      "quote": "Zero Lot Line/Patio Home"
+    }
+  ],
+  "dimensions": {
+    "densityMax": {
+      "value": 5.5,
+      "ordinance": "091-021",
+      "page": 2,
+      "quote": "Units per acre - five and one-half (5 1/2) maximum"
+    },
+    "lotAreaMin": {
+      "value": 3600,
+      "ordinance": "091-021",
+      "page": 2,
+      "quote": "Minimum lot area - 3,600 square feet"
+    },
+    "lotWidthMin": {
+      "value": 40,
+      "note": "12 ft for flag lots the developer marks on the plat.",
+      "ordinance": "091-021",
+      "page": 2,
+      "quote": "Minimum lot width at building line to be (40) feet; 12 feet for all \"flag\" type lots"
+    },
+    "lotDepthMin": {
+      "value": 90,
+      "ordinance": "091-021",
+      "page": 2,
+      "quote": "Minimum lot depth - 90 feet"
+    },
+    "frontSetbackMin": {
+      "value": 20,
+      "note": "11 ft on lots 67 and 68 of Block C, partial replat of Les Lacs Garden Homes.",
+      "ordinance": "091-021",
+      "page": 2,
+      "quote": "minimum front yard setback of (20) feet except for lots (67) and (68) of Block C"
+    },
+    "sideSetbackMin": {
+      "value": "none",
+      "note": "Buildings must be at least 6 ft apart, with no accessory buildings in that space.",
+      "ordinance": "091-021",
+      "page": 2,
+      "quote": "Side yard - none required except there will be a minimum (6) foot separation between the buildings"
+    },
+    "rearSetbackMin": {
+      "value": "none",
+      "ordinance": "091-021",
+      "page": 2,
+      "quote": "Rear yard - none required"
+    },
+    "livingAreaMin": {
+      "value": 1250,
+      "ordinance": "091-021",
+      "page": 2,
+      "quote": "Minimum floor area per dwelling unit - 1,250 gross square feet of air-conditioned space"
+    },
+    "lotCoverageMax": {
+      "value": 60,
+      "ordinance": "091-021",
+      "page": 3,
+      "quote": "Maximum lot coverage - 60%"
+    },
+    "heightMaxStories": {
+      "value": 2,
+      "ordinance": "091-021",
+      "page": 3,
+      "quote": "Maximum height - two habitable stories,k with total height not to exceed 36 feet"
+    },
+    "heightMax": {
+      "value": 36,
+      "ordinance": "091-021",
+      "page": 3,
+      "quote": "two habitable stories,k with total height not to exceed 36 feet"
+    },
+    "masonryAllWallsMin": {
+      "value": 70,
+      "note": "Ground floor only.",
+      "ordinance": "091-021",
+      "page": 3,
+      "quote": "constructed of a minimum 70% masonry material on the ground floor"
+    }
+  },
+  "parking": [
+    {
+      "use": "House",
+      "requirement": "2-car enclosed garage per house",
+      "rates": [{ "spaces": 2, "per": 1, "unit": "dwelling unit" }],
+      "ordinance": "091-021",
+      "page": 3,
+      "quote": "All residences should be provided with a two car enclosed garage"
+    }
+  ],
+  "otherRequirements": [
+    "Most lots must be at least 5,000 sq ft.",
+    "Front-facing garages and carports must be at least 20 ft from public rights-of-way and easements (11 ft on lots 67 and 68 of Block C).",
+    "Each lot must also have open off-street parking outside the garage.",
+    "On lots 49 to 68 of the Waterford Addition, north-facing second-floor windows must have sills at least 6 ft 6 in above the floor, so they cannot look into back yards on Rive Lane.",
+    "Each lot must give the adjacent lot a maintenance easement at least 3 ft wide along the side yard.",
+    "Every home must have an electric garage door opener.",
+    "Trash storage and pick-up areas for each home must be permanently screened from view."
+  ],
+  "history": {
+    "080-623": "Rezoned 40 acres from residential to PD No. 15 for houses and patio homes",
+    "084-007": "Set 20 ft front yards and 6 ft side yards, banning rear second-story windows",
+    "091-021": "Repealed 084-007; raised minimum home size to 1,250 sq ft, added 70% ground-floor masonry"
+  },
+  "ordinances": [
+    {
+      "id": "080-623",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1980/623%20-%201980.pdf",
+      "date": "1980-10-14",
+      "description": "Change zoning from Residential to Planned Development"
+    },
+    {
+      "id": "084-007",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-007%20-%201984.pdf",
+      "date": "1984-02-28",
+      "description": "Amend ORD 623 for an existing Planned Development, to set forth special conditions on property."
+    },
+    {
+      "id": "091-021",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1991/091-021%20-%201991.pdf",
+      "date": "1991-04-23",
+      "description": "Amend planned development ordinance no. 623"
+    }
+  ]
+}

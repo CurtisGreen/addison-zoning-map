@@ -543,13 +543,26 @@
   },
   "PD 84-007": {
     "kind": "pd",
-    "name": "",
+    "name": "Les Lacs Garden Homes",
     "base": null,
-    "done": false,
-    "file": "PD-84-007.json",
+    "done": true,
+    "file": "PD-84-007-Les-Lacs-Garden-Homes.json",
     "acres": 20.5,
     "mainOrdinance": "084-007",
-    "placeTypes": ["Residential Living", "Urban Village"]
+    "placeTypes": ["Residential Living", "Urban Village"],
+    "family": "residential",
+    "popup": {
+      "residential": "1 unit",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Max height 36 ft, Front 20 ft"
+    }
   },
   "PD 85-093": {
     "kind": "pd",
