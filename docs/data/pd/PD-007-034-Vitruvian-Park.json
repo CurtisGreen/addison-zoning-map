@@ -95,6 +95,18 @@
       "description": "Case 1786-Z: Development Plan Approval for Phase 2 & 3 of Vitruvian West Multifamily development"
     },
     {
+      "id": "019-06",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/195431f56872d/pdf",
+      "date": "2019-03-12",
+      "description": "Amending Ordinance 007-034 (Vitruvian Park) by amending Exhibit B to provide additional uses"
+    },
+    {
+      "id": "020-42",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/2c16c86aa492b/pdf",
+      "date": "2020-09-08",
+      "description": "Amending the development plans (Ordinance 011-032) on 4.4 acres at 3990 Vitruvian Way to allow an increase in residential density"
+    },
+    {
       "id": "021-045",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2021/O21-045%20-%202021.pdf",
       "date": "2021-12-14",
@@ -585,6 +597,12 @@
       "quote": "Mixed use (with nonresidential). (Defined under article XXX of the Zoning Ordinance)"
     },
     {
+      "text": "Veterinary clinic",
+      "ordinance": "019-06",
+      "page": 1,
+      "quote": "amended to include veterinary clinic in addition to all other uses permitted under the existing Planned Development District"
+    },
+    {
       "text": "Hotel",
       "group": "Special uses (special use permit)",
       "ordinance": "016-017",
@@ -1060,6 +1078,8 @@
     "016-017": "Added gas station, drive-through restaurant, and movie theater uses; limited the Block 209 and 210 exemptions to Block 211; revised concept plan",
     "016-019": "Development plan for apartments and an amenity center on 5.2 acres, with waivers for smaller 1-bedroom units, less masonry, and four materials",
     "018-041": "Development plan for apartments on 6.9 acres, with a waiver for four building materials",
+    "019-06": "Added veterinary clinic as a permitted use",
+    "020-42": "Revised 3990 Vitruvian Way plans to turn amenity space into one more apartment",
     "021-045": "Revised concept plan and development plan for 85 apartments on 5.1 acres, with waivers for build-to line, materials, and colors",
     "016-018": "Development plan for a retail center on 11.5 acres, with a waiver for 6 building materials on Building B",
     "024-028": "Revised concept plan: 1,144 multifamily units redistributed across Blocks 301, 302 and 303 on 15.2 acres"

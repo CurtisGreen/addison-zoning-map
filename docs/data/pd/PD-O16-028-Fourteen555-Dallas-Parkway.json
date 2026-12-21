@@ -12,6 +12,12 @@
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2017/O17-005%2002142017%2014555%20Dallas%20Parkway.pdf",
       "date": "2017-02-14",
       "description": "Case 1752-Z: Amend PD O16-028 by amending Exhibit B to revise min building height requirement and Approval of a development plan for an office development."
+    },
+    {
+      "id": "019-15",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/195432aedf92b/pdf",
+      "date": "2019-04-25",
+      "description": "Amending the PD at 14555 Dallas Parkway to allow an outdoor display of a demo building for data center/equipment shelter sales"
     }
   ],
   "originalName": "Fourteen555 Dallas Parkway",
@@ -32,6 +38,14 @@
       "ordinance": "016-028",
       "page": 5,
       "quote": "Sale of alcoholic beverages for on-premises consumption in conjunction with a restaurant (upon the issuance of a Special Use Permit)"
+    },
+    {
+      "text": "Outdoor display of a demo building for data center/equipment shelter sales",
+      "permission": "A",
+      "note": "Its exterior walls may be concrete and steel instead of 80% masonry.",
+      "ordinance": "019-15",
+      "page": 1,
+      "quote": "include an outdoor display of a demo building related to the sale of data center/equipment shelters"
     }
   ],
   "dimensions": {
@@ -62,6 +76,15 @@
         },
         "ordinance": "016-028",
         "page": 5
+      },
+      {
+        "item": "Outdoor display of a demo building for data center/equipment shelter sales",
+        "permission": {
+          "before": "none",
+          "after": "A"
+        },
+        "ordinance": "019-15",
+        "page": 1
       },
       {
         "item": "Height, max",
@@ -120,6 +143,7 @@
   },
   "history": {
     "016-028": "Rezoned from I-1 to PD for high density office development",
-    "017-005": "Set 3-story minimum for amenity buildings and approved the office development plan"
+    "017-005": "Set 3-story minimum for amenity buildings and approved the office development plan",
+    "019-15": "Allowed an outdoor demo data center shelter display, with concrete and steel walls"
   }
 }

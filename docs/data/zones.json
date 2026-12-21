@@ -2093,13 +2093,26 @@
   },
   "PD 95-007": {
     "kind": "pd",
-    "name": "",
+    "name": "Holiday Inn & Suites",
     "base": null,
-    "done": false,
-    "file": "PD-95-007.json",
+    "done": true,
+    "file": "PD-95-007-Holiday-Inn-Suites.json",
     "acres": 1.7,
     "mainOrdinance": "095-007",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "",
+      "industry": "",
+      "hotel": "P",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD 06-025": {
     "kind": "pd",

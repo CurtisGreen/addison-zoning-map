@@ -1,0 +1,41 @@
+{
+  "id": "PD 95-007",
+  "originalName": "Country Inns & Suites",
+  "name": "Holiday Inn & Suites",
+  "base": null,
+  "family": "commercial",
+  "uses": [
+    {
+      "text": "Hotel/motel",
+      "ordinance": "095-007",
+      "page": 3,
+      "quote": "shall restricted to a hotel/motel use only"
+    },
+    {
+      "text": "Alcohol sales for on-premises consumption",
+      "permission": "S",
+      "ordinance": "019-28",
+      "page": 1,
+      "quote": "amended to add the sale of alcoholic beverages through a Special Use Permit"
+    }
+  ],
+  "dimensions": {},
+  "history": {
+    "095-007": "Rezoned Local Retail land to PD for a hotel only, following the attached plans",
+    "019-28": "Added on-premises alcohol sales by special use permit, granted for the Holiday Inn restaurant"
+  },
+  "ordinances": [
+    {
+      "id": "095-007",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1995/095-007%20-%201995.pdf",
+      "date": "1995-03-06",
+      "description": "Change zoning from Local Retail (LR) to Planned Development (PD) to allow for hotel/motel use"
+    },
+    {
+      "id": "019-28",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/195433f3004a2/pdf",
+      "date": "2019-07-09",
+      "description": "Amending Ordinance 095-007 (4355 Beltway Drive) by amending the permitted uses and granting an SUP for on-premises alcohol sales"
+    }
+  ]
+}

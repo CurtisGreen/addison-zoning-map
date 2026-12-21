@@ -525,14 +525,6 @@
       ]
     },
     {
-      "heading": "Parking lot on Lot 2R, Block 1, Belt Line Centre (095-031)",
-      "items": [
-        "A wall at least 7 feet high, brick or gridded tilt-wall concrete panels, joins the Sam's wall to the Levitz wall.",
-        "Pecan Square Homeowners' Association approves the wall color; the City Engineer approves the final wall design.",
-        "Staff approves the parking lot lighting plan before a building permit."
-      ]
-    },
-    {
       "heading": "Hilton Garden Inn site (097-030)",
       "items": [
         "The dumpster enclosure is the same brick as the building.",
@@ -579,6 +571,12 @@
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1997/097-030%20-%201997.pdf",
       "date": "1997-08-12",
       "description": "Special use permit for hotel, restaurant & sale of alcohol for on-premises consumption"
+    },
+    {
+      "id": "023-38",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2023/O23-38%20-%202023.pdf",
+      "date": "2023-09-12",
+      "description": "Rezoning 10.1 acres of property to allow mixed use development"
     }
   ],
   "history": {
@@ -587,6 +585,7 @@
     "092-058": "Added more specific minimum parking ratios and an exterior wall rule; repealed 086-012",
     "094-084": "Rewrote the use list; added brewpub, and theater and restaurant need special use permits",
     "095-031": "Approved parking lot plans on Lot 2R, Block 1 with a 7-foot wall and lighting review",
-    "097-030": "Special use permits for a hotel, restaurant and alcohol sales on 2.212 acres (Hilton Garden Inn)"
+    "097-030": "Special use permits for a hotel, restaurant and alcohol sales on 2.212 acres (Hilton Garden Inn)",
+    "023-38": "Rezoned 10.1 acres out of the PD into the Belt Line district (Trammell Crow)"
   }
 }
