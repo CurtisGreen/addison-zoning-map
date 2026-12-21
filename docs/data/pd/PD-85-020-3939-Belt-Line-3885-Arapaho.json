@@ -1,0 +1,112 @@
+{
+  "id": "PD 85-020",
+  "ordinances": [
+    {
+      "id": "085-020",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-020%20-%201985.pdf",
+      "date": "1985-04-09",
+      "description": "Change zoning from Industrial (I-1) to Planned Development (PD) and approve site development plan"
+    },
+    {
+      "id": "086-003",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1986/086-003%20-%201986.pdf",
+      "date": "1986-01-14",
+      "description": "SUP for a restaurant and the sale of alcoholic beverages for on-premises consumption"
+    },
+    {
+      "id": "097-012",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1997/097-012%20-%201997.pdf",
+      "date": "1997-04-08",
+      "description": "Amend NO. 085-020 to provide for revised development plans in order to construct a surface parking lot, and to provide for special conditions"
+    },
+    {
+      "id": "001-010",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2001/001-010%20-%202001.pdf",
+      "date": "2001-04-10",
+      "description": "Approving development plans within Planned Development district 085-020"
+    },
+    {
+      "id": "001-041",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2001/001-041%20-%202001.pdf",
+      "date": "2001-12-21",
+      "description": "Approving revised development plans for an office building in a planned development district (085-020)"
+    },
+    {
+      "id": "002-047",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2002/002-047%20-%202002.pdf",
+      "date": "2002-11-26",
+      "description": "Approving a variance to the Town Ordinance which requires the installation of sidewalks"
+    }
+  ],
+  "originalName": "Addison Plaza",
+  "name": "3939 Belt Line & 3885 Arapaho",
+  "base": null,
+  "family": "commercial",
+  "acresWithRoads": 10.4117,
+  "uses": [
+    {
+      "text": "Office",
+      "ordinance": "085-020",
+      "page": 7,
+      "quote": "907,727 square feet of office space"
+    },
+    {
+      "text": "Retail (Belt Line Road site)",
+      "ordinance": "085-020",
+      "page": 7,
+      "quote": "restaurant/retail facility of 14,000 square feet"
+    },
+    {
+      "text": "Restaurant (Belt Line Road site)",
+      "permission": "S",
+      "ordinance": "086-003",
+      "page": 2,
+      "quote": "special use permit for a restaurant and the sale of"
+    },
+    {
+      "text": "Warehouse and production, with offices (Arapaho Road site)",
+      "ordinance": "001-041",
+      "page": 3,
+      "quote": "the development plans which are attached hereto and made a part hereof for all"
+    }
+  ],
+  "dimensions": {},
+  "parking": [
+    {
+      "use": "Belt Line Road site, all buildings",
+      "requirement": "3.3 per 1,000 sq ft usable building area",
+      "rates": [
+        { "spaces": 1, "per": 300, "unit": "sq ft usable building area" }
+      ],
+      "ordinance": "085-020",
+      "page": 7,
+      "quote": "would be required at one per 300 square feet of usable"
+    }
+  ],
+  "otherRequirements": [
+    {
+      "heading": "Arapaho Road site (north)",
+      "items": [
+        "Development must follow the 2001 plans: a one-story office and warehouse building of 61,431 sq ft in total, with parapet walls on the back.",
+        "Parking must provide 3.3 spaces per 1,000 sq ft of office and 1 per 1,000 sq ft of warehouse.",
+        "No parking is allowed on the triangle of land the town owns."
+      ]
+    },
+    {
+      "heading": "Belt Line Road site (south)",
+      "items": [
+        "Development must follow the 1985 plans, as revised in 1997 for a surface parking lot along Commercial Drive.",
+        "Landscaping, drainage and grading plans must be approved before a construction permit.",
+        "The developer must pay for a traffic signal at Belt Line Road and Commercial Drive when a warrant study shows it is needed."
+      ]
+    }
+  ],
+  "history": {
+    "085-020": "Rezoned 10.4 acres from Industrial to PD for four office towers and a restaurant/retail building",
+    "086-003": "Special use permit for the Kolaches Plus restaurant with alcohol sales",
+    "097-012": "Revised the plans for a surface parking lot, requiring landscaping, drainage and grading plans",
+    "001-010": "Replaced the north site's two 14-story towers with a one-story OsteoMed office/warehouse",
+    "001-041": "Revised the OsteoMed building and parking layout, and required rear parapet walls",
+    "002-047": "Waived sidewalks at 3885 Arapaho Road, which the 2001 plans had required"
+  }
+}

@@ -951,13 +951,26 @@
   },
   "PD 85-020": {
     "kind": "pd",
-    "name": "",
+    "name": "3939 Belt Line & 3885 Arapaho",
     "base": null,
-    "done": false,
-    "file": "PD-85-020.json",
+    "done": true,
+    "file": "PD-85-020-3939-Belt-Line-3885-Arapaho.json",
     "acres": 9.7,
     "mainOrdinance": "085-020",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "S",
+      "office": "P",
+      "industry": "P",
+      "hotel": "",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD O16-039": {
     "kind": "pd",
@@ -1887,13 +1900,26 @@
   },
   "PD 808": {
     "kind": "pd",
-    "name": "",
-    "base": null,
-    "done": false,
-    "file": "PD-808.json",
+    "name": "Concentra Urgent Care",
+    "base": "CG",
+    "done": true,
+    "file": "PD-808-Concentra-Urgent-Care.json",
     "acres": 2.7,
     "mainOrdinance": "082-808",
-    "placeTypes": ["Aviation and Industry"]
+    "placeTypes": ["Aviation and Industry"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "S",
+      "hotel": "S",
+      "daycare": "P",
+      "limits": "No height limit, Front 25 ft"
+    }
   },
   "PD 85-100": {
     "kind": "pd",
