@@ -1,0 +1,33 @@
+{
+  "id": "PD 83-010",
+  "originalName": "Diana Cheng & Associates",
+  "name": "Red Roof Inn",
+  "base": null,
+  "family": "commercial",
+  "ordinances": [
+    {
+      "id": "083-010",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1983/083-010%20-%201983.pdf",
+      "date": "1983-03-15",
+      "description": "Amend existing PD (784) to allow hotel & restaurant and provide for revised site plans"
+    }
+  ],
+  "uses": [
+    {
+      "text": "Hotel",
+      "ordinance": "083-010",
+      "page": 1,
+      "quote": "ORDINANCE NO. 784 TO ALLOW A HOTEL AND RESTAURANT"
+    },
+    {
+      "text": "Restaurant",
+      "ordinance": "083-010",
+      "page": 1,
+      "quote": "ORDINANCE NO. 784 TO ALLOW A HOTEL AND RESTAURANT"
+    }
+  ],
+  "dimensions": {},
+  "history": {
+    "083-010": "Limited the PD to a hotel and restaurant and replaced its site plan"
+  }
+}

@@ -10,6 +10,7 @@ Last checked against the Town GIS: 2026-12-01.
 | --------- | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
 | 2018-09   | Fourteen555 Dallas Parkway | Town map point inside the PD: special use permit for a restaurant with alcohol sales at 14555 Dallas Pkwy (Ascension, 2018-03-06). Not read; it may be a per-tenant permit | Row has a blank link                                           |
 | 26-050    | Vitruvian Park             | Town map point inside the PD: development plans for Blocks 300, 301 and 303 (2026-12-08). Not read; it probably belongs to the PD                                          | Link is a Municode page; the download failed with an SSL error |
+| 784       | Red Roof Inn               | The original PD ordinance; 083-010 replaces its Section 2 (uses). No document gives its year: ordinances 739 (1981-10-27) and 808 (1982-06-22) bracket it                  | No row; no URL guessed                                         |
 
 ## Development plans missing from ordinance PDFs
 
@@ -20,6 +21,7 @@ Each ordinance says the property must follow its attached development plans, but
 | 077-386   | Oaks North              | Attachment "A" also holds the preliminary plat, whose building lines are minimums (Section 3(b)). The PDF has only two field-note pages after the text        |
 | 082-847   | Jani King               | Section 2 allows only a 4 story office building. Page 5 is blank except a "published" note                                                                    |
 | 083-033   | Broadway                | Also Attachment "A". Following them is the only use rule                                                                                                      |
+| 083-010   | Red Roof Inn            | Section 2 allows only a hotel and restaurant. Page 4 is blank                                                                                                 |
 | 083-043   | Sunbelt Shopping Center | The PDF is 4 pages                                                                                                                                            |
 | 084-010   | The Madison             | Following them is the only use rule                                                                                                                           |
 | 084-076   | PD 84-076               | No uses listed. Pages 5-6 are blank                                                                                                                           |

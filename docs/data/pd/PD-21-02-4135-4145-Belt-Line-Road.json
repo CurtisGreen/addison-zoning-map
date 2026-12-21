@@ -1,0 +1,56 @@
+{
+  "id": "PD 21-02",
+  "originalName": "4135-4145 Belt Line Road",
+  "name": "4135-4145 Belt Line Road",
+  "base": "CL",
+  "legacyBase": "Local Retail (LR)",
+  "ordinances": [
+    {
+      "id": "092-051",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1992/092-051%20-%201992.pdf",
+      "date": "1992-08-11",
+      "description": "Change zoning from Industrial-1 (I-1) to Local Retail (LR)"
+    },
+    {
+      "id": "021-002",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2021/O21-002%20-%202021.pdf",
+      "date": "2021-01-12",
+      "description": "Amending the Comprehensive Zoning Ordinance to rezone 5.95 acres of Property from local retail district to planned development district 021-02, based on local retail district standards with modified uses; providing a savings clause"
+    }
+  ],
+  "uses": [],
+  "changesFromBase": {
+    "rows": [
+      {
+        "item": "Medical office parking",
+        "change": {
+          "before": "3.3",
+          "after": "5 per 1,000 sq ft"
+        },
+        "ordinance": "021-002",
+        "page": 1
+      }
+    ]
+  },
+  "dimensions": {},
+  "sectionNotes": {
+    "parking": "The 304 existing spaces count as enough for full occupancy of the two existing buildings, 45,439.7 sq ft in all."
+  },
+  "parking": [
+    {
+      "use": "Medical office",
+      "requirement": "5 per 1,000 sq ft",
+      "rates": [{ "spaces": 1, "per": 200, "unit": "sq ft" }],
+      "ordinance": "021-002",
+      "page": 1,
+      "quote": "space per 200 square feet"
+    }
+  ],
+  "otherRequirements": [
+    "Non-surgical medical uses may be open no more than 18 hours a day."
+  ],
+  "history": {
+    "092-051": "Rezoned from Industrial-1 to Local Retail",
+    "021-002": "Rezoned 5.95 acres from Local Retail to a PD adding medical offices, open up to 18 hours"
+  }
+}

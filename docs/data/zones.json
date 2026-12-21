@@ -1296,13 +1296,25 @@
   },
   "PD 21-02": {
     "kind": "pd",
-    "name": "",
-    "base": null,
-    "done": false,
-    "file": "PD-21-02.json",
+    "name": "4135-4145 Belt Line Road",
+    "base": "CL",
+    "done": true,
+    "file": "PD-21-02-4135-4145-Belt-Line-Road.json",
     "acres": 5.8,
     "mainOrdinance": "021-002",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "P",
+      "restaurant": "P",
+      "office": "P",
+      "industry": "",
+      "hotel": "S",
+      "daycare": "P",
+      "limits": "Max height 35 ft, Front 25 ft"
+    }
   },
   "PD 84-076": {
     "kind": "pd",
@@ -1750,13 +1762,26 @@
   },
   "PD 83-010": {
     "kind": "pd",
-    "name": "",
+    "name": "Red Roof Inn",
     "base": null,
-    "done": false,
-    "file": "PD-83-010.json",
+    "done": true,
+    "file": "PD-83-010-Red-Roof-Inn.json",
     "acres": 3.2,
     "mainOrdinance": "083-010",
-    "placeTypes": ["Urban Village"]
+    "placeTypes": ["Urban Village"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "P",
+      "office": "",
+      "industry": "",
+      "hotel": "P",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD 22-11": {
     "kind": "pd",
