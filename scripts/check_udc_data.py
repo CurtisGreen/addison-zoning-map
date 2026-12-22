@@ -56,7 +56,7 @@ def texts(data):
         where = f"row {index}"
         if "material" in row:
             yield where, row["material"], None
-        for key in ("use", "useCategory", "angle", "berths", "stackingSpaces", "requirement"):
+        for key in ("use", "useCategory", "angle", "berths", "stackingSpaces", "unitType", "standard", "requirement"):
             if isinstance(row.get(key), str):
                 for line in row[key].split("\n"):
                     yield f"{where} {key}", line, row.get("page")
@@ -99,7 +99,8 @@ def main():
             if not wanted:
                 continue
             checked += 1
-            found = any(wanted in page_text(pdf, p, cache) for p in ([page] if page else pages))
+            # pdftotext joins a word hyphenated at a line end, so ignore spaces
+            found = any(wanted.replace(" ", "") in page_text(pdf, p, cache).replace(" ", "") for p in ([page] if page else pages))
             if not found:
                 errors.append(f"{path.name}: {label}: not found on page(s) {[page] if page else pages}: {text[:80]}")
     for error in errors:

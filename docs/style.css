@@ -262,6 +262,27 @@ tr.head td {
   overflow-x: auto;
   margin-bottom: 12px;
 }
+/* Equal columns, so a bar's size only differs by its height */
+.bars th + th {
+  width: 28%;
+}
+/* Bars in a row end at the same line, so each is pushed down by what it lacks of the row's tallest */
+.bar {
+  height: calc(var(--spaces) * 10px);
+  margin-top: calc((var(--row-max) - var(--spaces)) * 10px);
+  max-width: 100px;
+  margin-bottom: 4px;
+  border-radius: 4px 4px 0 0;
+  background: var(--link);
+  print-color-adjust: exact;
+}
+/* The first and last bars sit toward the middle one */
+.bars td:nth-child(2) .bar {
+  margin-left: auto;
+}
+.bars td:nth-child(3) .bar {
+  margin-inline: auto;
+}
 .note {
   margin: 1px 0 0;
 }

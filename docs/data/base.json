@@ -2081,10 +2081,24 @@
         "Dwelling, multifamily": "P"
       },
       "legacyUses": [
-        "Two-family dwelling",
-        "Multiple-family dwelling (apartments)",
-        "Community, social or hobby buildings for tenants",
-        "Accessory laundry, utility, storage buildings, carports"
+        {
+          "name": "Dwelling, duplex",
+          "page": 315
+        },
+        {
+          "name": "Dwelling, multifamily",
+          "page": 315
+        },
+        {
+          "text": "Community, social, or hobby buildings for tenants",
+          "permission": "P",
+          "page": 315
+        },
+        {
+          "text": "Laundry, utility, and storage buildings, and carports",
+          "permission": "A",
+          "page": 315
+        }
       ],
       "dimensions": {
         "lotAreaMin": {
@@ -2113,11 +2127,13 @@
         },
         "frontSetbackMin": {
           "value": 30,
-          "page": 316
+          "page": 316,
+          "note": "Applies along each street on corner and double-frontage lots. Where the street has a uniform building line, new buildings must match it, from 30 to 50 ft."
         },
         "sideSetbackMin": {
           "value": 20,
-          "page": 316
+          "page": 316,
+          "note": "Where a long side of the building faces the lot line: 10% of that side's length, at least 20 ft"
         },
         "rearSetbackMin": {
           "value": 25,
@@ -2125,7 +2141,8 @@
         },
         "heightMaxStories": {
           "value": 2,
-          "page": 315
+          "page": 315,
+          "note": "On a lot next to a single-family area: 1 story within 150 ft of a residential use or district, counting streets and alleys"
         },
         "unitSizeMin": {
           "value": {
@@ -2135,12 +2152,60 @@
             "3 bedroom": 850
           },
           "page": 315
+        },
+        "masonryAllWallsMin": {
+          "value": 80,
+          "page": 315,
+          "note": "No more than 20% of exterior walls may be other materials, not counting windows and doors"
         }
       },
-      "review": {
-        "heightMaxStories": "1 story within 150 ft of single-family use or district",
-        "sideSetbackMin": "Long building sides: 10% of building length, min 20 ft"
-      }
+      "parking": [
+        {
+          "use": "Efficiency",
+          "requirement": "1 per unit",
+          "page": 317
+        },
+        {
+          "use": "1 bedroom",
+          "requirement": "1.5 per unit",
+          "page": 317
+        },
+        {
+          "use": "2 bedroom",
+          "requirement": "2 per unit",
+          "page": 317
+        },
+        {
+          "use": "3 bedroom",
+          "requirement": "2.5 per unit",
+          "page": 317
+        },
+        {
+          "use": "Storage of recreational vehicles, boats, and extra cars",
+          "requirement": "1 more per 10 units",
+          "page": 318
+        }
+      ],
+      "otherRequirements": [
+        "Apartment and accessory buildings must be standard masonry construction.",
+        "At least 400 sq ft of recreation space per unit, outside the front and side yards and not between buildings less than 30 ft apart.",
+        "Swimming pools need Planning and Zoning Commission approval.",
+        "Parallel buildings, and facing walls around a courtyard, must be at least 30 ft apart.",
+        "Accessory buildings must be at least 15 ft from the main buildings.",
+        "Balconies and patios facing a public street must be recessed and screened by a solid fence or wall.",
+        {
+          "heading": "Parking areas",
+          "items": [
+            "Not allowed in a front yard, and allowed in a side or rear yard only with a solid fence along the property line.",
+            "At least 4 ft from any building, with a curb or barrier.",
+            "Within 100 ft walking distance of the entrance to the unit they serve, and visible from the building's entrance."
+          ]
+        },
+        "Driveways, access easements, and parking areas must be lit to an average of at least 0.2 footcandles.",
+        "Refuse containers must sit on a concrete pad and be screened from public streets.",
+        "Mechanical equipment must be placed and screened so it does not disturb neighbors.",
+        "Ponds and creeks cannot be changed without Town approval."
+      ]
     },
     "PD-TH": {
       "name": "Townhouse/Condominium (legacy)",
@@ -2152,16 +2217,37 @@
         "Dwelling, single-family (attached)": "P"
       },
       "legacyUses": [
-        "Condominium",
-        "Townhouses",
-        "Community center",
-        "Recreation buildings",
-        "Laundry rooms"
+        {
+          "name": "Dwelling, multifamily",
+          "page": 320,
+          "note": "Condominiums only"
+        },
+        {
+          "name": "Dwelling, single-family (attached)",
+          "page": 320,
+          "note": "Townhouses only"
+        },
+        {
+          "text": "Community center",
+          "permission": "P",
+          "page": 320
+        },
+        {
+          "text": "Recreation buildings",
+          "permission": "P",
+          "page": 320
+        },
+        {
+          "text": "Laundry rooms",
+          "permission": "P",
+          "page": 320
+        }
       ],
       "dimensions": {
         "frontSetbackMin": {
           "value": 25,
-          "page": 320
+          "page": 320,
+          "note": "Applies along every public street"
         },
         "sideSetbackMin": {
           "value": {
@@ -2172,10 +2258,9 @@
           "page": 320
         },
         "rearSetbackMin": {
-          "value": {
-            "Townhouse": 10
-          },
-          "page": 320
+          "value": 10,
+          "page": 320,
+          "note": "Townhouse lots only"
         },
         "densityMax": {
           "value": 18,
@@ -2191,12 +2276,41 @@
         },
         "unitSizeMin": {
           "value": 750,
+          "page": 320,
+          "note": "Not counting breezeways, basements, porches, and garages"
+        },
+        "masonryAllWallsMin": {
+          "value": 80,
           "page": 320
         }
       },
-      "review": {
-        "frontSetbackMin": "25 ft exterior yard from all public streets"
-      }
+      "parking": [
+        {
+          "use": "Dwelling unit",
+          "requirement": "2 per unit",
+          "page": 321
+        },
+        {
+          "use": "Recreation areas",
+          "requirement": "Additional spaces next to each area, set by the City Council",
+          "page": 321
+        }
+      ],
+      "otherRequirements": [
+        "The City Council must approve a detail development plan before any building permit.",
+        "At least 10% of the lot must be landscaped open area, not counting paved parking and driving areas.",
+        "Parking areas must include landscaping, and all landscaping must be irrigated.",
+        "Required yards must stay open, and projections into a side yard are limited to 24 inches.",
+        "Roofs must be fire-retardant, class C.",
+        "Balconies visible from a public street must be recessed or covered, and screened.",
+        "Guard rails and stair railings must not let a 6-inch sphere pass through.",
+        "Required screening walls must be masonry.",
+        "Parking and public areas need security lighting aimed away from units.",
+        "Private streets must meet Town width and paving standards and be maintained by an owners' association or other agency.",
+        "Alleys used to reach parking or service areas must be paved 20 ft wide.",
+        "Each unit must have underground electrical service, washer and dryer connections, and its own mail service.",
+        "Shared walls and ceilings between units must be one-hour fire-rated construction, and attics must be fire stopped."
+      ]
     },
     "PD-CC": {
       "name": "Condominium Conversions (legacy)",
@@ -2207,16 +2321,47 @@
         "Dwelling, multifamily": "P"
       },
       "legacyUses": [
-        "Condominium",
-        "Community center",
-        "Recreation buildings",
-        "Laundry buildings"
+        {
+          "name": "Dwelling, multifamily",
+          "page": 322
+        },
+        {
+          "text": "Community center",
+          "permission": "P",
+          "page": 322
+        },
+        {
+          "text": "Recreation buildings",
+          "permission": "P",
+          "page": 322
+        },
+        {
+          "text": "Laundry buildings",
+          "permission": "P",
+          "page": 322
+        }
       ],
       "dimensions": {},
-      "review": {
-        "legacyUses": "Condominium mapped to multifamily",
-        "dimensions": "No dimensional standards in Art. 8.3; set by each conversion site plan"
-      }
+      "parking": [
+        {
+          "use": "Dwelling unit",
+          "requirement": "2 per unit (1 covered, 1 uncovered)",
+          "page": 322
+        }
+      ],
+      "otherRequirements": [
+        "The City Council must approve a detailed conversion site plan before any building permit.",
+        "Tenants must get notice of the conversion and the first right to buy their unit.",
+        "Perimeter walls and fences must be masonry, or a design the City Council accepts.",
+        "Parking areas must be landscaped where possible, and all landscaping must be irrigated.",
+        "Balconies visible from a public street must be screened.",
+        "Guard rails and stair railings must not let a 6-inch sphere pass through.",
+        "Gas, water, and sewer lines must be tested as new. Lines not expected to last five more years must be replaced or guaranteed for five years.",
+        "Electrical service and wiring must meet the current electrical code.",
+        "Each unit must have its own storage area and mail service, and washer and dryer connections where practicable.",
+        "Refuse containers must sit on a concrete pad and be screened from public view, in masonry that matches the main building.",
+        "Shared walls and ceilings between units must be one-hour fire-rated construction, and attics must be fire stopped."
+      ]
     }
   },
   "placeTypes": {

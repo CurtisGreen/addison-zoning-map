@@ -165,7 +165,10 @@ export function zoneRules({ kind, district, pdData }) {
   if (kind === "district") {
     return {
       uses: district.uses,
-      legacyUses: district.legacyUses,
+      useDetails: district.legacyUses ?? [],
+      textUses: (district.legacyUses ?? []).filter((use) => !use.name),
+      parking: district.parking ?? [],
+      otherRequirements: district.otherRequirements ?? [],
       dimensions: district.dimensions,
       review: district.review || {},
       tableNotes: district.tableNotes || {},
@@ -175,6 +178,10 @@ export function zoneRules({ kind, district, pdData }) {
   if (!pdData) {
     return {
       uses: null,
+      useDetails: [],
+      textUses: [],
+      parking: [],
+      otherRequirements: [],
       dimensions: {},
       review: {},
       tableNotes: {},
@@ -198,8 +205,16 @@ export function zoneRules({ kind, district, pdData }) {
     Object.fromEntries(
       Object.entries(fields).filter(([field]) => !replaced(field)),
     );
+  // A PD that lists all its own uses replaces the base's
+  const baseUses = pdData.pdUsesOnly ? [] : (district?.legacyUses ?? []);
   return {
     uses,
+    useDetails: [...pdData.uses, ...baseUses],
+    textUses: (pdData.pdUsesOnly ? pdData.uses : baseUses).filter(
+      (use) => !use.name,
+    ),
+    parking: pdData.parking ?? [],
+    otherRequirements: pdData.otherRequirements ?? [],
     dimensions: {
       ...withoutReplaced(district?.dimensions),
       ...pdData.dimensions,

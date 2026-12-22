@@ -218,9 +218,9 @@ function renderCurtisNotes(zoneData) {
   return text ? `<h2>Curtis's notes</h2><p>${escapeHtml(text)}</p>` : "";
 }
 
-/** A PD's own parking ratios, one row per use */
+/** The parking ratios a PD or legacy district sets itself, one row per use */
 function renderParking(zoneData, rules, base) {
-  const rows = zoneData.pdData?.parking || [];
+  const rows = rules.parking;
   if (!rows.length) return "";
   const body = rows.map(
     (row) =>
@@ -232,9 +232,9 @@ function renderParking(zoneData, rules, base) {
   return `<h2>${heading}</h2>${tableOf([`<tr class="head"><th>Use</th><th>Spaces required</th><th></th></tr>`, ...body])}${notes.render()}`;
 }
 
-/** A PD's general conditions from the ordinance, one per line */
-function renderNotes(zoneData) {
-  const items = zoneData.pdData?.otherRequirements || [];
+/** General conditions from the PD's ordinance or the legacy district's UDC section, one per line */
+function renderNotes(rules) {
+  const items = rules.otherRequirements;
   if (!items.length) return "";
   const line = (item) =>
     typeof item === "string"
@@ -322,13 +322,6 @@ function renderStandard({ id, standard, items, district, base }) {
 
 function renderUses(zoneData, rules, base, standards) {
   const notes = createNotes();
-  if (rules.legacyUses) {
-    const heading = `Allowed uses${notes.getFootnoteNumber(rules.review.legacyUses)}`;
-    const items = rules.legacyUses
-      .map((use) => `<li>${escapeHtml(use)}</li>`)
-      .join("");
-    return `<h2>${heading}</h2><ul>${items}</ul>${notes.render()}`;
-  }
   if (!rules.uses) return "";
   const district = zoneData.kind === "pd" ? zoneData.base : zoneData.zoneId;
   // A PD with no base district has its own rules, so the UDC's use standards are not shown
@@ -355,10 +348,8 @@ function renderUses(zoneData, rules, base, standards) {
       applicableStandards.set(use.standard, { standard, items });
       standardLink = ` <a class="muted" href="#${standardAnchor(use.standard)}">§${use.standard}</a>`;
     }
-    const pdSource = zoneData.pdData?.uses.find(
-      (pdUse) => pdUse.name === use.name,
-    );
-    const line = `<li><span class="${className}">${mark}</span> ${escapeHtml(use.name)}${notes.getFootnoteNumber(pdSource?.note)}${standardLink} ${evidenceLink(pdSource, zoneData, base)}</li>`;
+    const details = rules.useDetails.find(({ name }) => name === use.name);
+    const line = `<li><span class="${className}">${mark}</span> ${escapeHtml(use.name)}${notes.getFootnoteNumber(details?.note)}${standardLink} ${evidenceLink(details, zoneData, base)}</li>`;
     if (!byCategory.has(use.category)) byCategory.set(use.category, []);
     byCategory.get(use.category).push(line);
   }
@@ -373,23 +364,19 @@ function renderUses(zoneData, rules, base, standards) {
   const planNote = zoneData.pdData?.mustFollowPlan
     ? '<p class="muted">*Must follow development plan exactly</p>'
     : "";
-  // A PD that lists all its own uses shows the ones with no UDC name as a last group
-  const ordinanceOnlyUses = zoneData.pdData?.pdUsesOnly
-    ? zoneData.pdData.uses.filter((use) => !use.name)
-    : [];
-  if (ordinanceOnlyUses.length)
-    for (const use of ordinanceOnlyUses) {
-      const { mark, className } =
-        PERMISSIONS[planPermission(zoneData.pdData, use.permission ?? "P")];
-      // With no base district and no group named, the uses need no sub-heading under "Allowed uses"
-      const category = use.group ?? (zoneData.base ? "Other uses" : "");
-      if (!byCategory.has(category)) byCategory.set(category, []);
-      byCategory
-        .get(category)
-        .push(
-          `<li><span class="${className}">${mark}</span> ${escapeHtml(use.text)}${notes.getFootnoteNumber(use.note)} ${evidenceLink(use, zoneData, base)}</li>`,
-        );
-    }
+  // Uses with no UDC name are a last group
+  for (const use of rules.textUses) {
+    const { mark, className } =
+      PERMISSIONS[planPermission(zoneData.pdData, use.permission ?? "P")];
+    // With no base district and no group named, the uses need no sub-heading under "Allowed uses"
+    const category = use.group ?? (district ? "Other uses" : "");
+    if (!byCategory.has(category)) byCategory.set(category, []);
+    byCategory
+      .get(category)
+      .push(
+        `<li><span class="${className}">${mark}</span> ${escapeHtml(use.text)}${notes.getFootnoteNumber(use.note)} ${evidenceLink(use, zoneData, base)}</li>`,
+      );
+  }
   const groups = [...byCategory].map(
     ([category, lines]) =>
       `${category ? `<h3>${escapeHtml(category)}</h3>` : ""}<ul class="uses">${lines.join("")}</ul>`,
@@ -485,7 +472,7 @@ async function initZonePage() {
     renderUses(zoneData, rules, base, standards),
     renderDimensions(zoneData, rules, base),
     renderParking(zoneData, rules, base),
-    renderNotes(zoneData),
+    renderNotes(rules),
     renderHistory(zoneData, base),
   ].join("");
 }
