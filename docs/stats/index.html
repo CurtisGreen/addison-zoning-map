@@ -435,7 +435,7 @@
                 2
               </td>
             </tr>
-            <tr style="--row-max: 1">
+            <tr class="other-unit" style="--row-max: 1; --row-min: 0.333">
               <td>Hospital</td>
               <td>
                 <div class="bar" style="--spaces: 1"></div>
@@ -456,11 +456,11 @@
                 >
               </td>
               <td>
-                <div class="bar" style="--spaces: 0.33"></div>
+                <div class="bar" style="--spaces: 0.333"></div>
                 1 per 3 beds
               </td>
             </tr>
-            <tr style="--row-max: 5">
+            <tr class="other-unit" style="--row-max: 5; --row-min: 1.5">
               <td>Bowling Alley</td>
               <td>
                 <div class="bar" style="--spaces: 5"></div>
@@ -504,7 +504,7 @@
                 2.5
               </td>
             </tr>
-            <tr style="--row-max: 2">
+            <tr class="other-unit" style="--row-max: 2; --row-min: 1">
               <td>Apartment, 1 bedroom</td>
               <td>
                 <div class="bar" style="--spaces: 1"></div>
@@ -527,7 +527,7 @@
                 1 per unit
               </td>
             </tr>
-            <tr style="--row-max: 2">
+            <tr class="other-unit" style="--row-max: 2; --row-min: 1.5">
               <td>Apartment, 2 bedrooms</td>
               <td>
                 <div class="bar" style="--spaces: 2"></div>
@@ -548,7 +548,7 @@
                 1.5 per unit
               </td>
             </tr>
-            <tr style="--row-max: 3">
+            <tr class="other-unit" style="--row-max: 3; --row-min: 2">
               <td>Apartment, 3 bedrooms</td>
               <td>
                 <div class="bar" style="--spaces: 2"></div>
@@ -576,7 +576,11 @@
         ^For restaurants, I excluded offices and hotels that have lower
         restaurant ratios since it's not apples to apples
       </p>
-      <p class="note muted">^Hospital bars leave out employee spaces</p>
+      <p class="note muted">
+        ^Rows with spaces per bed, lane, or unit each have their own bar scale,
+        so compare those bars only within a row. Hospital bars leave out
+        employee spaces.
+      </p>
 
       <h2>PDs with missing history</h2>
       <ul>
