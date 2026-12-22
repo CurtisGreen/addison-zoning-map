@@ -1343,10 +1343,10 @@
   },
   "PD 84-076": {
     "kind": "pd",
-    "name": "",
+    "name": "Prestonwood Pond II",
     "base": null,
     "done": true,
-    "file": "PD-84-076.json",
+    "file": "PD-84-076-Prestonwood-Pond-II.json",
     "acres": 5.7,
     "mainOrdinance": "084-076",
     "placeTypes": ["Urban Village", "Residential Living"],
@@ -1355,13 +1355,14 @@
       "residentialPermit": "",
       "adu": "",
       "retail": "",
-      "restaurant": "",
-      "office": "",
+      "restaurant": "S",
+      "office": "P",
       "industry": "",
       "hotel": "",
       "daycare": "",
       "limits": ""
-    }
+    },
+    "family": "commercial"
   },
   "PD 688": {
     "kind": "pd",
@@ -2441,13 +2442,26 @@
   },
   "PD 84-027": {
     "kind": "pd",
-    "name": "",
+    "name": "Austin's BBQ",
     "base": null,
-    "done": false,
-    "file": "PD-84-027.json",
+    "done": true,
+    "file": "PD-84-027-Austin-s-BBQ.json",
     "acres": 1.3,
     "mainOrdinance": "084-027",
-    "placeTypes": ["Aviation and Industry"]
+    "placeTypes": ["Aviation and Industry"],
+    "family": "airport",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "S",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": "Front 25 ft on Keller Springs"
+    }
   },
   "PD O21-034": {
     "kind": "pd",

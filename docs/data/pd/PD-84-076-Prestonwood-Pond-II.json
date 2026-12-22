@@ -1,0 +1,45 @@
+{
+  "id": "PD 84-076",
+  "originalName": "Prestonwood Pond II",
+  "name": "Prestonwood Pond II",
+  "base": null,
+  "family": "commercial",
+  "ordinances": [
+    {
+      "id": "084-076",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-076%20-%201984.pdf",
+      "date": "1984-10-09",
+      "description": "Change zoning from Local Retail (LR) to Planned Development (PD)"
+    },
+    {
+      "id": "084-088",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-088%20-%201984.pdf",
+      "date": "1984-11-13",
+      "description": "Granting a Special Use Permit for a restaurant and the sale of alcoholic beverages for on-premises consumption"
+    }
+  ],
+  "uses": [
+    {
+      "text": "Office",
+      "ordinance": "084-076",
+      "page": 3,
+      "quote": "patrons to use the office parking on the site"
+    },
+    {
+      "text": "Restaurant",
+      "permission": "S",
+      "ordinance": "084-088",
+      "page": 2,
+      "quote": "use permit for a restaurant and the sale of alcoholic beverages for on-premises consumption"
+    }
+  ],
+  "dimensions": {},
+  "otherRequirements": [
+    "Development must follow the development plans attached to ordinance 084-076.",
+    "The property must be deed restricted to let restaurant patrons use the office parking on the site."
+  ],
+  "history": {
+    "084-076": "Rezoned about 5.4 acres from Local Retail to PD, with plans and extra requirements",
+    "084-088": "Special use permit for the Le'Archestrate restaurant with alcohol sales, banning dancing and gaming"
+  }
+}

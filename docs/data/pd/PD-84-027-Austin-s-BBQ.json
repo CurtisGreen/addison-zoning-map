@@ -1,0 +1,84 @@
+{
+  "id": "PD 84-027",
+  "originalName": "Addison Airport Place",
+  "name": "Austin's BBQ",
+  "base": null,
+  "family": "airport",
+  "ordinances": [
+    {
+      "id": "084-027",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-027%20-%201984.pdf",
+      "date": "1984-05-08",
+      "description": "Change the zoning from 'I-3' Industrial to 'PD' Planned Development"
+    },
+    {
+      "id": "084-028",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-028%20-%201984.pdf",
+      "date": "1984-05-08",
+      "description": "Special Use Permit for a restaurant and the sale of alcoholic beverages for on-premises consumption"
+    },
+    {
+      "id": "087-035",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1987/087-035%20-%201987.pdf",
+      "date": "1987-06-09",
+      "description": "Amending (Ord. 084 - 028) to amend the Site Plan"
+    },
+    {
+      "id": "096-030",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1996/096-030%20-%201996.pdf",
+      "date": "1996-07-23",
+      "description": "Amend an existing PD (084-027) to provide for Keller Springs Rd (Setback required adjacent to Keller Springs Road, landscaping requirements, parking requirement)"
+    }
+  ],
+  "uses": [
+    {
+      "text": "Restaurant",
+      "permission": "S",
+      "ordinance": "084-028",
+      "page": 2,
+      "quote": "grant a special use permit for a restaurant and the sale of alcoholic beverages for on-premises consumption"
+    },
+    {
+      "text": "Airport hangar",
+      "ordinance": "084-027",
+      "page": 3,
+      "quote": "Airport Hangar - 7,000 sq. ft."
+    },
+    {
+      "text": "Offices",
+      "ordinance": "084-027",
+      "page": 3,
+      "quote": "Offices - 1,600 sq. ft."
+    }
+  ],
+  "dimensions": {
+    "frontSetbackMin": {
+      "value": {
+        "Keller Springs Road": 25
+      },
+      "ordinance": "096-030",
+      "page": 4,
+      "quote": "the building setback required from the Keller Springs Road right-of-way shall be 25 feet"
+    },
+    "floorAreaMax": {
+      "value": {
+        "Restaurant": 4680,
+        "Airport hangar": 7000,
+        "Offices": 1600
+      },
+      "ordinance": "084-027",
+      "page": 3,
+      "quote": "Restaurant - 4,680 sq. ft. 2. Airport Hangar - 7,000 sq. ft. 3. Offices - 1,600 sq. ft."
+    }
+  },
+  "otherRequirements": [
+    "Development must follow the development plans attached to ordinance 084-027.",
+    "5-foot sidewalks are required along the entire Addison Road frontage."
+  ],
+  "history": {
+    "084-027": "Rezoned 1.275 acres of airport land to PD for a restaurant, hangar, and offices",
+    "084-028": "Special use permit for the restaurant with alcohol sales, banning dancing and gaming",
+    "087-035": "Approved a new restaurant site plan, adding Addison Road sidewalks and banning \"BAR\" signs",
+    "096-030": "Set a 25 ft Keller Springs Road setback as the toll tunnel took land"
+  }
+}
