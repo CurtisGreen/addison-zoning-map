@@ -77,7 +77,7 @@ function renderChange(change, amendment) {
 
 function renderAmendment(amendment) {
   const source = amendment.url
-    ? ` · ${externalLink({ label: "UDC PDF", url: amendment.url })}`
+    ? `- ${externalLink({ label: "UDC PDF", url: amendment.url })}`
     : "";
   const meta = `<p class="muted">${escapeHtml(formatDate(amendment.date))}${source}</p>`;
   const summary = amendment.summary
