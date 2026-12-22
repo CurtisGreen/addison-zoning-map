@@ -2669,10 +2669,10 @@
   },
   "PD 83-047": {
     "kind": "pd",
-    "name": "",
+    "name": "4511 Claire Chennault Dr",
     "base": null,
     "done": true,
-    "file": "PD-83-047.json",
+    "file": "PD-83-047-4511-Claire-Chennault-Dr.json",
     "acres": 0.7,
     "mainOrdinance": "083-047",
     "placeTypes": ["Aviation and Industry"],

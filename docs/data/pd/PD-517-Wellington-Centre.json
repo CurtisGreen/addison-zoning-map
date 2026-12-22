@@ -114,6 +114,16 @@
       "quote": "One space per each 100 square feet of net floor area in dining rooms and cocktail lounges"
     },
     {
+      "use": "Hotel employees",
+      "requirement": "1 per employee for the first 20%",
+      "rates": [
+        { "spaces": 1, "per": 1, "unit": "employee, for the first 20%" }
+      ],
+      "ordinance": "079-517",
+      "page": 4,
+      "quote": "One space per each employee for the first 20%"
+    },
+    {
       "use": "General retail (outside a hotel)",
       "requirement": "5 per 1,000 sq ft floor area",
       "rates": [{ "spaces": 1, "per": 200, "unit": "sq ft floor area" }],

@@ -14,32 +14,32 @@ Last checked against the Town GIS: 2026-12-01.
 
 Each ordinance says the property must follow its attached development plans, but the town PDF does not include them.
 
-| Ordinance | PD                      | Notes                                                                                                                                                         |
-| --------- | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 077-386   | Oaks North              | Attachment "A" also holds the preliminary plat, whose building lines are minimums (Section 3(b)). The PDF has only two field-note pages after the text        |
-| 082-847   | Jani King               | Section 2 allows only a 4 story office building. Page 5 is blank except a "published" note                                                                    |
-| 083-033   | Broadway                | Also Attachment "A". Following them is the only use rule                                                                                                      |
-| 083-010   | Red Roof Inn            | Section 2 allows only a hotel and restaurant. Page 4 is blank                                                                                                 |
-| 083-043   | Sunbelt Shopping Center | The PDF is 4 pages                                                                                                                                            |
-| 083-047   | PD 83-047               | Following them is the only use rule. The PDF is 4 pages of text                                                                                               |
-| 084-010   | The Madison             | Following them is the only use rule                                                                                                                           |
-| 084-021   | The Charter             | Following them is the only use rule. Page 5 is blank except a date note                                                                                       |
-| 084-027   | Austin's BBQ            | Section 2 allows a restaurant, hangar and offices. 087-035 page 7 has a later copy of the development plan. Page 5 has only a "published" note                |
-| 084-028   | Austin's BBQ            | Restaurant permit cites a site plan (red outline), landscape plan and elevations; the PDF has none                                                            |
-| 084-035   | Valero                  | Section 2 allows only a 10 story office building of 151,255 sq ft. The PDF is 5 pages of text                                                                 |
-| 084-076   | Prestonwood Pond II     | Following them is the only use rule. Pages 5-6 have only a signature and a "published" note                                                                   |
-| 084-088   | Prestonwood Pond II     | Restaurant permit cites a site plan (red outline), landscape plan and elevations; the PDF has none                                                            |
-| 084-092   | Greenhill Park          | The text cites no plans; only the town map's description says it approves development plans. No setbacks or height. Page 6 is blank except a "published" note |
-| 084-093   | Celestial Place         | Sections 2 and 4 cite the plan for the Buffer Zone and Zone A and B heights; page 7 is blank. 094-006 replaced Sections 2 and 3, not 4                        |
-| 084-094   | 4201 Belt Line Road     | Section 3 allows only an 8 story office tower with restaurant and retail space. Page 6 is blank except a "published" note                                     |
-| 084-095   | The Landmark            | The PDF is 4 pages of text and a blank page                                                                                                                   |
-| 084-096   | The Landmark            | Restaurant permit cites a site plan (red outline), landscape plan and elevations; the PDF has none                                                            |
-| 085-049   | Great Southwest Homes   | Following them is the only use rule. Page 5 is blank except a "published" note                                                                                |
-| 096-034   | Midway Plaza            | Right-of-way plat for Lots A and B (Attachment 2). Page 13 has the plat for Lot 1, Midway Park North II instead                                               |
-| 096-035   | Midway Plaza            | Right-of-way plat for 16103 Dooley Rd (Attachment 1). Page 8 has the plat for Lot 2, Midway Park North II instead                                             |
-| 001-002   | Plaza at the Quorum II  | The PDF is 8 pages of text                                                                                                                                    |
-| 005-014   | On the Border           | The PDF has only sheet 1 of 2 of the Beltway-Quorum Addition replat (page 6). The restaurant's site plan is in same-day permit 005-015                        |
-| 014-021   | Westgrove Office Hangar | Revised plans for the new facade and tower; the PDF is 2 pages of text                                                                                        |
+| Ordinance | PD                       | Notes                                                                                                                                                         |
+| --------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 077-386   | Oaks North               | Attachment "A" also holds the preliminary plat, whose building lines are minimums (Section 3(b)). The PDF has only two field-note pages after the text        |
+| 082-847   | Jani King                | Section 2 allows only a 4 story office building. Page 5 is blank except a "published" note                                                                    |
+| 083-033   | Broadway                 | Also Attachment "A". Following them is the only use rule                                                                                                      |
+| 083-010   | Red Roof Inn             | Section 2 allows only a hotel and restaurant. Page 4 is blank                                                                                                 |
+| 083-043   | Sunbelt Shopping Center  | The PDF is 4 pages                                                                                                                                            |
+| 083-047   | 4511 Claire Chennault Dr | Following them is the only use rule. The PDF is 4 pages of text                                                                                               |
+| 084-010   | The Madison              | Following them is the only use rule                                                                                                                           |
+| 084-021   | The Charter              | Following them is the only use rule. Page 5 is blank except a date note                                                                                       |
+| 084-027   | Austin's BBQ             | Section 2 allows a restaurant, hangar and offices. 087-035 page 7 has a later copy of the development plan. Page 5 has only a "published" note                |
+| 084-028   | Austin's BBQ             | Restaurant permit cites a site plan (red outline), landscape plan and elevations; the PDF has none                                                            |
+| 084-035   | Valero                   | Section 2 allows only a 10 story office building of 151,255 sq ft. The PDF is 5 pages of text                                                                 |
+| 084-076   | Prestonwood Pond II      | Following them is the only use rule. Pages 5-6 have only a signature and a "published" note                                                                   |
+| 084-088   | Prestonwood Pond II      | Restaurant permit cites a site plan (red outline), landscape plan and elevations; the PDF has none                                                            |
+| 084-092   | Greenhill Park           | The text cites no plans; only the town map's description says it approves development plans. No setbacks or height. Page 6 is blank except a "published" note |
+| 084-093   | Celestial Place          | Sections 2 and 4 cite the plan for the Buffer Zone and Zone A and B heights; page 7 is blank. 094-006 replaced Sections 2 and 3, not 4                        |
+| 084-094   | 4201 Belt Line Road      | Section 3 allows only an 8 story office tower with restaurant and retail space. Page 6 is blank except a "published" note                                     |
+| 084-095   | The Landmark             | The PDF is 4 pages of text and a blank page                                                                                                                   |
+| 084-096   | The Landmark             | Restaurant permit cites a site plan (red outline), landscape plan and elevations; the PDF has none                                                            |
+| 085-049   | Great Southwest Homes    | Following them is the only use rule. Page 5 is blank except a "published" note                                                                                |
+| 096-034   | Midway Plaza             | Right-of-way plat for Lots A and B (Attachment 2). Page 13 has the plat for Lot 1, Midway Park North II instead                                               |
+| 096-035   | Midway Plaza             | Right-of-way plat for 16103 Dooley Rd (Attachment 1). Page 8 has the plat for Lot 2, Midway Park North II instead                                             |
+| 001-002   | Plaza at the Quorum II   | The PDF is 8 pages of text                                                                                                                                    |
+| 005-014   | On the Border            | The PDF has only sheet 1 of 2 of the Beltway-Quorum Addition replat (page 6). The restaurant's site plan is in same-day permit 005-015                        |
+| 014-021   | Westgrove Office Hangar  | Revised plans for the new facade and tower; the PDF is 2 pages of text                                                                                        |
 
 ## Other documents to find
 
