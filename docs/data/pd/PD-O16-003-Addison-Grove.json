@@ -2,6 +2,18 @@
   "id": "PD O16-003",
   "ordinances": [
     {
+      "id": "446",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1978/446%20-%201978.pdf",
+      "date": "1978-11-28",
+      "description": "Created Planned Development District No. 3 for local retail uses on 17.5799 acres west of Midway Rd and south of Belt Line Rd"
+    },
+    {
+      "id": "078-459",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1978/459%20-%201978.pdf",
+      "date": "1978-11-28",
+      "description": "Change zoning from Apartment (A) to Planned Development (PD)"
+    },
+    {
       "id": "091-066",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1991/091-066%20-%201991.pdf",
       "date": "1991-11-12",
@@ -18,6 +30,12 @@
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2000/000-024%20-%202000.pdf",
       "date": "2000-06-13",
       "description": "Amend ORD 091-066 - revised entry vestibule and changes to building floor plan"
+    },
+    {
+      "id": "001-042",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2001/001-042%20-%202001.pdf",
+      "date": "2001-11-27",
+      "description": "Amend ORD 091-066 - remodel existing Sam's Club to add a tire retailing and installation facility"
     },
     {
       "id": "016-003",
@@ -937,9 +955,12 @@
     }
   ],
   "history": {
+    "446": "Created PD No. 3 for local retail uses on 17.6 acres",
+    "078-459": "Rezoned 8.7 acres of Apartment land to PD No. 4 for retail and office uses",
     "091-066": "Amended the Sam's Club PD for additional uses and a new development plan",
     "094-079": "Added a brewpub use",
     "000-024": "Revised the entry vestibule and building floor plan",
+    "001-042": "Approved a tire retail and installation addition to Sam's Club",
     "016-003": "Created the PD for retail, restaurant, residential and office uses on 17.4 acres",
     "016-020": "Approved the Block B townhome plan with public access through the Beltway greenspace",
     "017-033": "Approved the multifamily development plan",

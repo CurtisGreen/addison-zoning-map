@@ -6,10 +6,9 @@ Last checked against the Town GIS: 2026-12-01.
 
 ## Ordinances with no PDF on the Town GIS
 
-| Ordinance | PD                         | Where it is cited                                                                                                                                                          | Town GIS               |
-| --------- | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------- |
-| 2018-09   | Fourteen555 Dallas Parkway | Town map point inside the PD: special use permit for a restaurant with alcohol sales at 14555 Dallas Pkwy (Ascension, 2018-03-06). Not read; it may be a per-tenant permit | Row has a blank link   |
-| 784       | Red Roof Inn               | The original PD ordinance; 083-010 replaces its Section 2 (uses). No document gives its year: ordinances 739 (1981-10-27) and 808 (1982-06-22) bracket it                  | No row; no URL guessed |
+| Ordinance | PD                         | Where it is cited                                                                                                                                                          | Town GIS             |
+| --------- | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------- |
+| 2018-09   | Fourteen555 Dallas Parkway | Town map point inside the PD: special use permit for a restaurant with alcohol sales at 14555 Dallas Pkwy (Ascension, 2018-03-06). Not read; it may be a per-tenant permit | Row has a blank link |
 
 ## Development plans missing from ordinance PDFs
 
@@ -108,3 +107,4 @@ Probably old-style numbers or typos in the town data. Check what each one is.
 | 083-046   | PD 83-007  | Municode link (not on the town GIS); link in the PD file                                                |
 | 081-760   | PD 760     | Town document server at a guessed URL (1981/760 - 1981.pdf); no row in the Town GIS ordinances layer    |
 | 084-005   | PD 739     | Municode link (not on the town GIS); the town map lists it under PD 601 by mistake; link in the PD file |
+| 082-784   | PD 83-010  | Town document server at a guessed URL (1982/784 - 1982.pdf); no row in the Town GIS ordinances layer    |

@@ -21,9 +21,16 @@
   ],
   "dimensions": {},
   "history": {
+    "085-037": "Rezoned 18.256 acres from Commercial to a PD with Commercial uses",
     "016-45": "Created a C-1-based PD on 2.011 acres for an office with its own warehouse"
   },
   "ordinances": [
+    {
+      "id": "085-037",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-037%20-%201985.pdf",
+      "date": "1985-06-25",
+      "description": "Change zoning from Commercial (C) to Planned Development (PD)"
+    },
     {
       "id": "016-45",
       "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/66bc9172656e3/pdf",

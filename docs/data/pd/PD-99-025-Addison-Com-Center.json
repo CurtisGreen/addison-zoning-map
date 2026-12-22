@@ -114,10 +114,17 @@
     }
   ],
   "history": {
+    "085-093": "Rezoned Commercial and PD land to a PD allowing all Commercial uses",
     "099-025": "Rezoned 7.8 acres on Westgrove Drive to a PD allowing C-1 uses and light assembly",
     "022-42": "Added light assembly of jewelry, excluding smelting, soldering and hazardous chemicals"
   },
   "ordinances": [
+    {
+      "id": "085-093",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-093%20-%201985.pdf",
+      "date": "1985-12-10",
+      "description": "Change the zoning from Commercial and Planned Development to Planned Development"
+    },
     {
       "id": "099-025",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1999/099-025%20-%201999.pdf",

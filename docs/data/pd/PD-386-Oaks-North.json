@@ -10,6 +10,12 @@
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1978/386%20-%201978.pdf",
       "date": "1978-05-09",
       "description": "Change zoning from Residential (R-1) to Planned Development (PD)"
+    },
+    {
+      "id": "084-045",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-045%20-%201984.pdf",
+      "date": "1984-07-10",
+      "description": "Granting a variance to Planned Development Ord No. 386, Section 3, Attachment A, to allow a 17'4\" garage setback."
     }
   ],
   "uses": [
@@ -171,6 +177,7 @@
     }
   ],
   "history": {
-    "077-386": "Rezones apartment and R-1 land to Planned Development: offices on Tract 1, houses on Tract 2"
+    "077-386": "Rezones apartment and R-1 land to Planned Development: offices on Tract 1, houses on Tract 2",
+    "084-045": "Variance for a 17 ft 4 in garage setback at 14781 Buckingham Court"
   }
 }

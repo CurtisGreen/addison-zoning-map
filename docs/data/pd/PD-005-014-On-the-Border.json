@@ -49,9 +49,16 @@
     ]
   },
   "history": {
+    "085-060": "Rezoned 3.7 acres from Commercial to PD with retail, office and hotel uses",
     "005-014": "Rezoned 1.76 acres from Commercial-1, adding brewpubs and alcohol sales by special use permit"
   },
   "ordinances": [
+    {
+      "id": "085-060",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-060%20-%201985.pdf",
+      "date": "1985-09-10",
+      "description": "Amend Ordinance No. 66, to change zoned Commercial, to Planned Development No., allowing local retail uses and commercial uses."
+    },
     {
       "id": "005-014",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2005/005-014%20-%202005.pdf",

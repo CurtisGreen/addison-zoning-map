@@ -2,6 +2,18 @@
   "id": "PD O26-001",
   "ordinances": [
     {
+      "id": "079-477",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1979/477%20-%201979.pdf",
+      "date": "1979-02-27",
+      "description": "Zoning amendment from Commercial and Local Retail to Planned Development #7"
+    },
+    {
+      "id": "083-039",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1983/083-039%20-%201983.pdf",
+      "date": "1983-06-14",
+      "description": "Final approval in an existing PD to add and existing motel and provide additional restaurant space"
+    },
+    {
       "id": "024-035",
       "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/8a4c993c8b2e9/pdf",
       "date": "2024-07-23",
@@ -543,6 +555,8 @@
     }
   ],
   "history": {
+    "079-477": "Created PD No. 7 on 19 acres for retail, office, warehouse and hotel uses",
+    "083-039": "Added 60 motel rooms and two restaurants (9,300 sq ft) to the site plan",
     "024-035": "Rezoned to a new PD for 166 multifamily units, townhomes, retail and restaurants",
     "025-026": "Restated the original PD with 166 multifamily units, townhomes, retail and restaurants",
     "026-001": "Restated PD O25-026: 182 multifamily units, townhomes, retail and restaurant uses"

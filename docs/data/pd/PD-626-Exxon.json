@@ -8,6 +8,18 @@
       "description": "Change zoning from Local Retail, Apartment & Residential to Planned Development, allowing LR"
     },
     {
+      "id": "091-018",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1991/091-018%20-%201991.pdf",
+      "date": "1991-04-23",
+      "description": "Amend to change the zoning from PD (Planned Development), Ordinance 626, to MXR (Mixed-Use Residential)"
+    },
+    {
+      "id": "091-068",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1991/091-068%20-%201991.pdf",
+      "date": "1991-11-21",
+      "description": "Change the zoning from Planned Development, Ordinance 626"
+    },
+    {
       "id": "097-031",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1997/097-031%20-%201997.pdf",
       "date": "1997-08-12",
@@ -405,6 +417,8 @@
   ],
   "history": {
     "080-626": "Rezoned Local Retail, Apartment and Residential land to PD No. 18 for local retail uses on 73.6 acres",
+    "091-018": "Rezoned 13.3 acres out of the PD to Mixed-Use Residential",
+    "091-068": "Rezoned land at Marsh Lane and Belt Line Road out of the PD to a shopping center PD",
     "097-031": "Approved revised development plans for a 0.85-acre retail center",
     "006-026-1": "Rezoned part of the PD into the Belt Line district (Ashton Woods, 8-acre tract)",
     "011-062": "Restated permitted uses: added restaurant and off-premises beer and wine by SUP, dropped hotel and movie theater"

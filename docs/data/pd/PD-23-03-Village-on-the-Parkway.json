@@ -31,6 +31,12 @@
       "description": "Amendment to development plan adopted by ORD 002-001"
     },
     {
+      "id": "011-018",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2011/011-018%20SUP%20Beer_Wine%20Sales%20Canary%20Cafe.pdf",
+      "date": "2011-03-08",
+      "description": "SUP for the sale of beer and wine for off-premises consumption only"
+    },
+    {
       "id": "012-002",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2012/012-002%2C%20amendment%20zoning%20ordinance%205301%20Belt%20Line%20Drive.pdf",
       "date": "2012-01-24",
@@ -580,6 +586,7 @@
     "096-028": "Dropped two development conditions; added traffic engineer review of the Belt Line entrance",
     "002-001": "Created a 7.3-acre Mixed Use Parcel allowing apartments and condominiums; the rest stayed retail",
     "005-024": "Approved a three-tower condominium plan for Lot 1A (2.7 acres)",
+    "011-018": "Allowed beer and wine sales for off-premises consumption with a special use permit (Canary Cafe)",
     "012-002": "Rezoned to a new retail, office and civic PD; residential no longer listed",
     "020-08": "Replaced the site plan; added a mixed-use parking ratio and valet parking rules",
     "023-03": "Approved a new Block 900 office and retail building and revised site plan",

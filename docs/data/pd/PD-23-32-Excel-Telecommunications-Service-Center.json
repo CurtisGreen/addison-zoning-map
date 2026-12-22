@@ -56,12 +56,19 @@
     "Amenity area of at least 200 sq ft in Phase I and 400 sq ft in Phase II."
   ],
   "history": {
+    "085-093": "Rezoned Commercial and PD land to a PD allowing all Commercial uses",
     "095-054": "Rezoned to a revised PD with C-1 uses on Lot 1",
     "096-006": "Revised development plans and legal description, with extra requirements",
     "023-32": "Replaced the earlier PD rules for an office and warehouse conversion in two phases",
     "023-53": "Restated 023-32, replacing the Phase II concept plan with a site plan"
   },
   "ordinances": [
+    {
+      "id": "085-093",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-093%20-%201985.pdf",
+      "date": "1985-12-10",
+      "description": "Change the zoning from Commercial and Planned Development to Planned Development"
+    },
     {
       "id": "095-054",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1995/095-054%20-%201995.pdf",

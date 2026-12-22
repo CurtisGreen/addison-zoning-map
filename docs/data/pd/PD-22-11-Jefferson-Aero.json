@@ -7,6 +7,12 @@
   "purpose": "",
   "ordinances": [
     {
+      "id": "085-002",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-002%20-%201985.pdf",
+      "date": "1985-01-08",
+      "description": "Amend to change the Zoning From \"LR\" Local Retail District to \"PD\" Planned Development."
+    },
+    {
       "id": "092-025",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1992/092-025%20-%201992.pdf",
       "date": "1992-04-14",
@@ -80,6 +86,7 @@
     }
   ],
   "history": {
+    "085-002": "Rezoned 72.5 acres from Local Retail to PD, with office and retail parking at 1 per 300 sq ft",
     "092-025": "Rezoned from PD 085-002 to Commercial-2",
     "022-11": "Rezoned to PD for up to 287 apartment and live/work units and 5,000 sq ft of retail-ready space"
   }

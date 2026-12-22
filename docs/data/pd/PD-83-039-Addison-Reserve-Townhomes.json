@@ -2,6 +2,12 @@
   "id": "PD 83-039",
   "ordinances": [
     {
+      "id": "079-477",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1979/477%20-%201979.pdf",
+      "date": "1979-02-27",
+      "description": "Zoning amendment from Commercial and Local Retail to Planned Development #7"
+    },
+    {
       "id": "083-039",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1983/083-039%20-%201983.pdf",
       "date": "1983-06-14",
@@ -160,6 +166,7 @@
     "Temporary perimeter fence and access gates must be removed within 10 years of the first final plat filing, unless the Town agrees to an alternative."
   ],
   "history": {
+    "079-477": "Created PD No. 7 on 19 acres for retail, office, warehouse and hotel uses",
     "083-039": "Added 60 motel rooms and two restaurants (9,300 sq ft) to the Ordinance 477 site plan",
     "022-08": "Replaced motel PD with townhome PD: 31 units, 3 stories and 45 ft, 2.5 parking per unit",
     "022-39": "Approved the development plan for 31 townhome lots"

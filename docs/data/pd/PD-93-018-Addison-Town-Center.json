@@ -2,6 +2,30 @@
   "id": "PD 93-018",
   "ordinances": [
     {
+      "id": "080-626",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1980/626%20-%201980.pdf",
+      "date": "1980-10-14",
+      "description": "Change zoning from Local Retail, Apartment & Residential to Planned Development, allowing LR"
+    },
+    {
+      "id": "091-018",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1991/091-018%20-%201991.pdf",
+      "date": "1991-04-23",
+      "description": "Amend to change the zoning from PD (Planned Development), Ordinance 626, to MXR (Mixed-Use Residential)"
+    },
+    {
+      "id": "091-068",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1991/091-068%20-%201991.pdf",
+      "date": "1991-11-21",
+      "description": "Change the zoning from Planned Development, Ordinance 626"
+    },
+    {
+      "id": "092-048",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1992/092-048%20-%201992.pdf",
+      "date": "1992-07-28",
+      "description": "Change the zoning from Planned Development (091-068), to a revised Planned Development"
+    },
+    {
       "id": "093-018",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1993/093-018%20-%201993.pdf",
       "date": "1993-03-09",
@@ -414,6 +438,10 @@
     "The grocery store must follow the Kroger facade elevation in Appendix A of 015-030."
   ],
   "history": {
+    "080-626": "Rezoned Local Retail, Apartment and Residential land to PD No. 18 for local retail uses on 73.6 acres",
+    "091-018": "Rezoned 13.3 acres on Marsh Lane from PD to Mixed-Use Residential",
+    "091-068": "Replaced PD 626 on this land with a shopping center PD, with access and screening requirements",
+    "092-048": "Revised the shopping center PD on 42.9 acres and set its use list",
     "093-018": "Replaced PD 092-048 with a PD for Addison Town Center retail on 42.5 acres",
     "004-030": "Approved Bank One development plans at 3790 Belt Line Rd on 1.82 acres",
     "006-016": "Approved Capital One Bank development plans at 3790 Belt Line Rd",

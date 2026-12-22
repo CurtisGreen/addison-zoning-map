@@ -285,8 +285,10 @@ def fetch(pd_id, pd):
         print(f"  {ordinance['id']}  {ordinance['date']}  {len(texts)} pages{ocr_note}\n"
               f"     {ordinance['description'][:140]}\n"
               f"     text: {text_folder.relative_to(ROOT)}/pNNN.txt   pdf: {pdf.relative_to(ROOT)}")
-    # A PD the town map gives no code (mainOrdinance null) falls back to the oldest ordinance in its chain
-    main_id = pd.get("mainOrdinance") or ordinances[0]["id"]
+    # The town map gives some PDs no code (mainOrdinance null). The oldest ordinance may be zoning the PD replaced
+    number = re.sub(r"^\D+", "", pd_id)
+    main_id = pd.get("mainOrdinance") or next(
+        (o["id"] for o in ordinances if o["id"].endswith(number)), ordinances[0]["id"])
     names = {main_id, main_id.split("-")[-1].lstrip("0")}  # "078-459" and "459"
     names_this_pd = re.compile(r"\b(?:" + "|".join(re.escape(name) for name in names if len(name) >= 3) + r")\b")
 

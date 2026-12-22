@@ -24,6 +24,8 @@
   ],
   "history": {
     "081-688": "Rezoned all land east of Addison Road from I-1 industrial to C commercial",
+    "083-017": "Rezoned 8.2 acres from Commercial to PD with a retail and office use list",
+    "085-056": "Amended the site plan: two 12-story office towers, a retail center and restaurants",
     "097-013": "Created a PD on 17.691 acres; 11.6 acres later became Addison Road Senior Living"
   },
   "ordinances": [
@@ -32,6 +34,18 @@
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1981/688%20-%201981.pdf",
       "date": "1981-07-28",
       "description": "Change zoning from Industrial (I-1) to Commercial"
+    },
+    {
+      "id": "083-017",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1983/083-017%20-%201983.pdf",
+      "date": "1983-03-22",
+      "description": "Change zoning from Commercial to Planned Development and approve site development plans"
+    },
+    {
+      "id": "085-056",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-056%20-%201985.pdf",
+      "date": "1985-08-27",
+      "description": "Amending Ordinance No. 083-017 so as to amend their site plan."
     },
     {
       "id": "097-013",

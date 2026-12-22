@@ -10,6 +10,12 @@
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1980/604%20-%201980.pdf",
       "date": "1980-08-12",
       "description": "Change zoning from Residential (R-1) to Planned Development (PD)"
+    },
+    {
+      "id": "085-088",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-088%20-%201985.pdf",
+      "date": "1985-11-05",
+      "description": "Amending Ordinance No. 604, so as to amend the site development plan to add a pool, clubhouse, and sport court to the development."
     }
   ],
   "uses": [
@@ -83,6 +89,7 @@
     "Each unit needs a garage or carport, and at least 3 off-street spaces per unit; tandem parking may be acceptable."
   ],
   "history": {
-    "080-604": "Rezoned 15 acres from Residential (R-1) to a single-family and townhouse PD"
+    "080-604": "Rezoned 15 acres from Residential (R-1) to a single-family and townhouse PD",
+    "085-088": "Amended the site plan to add a pool, clubhouse and sport court"
   }
 }

@@ -2,6 +2,12 @@
   "id": "PD 89-015",
   "ordinances": [
     {
+      "id": "086-027",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1986/086-027%20-%201986.pdf",
+      "date": "1986-03-25",
+      "description": "Change of the zoning from Industrial to Planned Development"
+    },
+    {
       "id": "087-070",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1987/087-070%20-%201987.pdf",
       "date": "1987-10-27",
@@ -625,6 +631,7 @@
     }
   ],
   "history": {
+    "086-027": "Rezoned 3.1 acres from Industrial to PD, with utility, noise and platting requirements",
     "087-070": "Rezoned 12.586 acres to PD for up to eleven restaurants; later replaced by 089-015",
     "089-015": "Replaced all uses and standards with a retail use list, 45 ft height and parking ratios",
     "089-016": "Approved final development plans for the 3.339-acre Homewood Suites hotel tract",

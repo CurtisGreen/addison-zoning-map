@@ -16,7 +16,8 @@ finished PD (`done` in zones.json), already downloaded under pdfs/, or already i
 Otherwise downloads it, reads page 1 (OCR when scanned) and checks the caption. A zoning ordinance goes to
 pdfs/municode/<year>/<id>.pdf. A special use permit that changes no zoning, and any other ordinance, is
 deleted and recorded ("special use permit" or "not zoning") so later runs skip it; an SUP that also rezones
-or amends a PD is zoning. A page 1 that OCR cannot read is kept as "unreadable" for a person to check.
+or amends a PD is zoning. A page 1 whose text layer is garbled or lacks the title is read again with OCR, also
+when an earlier run recorded it; "unreadable" means OCR failed too, and the PDF is kept for a person to check.
 When the rule here changes, the next run re-sorts saved captions: it deletes PDFs that no longer count and
 downloads again any that now do.
 
@@ -79,9 +80,10 @@ EXPORT_JS = r"""(async () => {
 
 # Caption wording, allowing OCR misreads such as Z0NING and SPECTAL USE. An SUP caption also says
 # "amending the comprehensive zoning ordinance", and "development plan" can be the SUP's own plan, so only
-# CHANGE wording makes an SUP ordinance count as zoning (O19-28 amends a PD and grants an SUP)
+# CHANGE wording makes an SUP ordinance count as zoning (O19-28 amends a PD and grants an SUP). A text layer can
+# lose DEVELOPMENT alone (O11-018: "AMENDING PLANNED ORDINANCE")
 ZONING_CHANGE = re.compile(
-    r"PLANN[E3]D\s*D[E3]V[E3]L[O0]P|\bP\.?\s?D\.?\b|R[E3]Z[O0]N|CHANG\w*\s+(?:OF\s+|IN\s+)?(?:THE\s+)?Z[O0]N"
+    r"PLANN[E3]D\W*(?:D[E3]V[E3]L[O0]P|[O0]RD)|\bP\.?\s?D\.?\b|R[E3]Z[O0]N|CHANG\w*\s+(?:OF\s+|IN\s+)?(?:THE\s+)?Z[O0]N"
     r"|ZONES\s+AS|Z[O0]N[IL1]NG\s+DISTRICT\s+CLASSIFICATION|UNIFIED\s+DEVELOPMENT\s+CODE",
     re.I,
 )
@@ -98,7 +100,11 @@ ZONING = re.compile(
 KEEP = {"zoning", "unreadable"}
 DROP = {"not zoning", "special use permit", "missing"}
 OCR_DPIS = ("300", "200", "150", "100")  # dot-matrix scans read better at low resolution, clean ones at high
-BROKEN_WORD = re.compile(r"[A-Za-z][~\[\]{}|<>+=;]+[A-Za-z]")
+LAST_RESORT_DPIS = ("90", "80", "70")  # only the faintest dot-matrix pages need these (086-075)
+# The title's opening words. Lowercase "an ordinance" is body text, such as "an ordinance authorizing such uses"
+TITLE = re.compile(r"\bA[Nn]\s*(?:[O0]RD[I1L]NANC[E3]|[Oo]rdinance)|[O0]RD[I1L]NANC[E3]\s*[O0]F\s*TH[E3]\b")
+ODD_CHARACTER = re.compile(r"[^A-Za-z0-9/&.,'()\u2019-]")
+GARBLED_SHARE = 0.025  # clean captions stay below it (a district such as "C- 1" counts as one bad word)
 # A readable page 1 names the ordinance or the town; garbage OCR (a rotated or faint scan) does not
 READABLE = re.compile(r"[O0]RD[I1L]NANC[E3]|ADD[I1L]S[O0]N", re.I)
 PLACEHOLDER = re.compile(r"\bIS\s+MISSING\b", re.I)
@@ -207,29 +213,52 @@ def ocr_page_one(pdf, dpi):
     return text
 
 
+def shaky(caption):
+    """True when a text-layer caption cannot be trusted: no title before the body text starts, or too many garbled
+    words. The scans' own text layers often lose the title, or the words that name a PD, and still read as text."""
+    title, body = TITLE.search(caption), CAPTION_END.search(caption)
+    if not title or (body and body.start() < title.start()):
+        return True
+    words = [w for w in (w.strip(".,;:()'\"$\u201c\u201d\u2019-") for w in caption.split())
+             if w and not re.fullmatch(r"[\d.,/-]+", w)]
+    bad = [w for w in words if (len(w) == 1 and w not in "AaIi&") or ODD_CHARACTER.search(w)]
+    return len(bad) > GARBLED_SHARE * len(words)
+
+
+def needs_ocr(entry):
+    """True for an entry recorded as unreadable, or from a text layer that `shaky` rejects: read it again."""
+    if entry.get("status") == "unreadable":
+        return True
+    caption = entry.get("caption")
+    return bool(caption and entry.get("read") in ("text", "saved text")
+                and not ZONING_CHANGE.search(caption) and shaky(caption))
+
+
 def read_page_one(pdf):
     """(status, caption, method). A clean text layer decides alone. A missing, garbled or shaky layer gets
     OCR at several resolutions, stopping early only at zoning change wording, since an SUP's own wording can
-    hide in one reading and show in another. The captions of every reading are kept for later re-checks."""
+    hide in one reading and show in another. The captions of every reading are kept for later re-checks, the
+    text layer's last, so that cutting them to CAPTION_KEPT drops the worst one."""
     text = run("pdftotext", "-enc", "UTF-8", "-layout", "-f", "1", "-l", "1", str(pdf), "-")
     letters = len(re.findall(r"[A-Za-z]", text))
     garbled = sum(text.count(c) for c in GARBLED_CHARACTERS) >= GARBLED_THRESHOLD
-    captions = []
+    text_captions, captions = [], []
     if letters >= MIN_LETTERS:
         caption = caption_of(text)
         status = classify(caption)
         # Judge the caption, not the page: some scans carry a text layer that is garbage only in the caption
         # area while the body below reads cleanly (O11-020, O11-030)
-        shaky = (garbled or len(BROKEN_WORD.findall(caption)) >= 3 or not READABLE.search(caption)
-                 or status == "unreadable")
-        if not shaky or ZONING_CHANGE.search(caption):
+        if ZONING_CHANGE.search(caption) or not (garbled or status == "unreadable" or shaky(caption)):
             return status, caption, "text"
-        captions.append(caption)
+        text_captions.append(caption)
     for dpi in OCR_DPIS:
         captions.append(caption_of(ocr_page_one(pdf, dpi)))
         if ZONING_CHANGE.search(captions[-1]):
-            return "zoning", " | ".join(captions), f"ocr {dpi} dpi"
-    joined = " | ".join(captions)
+            return "zoning", " | ".join(captions[::-1] + text_captions), f"ocr {dpi} dpi"
+    joined = " | ".join(captions + text_captions)
+    if classify(joined) == "unreadable":
+        captions += [caption_of(ocr_page_one(pdf, dpi)) for dpi in LAST_RESORT_DPIS]
+        joined = " | ".join(captions[::-1] + text_captions)
     return classify(joined), joined, "ocr"
 
 
@@ -272,8 +301,26 @@ def parse_years(values):
     return years
 
 
+def reread(entry, pdf):
+    """Read page 1 of a PDF an earlier run kept, now with OCR, and delete it when it no longer counts. Only files
+    this script put there are deleted, never a PD folder's."""
+    log(f"  {entry['id']}: reading {relative(pdf)} again")
+    try:
+        status, caption, method = read_page_one(pdf)
+    except Exception as error:  # one odd PDF must not stop the run
+        return {**entry, "status": "failed", "path": relative(pdf), "error": f"could not read page 1: {error}"}
+    kept = pdf
+    if status in DROP and DEST in pdf.parents:
+        pdf.unlink()
+        kept = None
+    return {**entry, "status": status, "path": relative(kept),
+            "checked": datetime.date.today().isoformat(), "read": method, "caption": caption[:CAPTION_KEPT]}
+
+
 def process(entry):
     """Download one ordinance, read page 1 and file it. Returns the updated entry."""
+    if kept := entry.pop("kept", None):
+        return reread(entry, kept)
     INCOMING.mkdir(parents=True, exist_ok=True)
     temp = INCOMING / f"{entry['node']}.pdf"
     label = entry["id"]
@@ -312,7 +359,7 @@ def read_saved_page_one(pdf):
         return None
     caption = caption_of(saved.read_text(encoding="utf-8").removeprefix("[OCR]"))
     status = classify(caption)
-    if status == "unreadable" or not READABLE.search(caption):
+    if status == "unreadable" or shaky(caption):
         return None
     return status, caption, "saved text"
 
@@ -367,7 +414,13 @@ def sync(years, workers):
                 "node": raw["node"], "url": DOWNLOAD_URL.format(node=raw["node"])}
         old = manifest["ordinances"].get(raw["node"], {})
         status = old.get("status")
-        if status in KEEP | DROP and old.get("caption"):
+        if status in KEEP | DROP and needs_ocr(old):
+            counts["to read again with OCR"] = counts.get("to read again with OCR", 0) + 1
+            if old.get("path") and (ROOT / old["path"]).is_file():
+                todo.append({**base, "kept": ROOT / old["path"]})
+                continue
+            status = None  # its PDF was deleted: download it again
+        elif status in KEEP | DROP and old.get("caption"):
             new = classify(old["caption"])  # the rule may have changed since this caption was read
             if new != status and not (new in KEEP and status in DROP):
                 path = ROOT / old["path"] if old.get("path") else None

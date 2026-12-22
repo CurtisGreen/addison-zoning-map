@@ -431,9 +431,11 @@
   ],
   "history": {
     "446": "Created PD No. 3 for local retail uses; its uses and conditions were later replaced",
+    "078-459": "Rezoned 8.7 acres of Apartment land to PD No. 4 for retail and office uses",
     "091-066": "Replaced use list; added height, parking and screening rules and a new development plan",
     "094-079": "Added brewpub by special use permit; theater and restaurant need special use permits",
     "000-024": "Revised Sam's Club entry vestibule and floor plan; added exit lights and landscaping",
+    "001-042": "Approved a tire retail and installation addition to Sam's Club",
     "011-017": "Added off-premises beer and wine by SUP, granted to Sam's Club; restated use list",
     "022-48": "Amended site plan for Nate's Seafood & Steakhouse lot (0.945 acre) after Midway Rd right-of-way purchase"
   },
@@ -443,6 +445,12 @@
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1978/446%20-%201978.pdf",
       "date": "1978-11-28",
       "description": "Created Planned Development District No. 3 for local retail uses on 17.5799 acres west of Midway Rd and south of Belt Line Rd"
+    },
+    {
+      "id": "078-459",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1978/459%20-%201978.pdf",
+      "date": "1978-11-28",
+      "description": "Change zoning from Apartment (A) to Planned Development (PD)"
     },
     {
       "id": "091-066",
@@ -461,6 +469,12 @@
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2000/000-024%20-%202000.pdf",
       "date": "2000-06-13",
       "description": "Amend ORD 091-066 - revised entry vestibule and changes to building floor plan"
+    },
+    {
+      "id": "001-042",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2001/001-042%20-%202001.pdf",
+      "date": "2001-11-27",
+      "description": "Amend ORD 091-066 - remodel existing Sam's Club to add a tire retailing and installation facility"
     },
     {
       "id": "011-017",

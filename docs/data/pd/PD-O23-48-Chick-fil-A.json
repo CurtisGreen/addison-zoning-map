@@ -2,6 +2,24 @@
   "id": "PD O23-48",
   "ordinances": [
     {
+      "id": "080-626",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1980/626%20-%201980.pdf",
+      "date": "1980-10-14",
+      "description": "Change zoning from Local Retail, Apartment & Residential to Planned Development, allowing LR"
+    },
+    {
+      "id": "091-068",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1991/091-068%20-%201991.pdf",
+      "date": "1991-11-21",
+      "description": "Change the zoning from Planned Development, Ordinance 626"
+    },
+    {
+      "id": "092-048",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1992/092-048%20-%201992.pdf",
+      "date": "1992-07-28",
+      "description": "Change the zoning from Planned Development (091-068), to a revised Planned Development"
+    },
+    {
       "id": "093-018",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1993/093-018%20-%201993.pdf",
       "date": "1993-03-09",
@@ -58,6 +76,9 @@
     "Before a certificate of occupancy, the property must be improved in accordance with the site plan, landscape plan, floor plan and facade plan in Exhibit B."
   ],
   "history": {
+    "080-626": "Rezoned Local Retail, Apartment and Residential land to PD No. 18 for local retail uses on 73.6 acres",
+    "091-068": "Replaced PD 626 on this land with a shopping center PD, with access and screening requirements",
+    "092-048": "Revised the shopping center PD on 42.9 acres and set its use list",
     "093-018": "Replaced PD 092-048 with a PD for Addison Town Center retail on 42.5 acres",
     "004-030": "Approved Bank One development plans for 3790 Belt Line Rd",
     "006-016": "Approved Capital One Bank development plans for 3790 Belt Line Rd",

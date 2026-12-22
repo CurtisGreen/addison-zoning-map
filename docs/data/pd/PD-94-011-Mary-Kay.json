@@ -6,6 +6,18 @@
   "purpose": "",
   "ordinances": [
     {
+      "id": "084-060",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-060%20-%201984.pdf",
+      "date": "1984-08-28",
+      "description": "Changing the zoning from 'C' Commercial to 'PD' Planned Development"
+    },
+    {
+      "id": "085-010",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-010%20-%201985.pdf",
+      "date": "1985-02-12",
+      "description": "Amending Ordinance No. 084-060 (PD Zoning, Sun Development Co.) by Amending the Developmental Site Plan"
+    },
+    {
       "id": "094-011",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1994/094-011%20-%201994.pdf",
       "date": "1994-02-08",
@@ -636,6 +648,8 @@
     "Mechanical equipment must be screened from public streets. Refuse containers must be screened from public rights-of-way and sit on a reinforced concrete pad."
   ],
   "history": {
+    "084-060": "Rezoned 15 acres from Commercial to PD for Sun Development Company",
+    "085-010": "Allowed 15% small-car parking in the controlled-access garage",
     "094-011": "Rezoned Commercial to PD on 34 acres, replacing the 1984 PD's uses and standards"
   }
 }

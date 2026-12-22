@@ -7,6 +7,18 @@
   "purpose": "",
   "ordinances": [
     {
+      "id": "085-051",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-051%20-%201985.pdf",
+      "date": "1985-08-13",
+      "description": "Change the zoning from district \"C\" (Commercial) to district \"PD\" (Planned Development)"
+    },
+    {
+      "id": "092-024",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1992/092-024%20-%201992.pdf",
+      "date": "1992-04-14",
+      "description": "Change zoning from Commercial-1 & Planned Development (085-051) to Commercial-2"
+    },
+    {
       "id": "006-047",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2006/006-047.pdf",
       "date": "2006-10-10",
@@ -55,6 +67,8 @@
     }
   ],
   "history": {
+    "085-051": "Rezoned 3.6 acres from Commercial to PD for Metro Hotels",
+    "092-024": "Rezoned from Commercial-1 and PD 085-051 to Commercial-2",
     "006-047": "Rezoned from Commercial-2 to PD for apartments, condominiums and local retail uses",
     "011-044": "Approved revised plans for Keller Springs Lofts, 353 multifamily units",
     "011-056": "Abandoned part of the Town's utility easement",

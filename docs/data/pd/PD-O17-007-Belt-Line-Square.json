@@ -6,6 +6,12 @@
   "legacyBase": "Local Retail (LR)",
   "ordinances": [
     {
+      "id": "079-571",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1980/571%20-%201980.pdf",
+      "date": "1980-03-11",
+      "description": "Change zoning from Industrial (I-1) to Local Retail (LR)"
+    },
+    {
       "id": "017-007",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2017/O17-007.pdf",
       "date": "2017-02-28",
@@ -93,6 +99,7 @@
     "No medical use may operate 24 hours a day."
   ],
   "history": {
+    "079-571": "Rezoned 4.1 acres from Industrial-1 to Local Retail",
     "017-007": "Rezoned 3 acres from Local Retail to a PD allowing medical and dental offices"
   }
 }
