@@ -59,14 +59,30 @@ footer {
 .leaflet-container {
   background: #ececec; /* matches the greyed basemap */
 }
-.legend {
+.legend,
+.highlight-toggle {
   background: #fff;
-  padding: 8px;
   border-radius: 4px;
   font-size: 12px;
+  box-shadow: 0 1px 3px #0003;
+}
+.legend {
+  padding: 8px;
   display: grid;
   gap: 1px;
-  box-shadow: 0 1px 3px #0003;
+}
+.highlight-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  -webkit-user-select: none; /* Safari */
+  user-select: none;
+}
+.highlight-toggle input {
+  margin: 0;
 }
 .legend i {
   display: inline-block;

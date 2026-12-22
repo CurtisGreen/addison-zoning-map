@@ -23,11 +23,12 @@ const TILES = "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
 const TILE_CREDIT =
   '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
 
-/** PDs are dashed; color comes from the district family (a PD uses its base district once known) */
-function polygonStyle(zoneId, zones) {
+/** PDs are dashed; color comes from the district family (a PD uses its base district once known) unless PDs are highlighted */
+function polygonStyle(zoneId, zones, highlightPds) {
   const isPd = zones[zoneId]?.kind === "pd";
+  const family = isPd && highlightPds ? "planned" : familyOf(zoneId, zones);
   return {
-    fillColor: FAMILIES[familyOf(zoneId, zones)].color,
+    fillColor: FAMILIES[family].color,
     fillOpacity: NORMAL_OPACITY,
     color: isPd ? "#333" : "#fff",
     weight: 1,
@@ -85,16 +86,36 @@ async function renderPopup(zoneId) {
   return parts.join("");
 }
 
-function addLegend(map) {
+/** The legend, under a "Highlight PDs" checkbox whose state is in the URL as ?highlight=pds */
+function addLegend(map, allZones, zones) {
+  const url = new URL(location.href);
+  const highlightPds = (highlighted) =>
+    allZones.setStyle((feature) =>
+      polygonStyle(feature.properties.zone, zones, highlighted),
+    );
+
   const legend = Leaflet.control({ position: "bottomleft" });
   legend.onAdd = () => {
-    const box = Leaflet.DomUtil.create("div", "legend");
-    box.innerHTML = Object.entries(FAMILIES)
+    const box = Leaflet.DomUtil.create("div");
+    const families = Object.entries(FAMILIES)
       .map(
         ([key, family]) =>
           `<span><i class="${key}" style="background:${family.color}"></i>${family.label}</span>`,
       )
       .join("");
+    box.innerHTML =
+      `<label class="highlight-toggle"><input type="checkbox" />Highlight PDs</label>` +
+      `<div class="legend">${families}</div>`;
+    const checkbox = box.querySelector("input");
+    checkbox.checked = url.searchParams.get("highlight") === "pds";
+    if (checkbox.checked) highlightPds(true);
+    checkbox.addEventListener("change", () => {
+      if (checkbox.checked) url.searchParams.set("highlight", "pds");
+      else url.searchParams.delete("highlight");
+      history.replaceState(null, "", url);
+      highlightPds(checkbox.checked);
+    });
+    Leaflet.DomEvent.disableClickPropagation(box);
     return box;
   };
   legend.addTo(map);
@@ -173,7 +194,7 @@ async function initMap() {
   }).addTo(map);
   map.fitBounds(allZones.getBounds());
 
-  addLegend(map);
+  addLegend(map, allZones, data.zones);
   renderZoneList(data, polygonsByZone);
 }
 
