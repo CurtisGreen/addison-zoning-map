@@ -19,6 +19,7 @@ const Leaflet = window.L;
 const NORMAL_OPACITY = 0.5;
 const HOVER_OPACITY = 0.8;
 const DOUBLE_TAP_MS = 300;
+const DOUBLE_TAP_PIXELS = 30;
 const TILES = "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
 const TILE_CREDIT =
   '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
@@ -135,19 +136,41 @@ function renderZoneList(data, polygonsByZone) {
 }
 
 // Leaflet's own double-tap fallback needs two clicks within 200ms, which most touch users miss
+// Returns a function that says whether the latest tap was the second of a double tap
 function enableDoubleTapZoom(map) {
   let firstTap = null;
+  let isDoubleTap = false;
 
   map.getContainer().addEventListener("pointerdown", (event) => {
-    if (!event.isPrimary) return; // Ignore 2nd finger pinch
+    if (!event.isPrimary || event.button !== 0) return; // Ignore 2nd finger pinch and right clicks
+    if (event.target.closest(".leaflet-control")) return;
     const now = Date.now();
-    if (firstTap && firstTap.time - now >= DOUBLE_TAP_MS) {
-      map.setZoomAround(firstTap.point, map.getZoom() + 1);
+    const point = map.mouseEventToContainerPoint(event);
+    isDoubleTap =
+      firstTap !== null &&
+      now - firstTap.time <= DOUBLE_TAP_MS &&
+      point.distanceTo(firstTap.point) <= DOUBLE_TAP_PIXELS;
+    if (isDoubleTap) {
+      map.closePopup();
+      map.setZoomAround(firstTap.latlng, map.getZoom() + 1);
+      firstTap = null;
+    } else if (event.target.closest(".leaflet-popup")) {
       firstTap = null;
     } else {
-      firstTap = { time: now, point: map.mouseEventToContainerPoint(event) };
+      const latlng = map.containerPointToLatLng(point);
+      firstTap = { time: now, point, latlng };
     }
   });
+  // The first tap's popup can move a link under the second tap
+  map.getContainer().addEventListener(
+    "click",
+    (event) => {
+      if (isDoubleTap && event.target.closest(".leaflet-popup"))
+        event.preventDefault();
+    },
+    true,
+  );
+  return () => isDoubleTap;
 }
 
 async function initMap() {
@@ -157,7 +180,7 @@ async function initMap() {
     renderer: Leaflet.canvas({ padding: 0.5 }),
     doubleClickZoom: false,
   });
-  enableDoubleTapZoom(map);
+  const wasDoubleTap = enableDoubleTapZoom(map);
   Leaflet.tileLayer(TILES, {
     maxZoom: 19,
     attribution: TILE_CREDIT,
@@ -185,6 +208,7 @@ async function initMap() {
       polygon.on("mouseout", () => setZoneOpacity(zoneId, NORMAL_OPACITY));
       polygon.on("click", async (event) => {
         const content = await renderPopup(zoneId);
+        if (wasDoubleTap()) return;
         Leaflet.popup({ maxWidth: 300 })
           .setLatLng(event.latlng)
           .setContent(content)
