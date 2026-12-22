@@ -1,0 +1,60 @@
+{
+  "id": "PD 96-034",
+  "originalName": "Midway Plaza",
+  "name": "Midway Plaza",
+  "base": "LI",
+  "legacyBase": "Industrial-1 (I-1)",
+  "ordinances": [
+    {
+      "id": "096-034",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1996/096-034%20-%201996.pdf",
+      "date": "1996-07-23",
+      "description": "Change zoning from I-1 to PD  for the uses allowed in the I-1 district"
+    },
+    {
+      "id": "096-035",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1996/096-035%20-%201996.pdf",
+      "date": "1996-07-23",
+      "description": "Change zoning from I-1 to PD  for the uses allowed in the I-1 district"
+    }
+  ],
+  "uses": [],
+  "dimensions": {
+    "frontSetbackMin": {
+      "value": {
+        "Keller Springs Road": 22
+      },
+      "ordinance": "096-034",
+      "page": 10,
+      "quote": "Road shall be 22 feet, except as provided in the Article on"
+    }
+  },
+  "changesFromBase": {
+    "splitTables": [
+      {
+        "columns": ["Keller Springs Road"],
+        "rows": [
+          {
+            "item": "Front setback, min",
+            "changes": [
+              {
+                "before": "25",
+                "after": "22 ft"
+              }
+            ],
+            "ordinance": "096-034",
+            "page": 10
+          }
+        ]
+      }
+    ]
+  },
+  "otherRequirements": [
+    "Credit of 19 parking spaces against any future parking requirement.",
+    "Credit of 19 more spaces if the hammerhead fire lane is built."
+  ],
+  "history": {
+    "096-034": "Rezoned 4115 and 4125 Keller Springs Road to a PD, reduced setback, credited parking spaces",
+    "096-035": "Gave 16103 Dooley Road the same PD zoning and setback, without a parking credit"
+  }
+}

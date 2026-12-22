@@ -30,6 +30,8 @@ Each ordinance says the property must follow its attached development plans, but
 | 084-094   | 4201 Belt Line Road     | Section 3 allows only an 8 story office tower with restaurant and retail space. Page 6 is blank except a "published" note                                     |
 | 084-095   | The Landmark            | The PDF is 4 pages of text and a blank page                                                                                                                   |
 | 084-096   | The Landmark            | Restaurant permit cites a site plan (red outline), landscape plan and elevations; the PDF has none                                                            |
+| 096-034   | Midway Plaza            | Right-of-way plat for Lots A and B (Attachment 2). Page 13 has the plat for Lot 1, Midway Park North II instead                                               |
+| 096-035   | Midway Plaza            | Right-of-way plat for 16103 Dooley Rd (Attachment 1). Page 8 has the plat for Lot 2, Midway Park North II instead                                             |
 | 001-002   | Plaza at the Quorum II  | The PDF is 8 pages of text                                                                                                                                    |
 | 005-014   | On the Border           | The PDF has only sheet 1 of 2 of the Beltway-Quorum Addition replat (page 6). The restaurant's site plan is in same-day permit 005-015                        |
 | 014-021   | Westgrove Office Hangar | Revised plans for the new facade and tower; the PDF is 2 pages of text                                                                                        |
