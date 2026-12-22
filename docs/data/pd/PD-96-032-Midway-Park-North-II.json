@@ -1,0 +1,59 @@
+{
+  "id": "PD 96-032",
+  "originalName": "Midway Park North II",
+  "name": "Midway Park North II",
+  "base": "LI",
+  "legacyBase": "Industrial-1 (I-1)",
+  "ordinances": [
+    {
+      "id": "096-032",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1996/096-032%20-%201996.pdf",
+      "date": "1996-07-23",
+      "description": "Change of zoning from I-1 to PD for the uses allowed in the I-1 district (Lot 1)"
+    },
+    {
+      "id": "096-033",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1996/096-033%20-%201996.pdf",
+      "date": "1996-07-23",
+      "description": "Change of zoning from I-1 to PD for the uses allowed in the I-1 district (Lot 2)"
+    }
+  ],
+  "uses": [],
+  "dimensions": {
+    "frontSetbackMin": {
+      "value": {
+        "Keller Springs Road": 10
+      },
+      "ordinance": "096-032",
+      "page": 11,
+      "quote": "Road shall be 10 feet, except as provided in the Article on"
+    }
+  },
+  "changesFromBase": {
+    "splitTables": [
+      {
+        "columns": ["Keller Springs Road"],
+        "rows": [
+          {
+            "item": "Front setback, min",
+            "changes": [
+              {
+                "before": "25",
+                "after": "10 ft"
+              }
+            ],
+            "ordinance": "096-032",
+            "page": 11
+          }
+        ]
+      }
+    ]
+  },
+  "otherRequirements": [
+    "Lot 1 gets a credit of 19 parking spaces against any future parking requirement."
+  ],
+  "history": {
+    "096-032": "Rezoned Lot 1 to a PD, reduced the Keller Springs setback, credited 19 parking spaces",
+    "096-033": "Gave Lot 2 the same PD zoning and setback, without a parking credit"
+  }
+}
