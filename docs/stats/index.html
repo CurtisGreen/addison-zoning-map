@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="../style.css" />
   </head>
   <body>
+    <header><a href="../">← Map</a></header>
     <main>
       <h1>Addison Zoning Stats</h1>
       <dl>
@@ -24,7 +25,7 @@
         <dt>Planned Developments (PDs)</dt>
         <dd>109</dd>
         <dt>PDs with missing history</dt>
-        <dd>31</dd>
+        <dd>16</dd>
       </dl>
 
       <h2>By Zone</h2>
@@ -319,17 +320,16 @@
             <tr>
               <td>Restaurant</td>
               <td>
-                3.3<br /><span class="muted"
-                  ><a href="../zone.html?id=PD%2084-010">The Madison</a>,
-                  <a href="../zone.html?id=PD%2086-036">The Quorum</a></span
+                4.4<br /><span class="muted"
+                  ><a href="../zone.html?id=PD%2023-03"
+                    >Village on the Parkway</a
+                  ></span
                 >
               </td>
               <td>
                 14.3<br /><span class="muted"
-                  >Free-standing restaurants, such as at
-                  <a href="../zone.html?id=PD%2092-066"
-                    >Arthur&#x27;s Steakhouse</a
-                  ></span
+                  ><a href="../zone.html?id=PD%2092-037">Addison Plaza Retail</a
+                  >, plus 6 others</span
                 >
               </td>
               <td>10</td>
@@ -345,10 +345,9 @@
               </td>
               <td>
                 5<br /><span class="muted"
-                  >Several PDs, such as
-                  <a href="../zone.html?id=PD%2092-066"
+                  ><a href="../zone.html?id=PD%2092-066"
                     >Arthur&#x27;s Steakhouse</a
-                  ></span
+                  >, plus 17 others</span
                 >
               </td>
               <td>2.5</td>
@@ -446,58 +445,39 @@
           </tbody>
         </table>
       </div>
+      <p class="note muted">
+        ^For restaurants, I excluded offices and hotels that have lower
+        restaurant ratios since it's not apples to apples
+      </p>
 
       <h2>PDs with missing history</h2>
-      <p>
-        31 PDs have a document that is not in the town's map records or on
-        Municode, the online code library. Some are missing more than one.
-      </p>
       <div class="table-wrap">
         <table>
           <thead>
             <tr class="head">
               <th scope="col">What is missing</th>
-              <th scope="col">PDs</th>
+              <th scope="col">Count</th>
               <th scope="col">Names</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td>Development plan or plat</td>
-              <td>20</td>
+              <td>15</td>
               <td>
                 <a href="../zone.html?id=PD%20386">Oaks North</a>,
                 <a href="../zone.html?id=PD%20847">Jani King</a>,
-                <a href="../zone.html?id=PD%2083-033">Broadway</a>,
                 <a href="../zone.html?id=PD%2083-010">Red Roof Inn</a>,
                 <a href="../zone.html?id=PD%2083-043">Sunbelt Shopping Center</a
                 >, <a href="../zone.html?id=PD%2083-047">PD 83-047</a>,
                 <a href="../zone.html?id=PD%2084-010">The Madison</a>,
                 <a href="../zone.html?id=PD%2084-021">The Charter</a>,
-                <a href="../zone.html?id=PD%2084-027">Austin&#x27;s BBQ</a>,
                 <a href="../zone.html?id=PD%2084-035">Valero</a>,
                 <a href="../zone.html?id=PD%2084-076">Prestonwood Pond II</a>,
-                <a href="../zone.html?id=PD%2084-092">Greenhill Park</a>,
                 <a href="../zone.html?id=PD%2094-006">Celestial Place</a>,
                 <a href="../zone.html?id=PD%2084-094">4201 Belt Line Road</a>,
                 <a href="../zone.html?id=PD%2084-095">The Landmark</a>,
                 <a href="../zone.html?id=PD%2085-049">Great Southwest Homes</a>,
-                <a href="../zone.html?id=PD%2096-034">Midway Plaza</a>,
-                <a href="../zone.html?id=PD%2001-002">Plaza at the Quorum II</a
-                >, <a href="../zone.html?id=PD%20005-014">On the Border</a>,
-                <a href="../zone.html?id=PD%2085-083"
-                  >Westgrove Office Hangar</a
-                >
-              </td>
-            </tr>
-            <tr>
-              <td>Pages or legal description cut from the ordinance</td>
-              <td>6</td>
-              <td>
-                <a href="../zone.html?id=PD%20004-048">Hampton Inn</a>,
-                <a href="../zone.html?id=PD%20O26-007">Addison Junction</a>,
-                <a href="../zone.html?id=PD%2022-11">Jefferson Aero</a>,
-                <a href="../zone.html?id=PD%2023-39">One Addison Place</a>,
                 <a href="../zone.html?id=PD%2001-002">Plaza at the Quorum II</a
                 >,
                 <a href="../zone.html?id=PD%2085-083"
@@ -506,37 +486,9 @@
               </td>
             </tr>
             <tr>
-              <td>Agreement, exhibit or other document an ordinance cites</td>
-              <td>5</td>
-              <td>
-                <a href="../zone.html?id=PD%20O26-034">Rosewood</a>,
-                <a href="../zone.html?id=PD%20O26-007">Addison Junction</a>,
-                <a href="../zone.html?id=PD%20O26-001"
-                  >AMLI Treehouse Phase II</a
-                >, <a href="../zone.html?id=PD%20625">Hotel Dax</a>,
-                <a href="../zone.html?id=PD%2083-033">Broadway</a>
-              </td>
-            </tr>
-            <tr>
-              <td>1970 zoning plan map used to describe the land</td>
-              <td>4</td>
-              <td>
-                <a href="../zone.html?id=PD%2022-03">Prestonwood Place</a>,
-                <a href="../zone.html?id=PD%20386">Oaks North</a>,
-                <a href="../zone.html?id=PD%2084-076">Prestonwood Pond II</a>,
-                <a href="../zone.html?id=PD%20O21-034">Loro</a>
-              </td>
-            </tr>
-            <tr>
-              <td>
-                Record of an approval: the split of the Forum land, and permits
-                for the current restaurants at Nate's Seafood
-              </td>
-              <td>2</td>
-              <td>
-                <a href="../zone.html?id=PD%2085-003">Forum</a>,
-                <a href="../zone.html?id=PD%2091-066">Nate&#x27;s Seafood</a>
-              </td>
+              <td>Building design and materials exhibit</td>
+              <td>1</td>
+              <td><a href="../zone.html?id=PD%20O26-034">Rosewood</a></td>
             </tr>
           </tbody>
         </table>
