@@ -1,0 +1,52 @@
+{
+  "id": "PD 84-098",
+  "originalName": "T. F. Stone Companies",
+  "name": "Atlantic Aviation",
+  "base": null,
+  "family": "airport",
+  "ordinances": [
+    {
+      "id": "084-098",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-098%20-%201984.pdf",
+      "date": "1984-12-04",
+      "description": "Changing the zoning from 'I-3' Industrial to 'PD' Planned Development"
+    }
+  ],
+  "uses": [
+    {
+      "text": "Office",
+      "ordinance": "084-098",
+      "page": 3,
+      "quote": "20,868 sq. ft. of office space"
+    },
+    {
+      "text": "Aircraft hangar",
+      "ordinance": "084-098",
+      "page": 3,
+      "quote": "24,960 sq. ft. of hangar space"
+    }
+  ],
+  "dimensions": {
+    "floorAreaMax": {
+      "value": {
+        "Office": 20868,
+        "Aircraft hangar": 24960
+      },
+      "ordinance": "084-098",
+      "page": 3,
+      "quote": "20,868 sq. ft. of office space b. 24,960 sq. ft. of hangar space"
+    }
+  },
+  "parking": [
+    {
+      "use": "Entire development",
+      "requirement": "89 spaces",
+      "ordinance": "084-098",
+      "page": 3,
+      "quote": "The project comply with the parking requirement of 89"
+    }
+  ],
+  "history": {
+    "084-098": "Rezoned industrial airport land to PD for a hangar-office building with 89 parking spaces"
+  }
+}
