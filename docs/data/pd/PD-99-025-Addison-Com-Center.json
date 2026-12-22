@@ -114,11 +114,18 @@
     }
   ],
   "history": {
+    "082-771": "Rezoned this site from Residential (R-1) to Commercial (C)",
     "085-093": "Rezoned Commercial and PD land to a PD allowing all Commercial uses",
     "099-025": "Rezoned 7.8 acres on Westgrove Drive to a PD allowing C-1 uses and light assembly",
     "022-42": "Added light assembly of jewelry, excluding smelting, soldering and hazardous chemicals"
   },
   "ordinances": [
+    {
+      "id": "082-771",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73881e2c9ad/pdf",
+      "date": "1982-02-23",
+      "description": "Change zoning from Residential (R-1) to Commercial (C)"
+    },
     {
       "id": "085-093",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-093%20-%201985.pdf",

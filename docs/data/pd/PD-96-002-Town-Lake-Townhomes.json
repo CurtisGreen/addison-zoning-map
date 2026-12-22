@@ -2,6 +2,36 @@
   "id": "PD 96-002",
   "ordinances": [
     {
+      "id": "069-091",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b912a1bf6/pdf",
+      "date": "1969-11-11",
+      "description": "Change zoning from Residential (R-1) and Residential (R-2) to Apartment (A)"
+    },
+    {
+      "id": "072-136",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b3095ecb4/pdf",
+      "date": "1972-03-20",
+      "description": "Change zoning from Residential (R-1) to Commercial (C)"
+    },
+    {
+      "id": "079-477",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1979/477%20-%201979.pdf",
+      "date": "1979-02-27",
+      "description": "Zoning amendment from Commercial and Local Retail to Planned Development #7"
+    },
+    {
+      "id": "080-588",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d739c14460c4/pdf",
+      "date": "1980-05-13",
+      "description": "Amend PD No. 7 (Ordinance 477) development plans to enlarge a restaurant and add shops"
+    },
+    {
+      "id": "083-039",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1983/083-039%20-%201983.pdf",
+      "date": "1983-06-14",
+      "description": "Final approval in an existing PD to add and existing motel and provide additional restaurant space"
+    },
+    {
       "id": "096-002",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1996/096-002%20-%201996.pdf",
       "date": "1996-01-09",
@@ -57,6 +87,11 @@
     }
   ],
   "history": {
+    "069-091": "Rezoned the north part of this site from Residential (R-1, R-2) to Apartment (A)",
+    "072-136": "Rezoned this site from Residential (R-1) to Commercial (C)",
+    "079-477": "Created PD No. 7 on 19 acres for retail, office, warehouse and hotel uses",
+    "080-588": "Amended PD No. 7's plans to enlarge a restaurant and add shops",
+    "083-039": "Added 60 motel rooms and two restaurants (9,300 sq ft) to PD No. 7's site plan",
     "096-002": "Rezoned PD land to a PD for attached single-family townhomes on 6.43 acres",
     "097-017": "Lowered the noise reduction requirement from 30 to 25 dB and revised fence conditions"
   }

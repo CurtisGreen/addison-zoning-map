@@ -269,10 +269,24 @@
   ],
   "dimensions": {},
   "history": {
+    "077-378": "Rezoned a 150 by 200 ft lot here from Residential (R-1) to Local Retail (LR)",
+    "078-392": "Rezoned 3.6 acres, including this site, from Residential (R-1) to Local Retail (LR)",
     "084-067": "Rezoned from Local Retail to a planned development tied to its site plan",
     "091-043": "Listed allowed retail, office, and service uses; restaurants need a special use permit"
   },
   "ordinances": [
+    {
+      "id": "077-378",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a5380e6ad/pdf",
+      "date": "1978-03-28",
+      "description": "Change zoning from Residential (R-1) to Local Retail (LR)"
+    },
+    {
+      "id": "078-392",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a2bb9b247/pdf",
+      "date": "1978-06-13",
+      "description": "Change zoning from Residential (R-1) to Local Retail (LR)"
+    },
     {
       "id": "084-067",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-067%20-%201984.pdf",

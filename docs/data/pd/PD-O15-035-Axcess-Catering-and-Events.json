@@ -6,6 +6,24 @@
   "legacyBase": "Local Retail (LR)",
   "ordinances": [
     {
+      "id": "073-154",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1973/154%20-%201973.pdf",
+      "date": "1973",
+      "description": "Change zoning from Residential (R-2) to Local Retail (LR)"
+    },
+    {
+      "id": "077-352",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a53fba1a6/pdf",
+      "date": "1977-09-13",
+      "description": "Variances in Local Retail (LR) zoning for storage warehouses, wholesale houses and 50% building coverage"
+    },
+    {
+      "id": "082-799",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73881dd6df6/pdf",
+      "date": "1982-05-26",
+      "description": "Variance in Local Retail (LR) zoning to allow building height up to the FAA limit"
+    },
+    {
       "id": "015-035",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2015/O15-035%20120815%20Axcess%20Catering%20PD.pdf",
       "date": "2015-12-08",
@@ -19,6 +37,9 @@
     "Parking may be on the adjacent property to the south under a recorded parking agreement."
   ],
   "history": {
+    "073-154": "Rezoned this site from Residential (R-2) to Local Retail (LR)",
+    "077-352": "Allowed storage warehouses, wholesale houses and 50% building coverage in Local Retail (LR) zoning",
+    "082-799": "Allowed building height up to the FAA limit, then zoned Local Retail (LR)",
     "015-035": "Rezoned from Local Retail to a PD allowing a catering kitchen without an attached restaurant"
   }
 }

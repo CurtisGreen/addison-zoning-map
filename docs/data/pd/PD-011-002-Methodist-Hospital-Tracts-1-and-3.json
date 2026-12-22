@@ -127,6 +127,10 @@
   ],
   "history": {
     "076-269": "Zoned newly annexed land north of Keller Springs Road Industrial and Commercial",
+    "078-429": "Allowed a three-story building on the south half, then zoned Local Retail (LR)",
+    "079-486": "Allowed three stories on the north part, then zoned Local Retail (LR)",
+    "080-599": "Allowed a six-story office building on the south part, then zoned Local Retail (LR)",
+    "081-741": "Allowed ten stories on the south half, then zoned Local Retail (LR)",
     "009-004": "Rezoned from Local Retail to PD for a hospital, medical offices, and parking",
     "011-002": "Allowed zero-foot setback for parking structures on Tract I, with extra requirements",
     "012-039": "Added Tract III for surface parking and replaced the Tract I development plan"
@@ -137,6 +141,30 @@
       "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a7cbc5ec0/pdf",
       "date": "1976-07-13",
       "description": "Zone annexed land north of Keller Springs Road as Industrial (I-1) and Commercial (C)"
+    },
+    {
+      "id": "078-429",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a2b966cbf/pdf",
+      "date": "1978-09-12",
+      "description": "Variance in Local Retail (LR) zoning for a three-story building"
+    },
+    {
+      "id": "079-486",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a0bdb9323/pdf",
+      "date": "1979-03-13",
+      "description": "Variance in Local Retail (LR) zoning to allow three stories"
+    },
+    {
+      "id": "080-599",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d739c14e8513/pdf",
+      "date": "1980-07-15",
+      "description": "Variance in Local Retail (LR) zoning to allow a six-story office building"
+    },
+    {
+      "id": "081-741",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d738c7a1ce95/pdf",
+      "date": "1981",
+      "description": "Variance in Local Retail (LR) zoning to allow ten stories"
     },
     {
       "id": "009-004",

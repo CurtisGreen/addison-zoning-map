@@ -2,6 +2,24 @@
   "id": "PD 760",
   "ordinances": [
     {
+      "id": "068-085",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73ba860a99a/pdf",
+      "date": "1968-06-11",
+      "description": "Change zoning from Industrial (I-1) to Local Retail (LR) and Apartment (A)"
+    },
+    {
+      "id": "071-119",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b5729ceb9/pdf",
+      "date": "1971-05-18",
+      "description": "Change zoning from Apartment (A) to Industrial (I)"
+    },
+    {
+      "id": "079-492",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a0bdc3700/pdf",
+      "date": "1979-04-10",
+      "description": "Variance to allow twelve stories in the Quorum addition, subject to FAA approval"
+    },
+    {
       "id": "081-760",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1981/760%20-%201981.pdf",
       "date": "1981-12-22",
@@ -18,6 +36,9 @@
   "dimensions": {},
   "otherRequirements": [],
   "history": {
+    "068-085": "Rezoned the west part of this site from Industrial (I-1) to Apartment (A)",
+    "071-119": "Rezoned the west part of this site from Apartment (A) to Industrial (I)",
+    "079-492": "Allowed up to twelve stories in the Quorum addition, subject to FAA approval",
     "081-760": "Rezoned Industrial land to a PD with Local Retail (LR) uses and standards"
   }
 }

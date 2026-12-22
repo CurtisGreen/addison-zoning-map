@@ -6,6 +6,12 @@
   "family": "commercial",
   "ordinances": [
     {
+      "id": "076-293",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a7cf519d8/pdf",
+      "date": "1976-11-09",
+      "description": "Change zoning from Industrial (I-1) to Local Retail (LR)"
+    },
+    {
       "id": "084-094",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-094%20-%201984.pdf",
       "date": "1984-11-27",
@@ -65,6 +71,7 @@
     "The developer pays to relocate any existing water or sewer lines."
   ],
   "history": {
+    "076-293": "Rezoned the west half of this site from Industrial (I-1) to Local Retail (LR)",
     "084-094": "Rezoned from Local Retail to PD for one 8-story office tower with a restaurant and shops",
     "086-068": "Special use permit for the Le Peep restaurant and alcohol sales"
   }

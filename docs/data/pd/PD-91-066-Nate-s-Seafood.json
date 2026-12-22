@@ -430,8 +430,8 @@
     }
   ],
   "history": {
+    "069-092": "Rezoned the south part of this site from Residential (R-1, R-2) to Local Retail (LR)",
     "446": "Created PD No. 3 for local retail uses; its uses and conditions were later replaced",
-    "078-459": "Rezoned 8.7 acres of Apartment land to PD No. 4 for retail and office uses",
     "091-066": "Replaced use list; added height, parking and screening rules and a new development plan",
     "094-079": "Added brewpub by special use permit; theater and restaurant need special use permits",
     "000-024": "Revised Sam's Club entry vestibule and floor plan; added exit lights and landscaping",
@@ -441,16 +441,16 @@
   },
   "ordinances": [
     {
+      "id": "069-092",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b9127e2d2/pdf",
+      "date": "1969-11-11",
+      "description": "Change zoning from Residential (R-1) and Residential (R-2) to Local Retail (LR)"
+    },
+    {
       "id": "446",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1978/446%20-%201978.pdf",
       "date": "1978-11-28",
       "description": "Created Planned Development District No. 3 for local retail uses on 17.5799 acres west of Midway Rd and south of Belt Line Rd"
-    },
-    {
-      "id": "078-459",
-      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1978/459%20-%201978.pdf",
-      "date": "1978-11-28",
-      "description": "Change zoning from Apartment (A) to Planned Development (PD)"
     },
     {
       "id": "091-066",

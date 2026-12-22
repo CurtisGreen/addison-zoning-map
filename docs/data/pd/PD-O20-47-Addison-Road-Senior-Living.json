@@ -7,6 +7,12 @@
   "purpose": "",
   "ordinances": [
     {
+      "id": "081-688",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1981/688%20-%201981.pdf",
+      "date": "1981-07-28",
+      "description": "Change zoning from Industrial (I-1) to Commercial"
+    },
+    {
       "id": "083-017",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1983/083-017%20-%201983.pdf",
       "date": "1983-03-22",
@@ -383,6 +389,7 @@
     }
   ],
   "history": {
+    "081-688": "Rezoned land east of Addison Road, including this site, from Industrial (I-1) to Commercial (C)",
     "083-017": "Rezoned 8.2 acres from Commercial to PD with a retail and office use list",
     "085-056": "Amended the site plan: two 12-story office towers, a retail center and restaurants",
     "097-013": "Rezoned 17.7 acres from PD and Commercial-1 to a new PD",

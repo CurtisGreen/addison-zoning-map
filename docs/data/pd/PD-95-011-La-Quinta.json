@@ -2,6 +2,18 @@
   "id": "PD 95-011",
   "ordinances": [
     {
+      "id": "067-080",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73bc4bcdf97/pdf",
+      "date": "1967-11-14",
+      "description": "Change zoning to Apartment (A)"
+    },
+    {
+      "id": "076-245",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1976/245%20-%201976.pdf",
+      "date": "1976-02-24",
+      "description": "Change zoning from Apartment (A) to Commercial (C)"
+    },
+    {
       "id": "085-032",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-032%20-%201984.pdf",
       "date": "1985-06-11",
@@ -34,6 +46,8 @@
     "The driveway must be adjusted to line up with the median opening in Landmark Boulevard."
   ],
   "history": {
+    "067-080": "Zoned this site Apartment (A)",
+    "076-245": "Rezoned this site from Apartment (A) to Commercial (C)",
     "085-032": "Rezoned 4.2 acres from Commercial to PD for an 8-story hotel, The Royal Quorum",
     "095-011": "Replaced the Royal Quorum plans with a La Quinta Inns hotel and airport noise conditions"
   }

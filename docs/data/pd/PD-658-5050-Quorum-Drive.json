@@ -172,14 +172,28 @@
     "Landscaping is required on every site within 180 days of first occupancy or completion of the buildings, with automatic underground sprinklers for landscaped areas."
   ],
   "history": {
-    "080-658": "Rezoned 4.441 acres from Industrial to PD for office, hotel, retail, and motor banks"
+    "079-492": "Allowed up to twelve stories in the Quorum addition, subject to FAA approval",
+    "080-658": "Rezoned 4.441 acres from Industrial to PD for office, hotel, retail, and motor banks",
+    "083-083": "Rezoned 13.2 acres from Apartment (A) to Industrial (I)"
   },
   "ordinances": [
+    {
+      "id": "079-492",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a0bdc3700/pdf",
+      "date": "1979-04-10",
+      "description": "Variance to allow twelve stories in the Quorum addition, subject to FAA approval"
+    },
     {
       "id": "080-658",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1981/658%20-%201981.pdf",
       "date": "1981-02-10",
       "description": "Change zoning from Industrial (I-1) to Planned Development (PD)"
+    },
+    {
+      "id": "083-083",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1983/083-083%20-%201983.pdf",
+      "date": "1983-12-13",
+      "description": "Change the zoning from Apartment to Industrial"
     }
   ]
 }

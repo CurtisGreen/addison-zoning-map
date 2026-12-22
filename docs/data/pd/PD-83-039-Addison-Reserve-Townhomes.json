@@ -2,10 +2,28 @@
   "id": "PD 83-039",
   "ordinances": [
     {
+      "id": "069-091",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b912a1bf6/pdf",
+      "date": "1969-11-11",
+      "description": "Change zoning from Residential (R-1) and Residential (R-2) to Apartment (A)"
+    },
+    {
+      "id": "072-136",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b3095ecb4/pdf",
+      "date": "1972-03-20",
+      "description": "Change zoning from Residential (R-1) to Commercial (C)"
+    },
+    {
       "id": "079-477",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1979/477%20-%201979.pdf",
       "date": "1979-02-27",
       "description": "Zoning amendment from Commercial and Local Retail to Planned Development #7"
+    },
+    {
+      "id": "080-588",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d739c14460c4/pdf",
+      "date": "1980-05-13",
+      "description": "Amend PD No. 7 (Ordinance 477) development plans to enlarge a restaurant and add shops"
     },
     {
       "id": "083-039",
@@ -166,7 +184,10 @@
     "Temporary perimeter fence and access gates must be removed within 10 years of the first final plat filing, unless the Town agrees to an alternative."
   ],
   "history": {
+    "069-091": "Rezoned this site from Residential (R-1, R-2) to Apartment (A)",
+    "072-136": "Rezoned this site from Residential (R-1) to Commercial (C)",
     "079-477": "Created PD No. 7 on 19 acres for retail, office, warehouse and hotel uses",
+    "080-588": "Amended PD No. 7's plans to enlarge a restaurant and add shops",
     "083-039": "Added 60 motel rooms and two restaurants (9,300 sq ft) to the Ordinance 477 site plan",
     "022-08": "Replaced motel PD with townhome PD: 31 units, 3 stories and 45 ft, 2.5 parking per unit",
     "022-39": "Approved the development plan for 31 townhome lots"

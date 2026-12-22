@@ -2,6 +2,12 @@
   "id": "PD 85-006",
   "ordinances": [
     {
+      "id": "081-688",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1981/688%20-%201981.pdf",
+      "date": "1981-07-28",
+      "description": "Change zoning from Industrial (I-1) to Commercial"
+    },
+    {
       "id": "085-006",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-006%20-%201985.pdf",
       "date": "1985-02-12",
@@ -225,6 +231,7 @@
     "Follow the Landscape Department recommendations in Exhibit A to the 1985 ordinance."
   ],
   "history": {
+    "081-688": "Rezoned land east of Addison Road, including this site, from Industrial (I-1) to Commercial (C)",
     "085-006": "Rezoned from Commercial to PD for office, warehouse, showroom and restaurant uses",
     "O26-043": "Tract 2 (4851 Keller Springs Rd): allowed all CG uses",
     "O26-044": "Tract 1 (4801-4849 Keller Springs Rd): added medical, school and contractor uses; removed medical clinic"

@@ -6,6 +6,12 @@
   "family": "commercial",
   "ordinances": [
     {
+      "id": "081-679",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d738c77ebd26/pdf",
+      "date": "1981-05-26",
+      "description": "Change zoning from Industrial (I) to Local Retail (LR)"
+    },
+    {
       "id": "082-784",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1982/784%20-%201982.pdf",
       "date": "1982-04-27",
@@ -34,6 +40,7 @@
   ],
   "dimensions": {},
   "history": {
+    "081-679": "Rezoned the corner at Belt Line and Runyon Roads from Industrial (I) to Local Retail (LR)",
     "082-784": "Rezoned 3.2 acres from Industrial-1 and Local Retail to a PD with local retail uses",
     "083-010": "Limited the PD to a hotel and restaurant and replaced its site plan"
   }

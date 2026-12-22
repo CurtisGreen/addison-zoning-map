@@ -7,10 +7,34 @@
   "purpose": "",
   "ordinances": [
     {
+      "id": "1958-25",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/2512384a889aa/pdf",
+      "date": "1958-12-09",
+      "description": "Change zoning from Residential (A) to Commercial (C-M)"
+    },
+    {
+      "id": "071-124",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b5716ddc1/pdf",
+      "date": "1971-06-08",
+      "description": "Change zoning to Commercial (C), Apartment (A) and Local Retail (LR)"
+    },
+    {
       "id": "085-002",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-002%20-%201985.pdf",
       "date": "1985-01-08",
       "description": "Amend to change the Zoning From \"LR\" Local Retail District to \"PD\" Planned Development."
+    },
+    {
+      "id": "085-017",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-017%20-%201985.pdf",
+      "date": "1985-03-26",
+      "description": "Amending PD Ordinance No. 085-002 to Amend the Legal Description and Land Use Plan"
+    },
+    {
+      "id": "086-029",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d990bdfb169a/pdf",
+      "date": "1986-03-25",
+      "description": "Amend PD 085-002 Section 2 to approve the final plan (Barshell Development)"
     },
     {
       "id": "092-025",
@@ -86,7 +110,11 @@
     }
   ],
   "history": {
+    "1958-25": "Rezoned this site from Residential (A) to Commercial (C-M)",
+    "071-124": "Zoned this site Commercial (C)",
     "085-002": "Rezoned 72.5 acres from Local Retail to PD, with office and retail parking at 1 per 300 sq ft",
+    "085-017": "Amended the 1985 PD's land and land use plan",
+    "086-029": "Approved the final plan for the 1985 PD, on Old Addison development standards",
     "092-025": "Rezoned from PD 085-002 to Commercial-2",
     "022-11": "Rezoned to PD for up to 287 apartment and live/work units and 5,000 sq ft of retail-ready space"
   }

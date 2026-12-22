@@ -7,6 +7,42 @@
   "purpose": "",
   "ordinances": [
     {
+      "id": "064-061",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73c555c941a/pdf",
+      "date": "1964-05-12",
+      "description": "Change zoning from Residential to Commercial (C-M)"
+    },
+    {
+      "id": "076-270",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a7ccdd649/pdf",
+      "date": "1976-07-13",
+      "description": "Zone property Local Retail (LR) with a height variance"
+    },
+    {
+      "id": "079-487",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1979/487%20-%201979.pdf",
+      "date": "1979-03-13",
+      "description": "Change zoning from Commercial (C) to Local Retail (LR)"
+    },
+    {
+      "id": "079-525",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a0bfb742b/pdf",
+      "date": "1979-08-14",
+      "description": "Change zoning from Commercial (C) to Local Retail (LR)"
+    },
+    {
+      "id": "079-541",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a0cbef055/pdf",
+      "date": "1979",
+      "description": "Change zoning from Commercial (C) to Local Retail (LR)"
+    },
+    {
+      "id": "082-782",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d738818dbf10/pdf",
+      "date": "1982-03-27",
+      "description": "Variance in Local Retail (LR) zoning for height and parking space size at Sakowitz Village"
+    },
+    {
       "id": "096-003",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1996/096-003%20-%201996.pdf",
       "date": "1996-01-09",
@@ -582,6 +618,12 @@
     "A valet parking plan must be submitted to Town staff. If valet is offered, it must use park-and-stroll or similar drop-off at any valet stand, and customers must be able to request a car before arriving."
   ],
   "history": {
+    "064-061": "Rezoned the northwest part of this site from Residential to Commercial (C-M)",
+    "076-270": "Zoned the south part of this site Local Retail (LR), allowing six stories",
+    "079-487": "Rezoned a 0.47-acre restaurant lot from Commercial (C) to Local Retail (LR)",
+    "079-525": "Rezoned 33 acres from Commercial (C) to Local Retail (LR)",
+    "079-541": "Repeated the rezoning of the same 33 acres from Commercial (C) to Local Retail (LR)",
+    "082-782": "Allowed three stories and 9 by 18 ft parking spaces",
     "096-003": "Rezoned local retail (LR) to PD for a shopping center renovation plan",
     "096-028": "Dropped two development conditions; added traffic engineer review of the Belt Line entrance",
     "002-001": "Created a 7.3-acre Mixed Use Parcel allowing apartments and condominiums; the rest stayed retail",

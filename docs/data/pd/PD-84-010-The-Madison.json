@@ -6,6 +6,12 @@
   "purpose": "",
   "ordinances": [
     {
+      "id": "081-719",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d738c7959b9a/pdf",
+      "date": "1981-09-29",
+      "description": "Change zoning from Residential to Commercial (C)"
+    },
+    {
       "id": "084-010",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-010%20-%201984.pdf",
       "date": "1984-03-13",
@@ -34,6 +40,7 @@
     "Development must follow the development plans attached to ordinance 084-010."
   ],
   "history": {
+    "081-719": "Rezoned this site from Residential to Commercial (C)",
     "084-010": "Rezoned from Commercial to PD, with restaurant parking of 1 per 300 sq ft"
   },
   "curtisNotes": "The ordinance says it must follow the attached development plans, but I haven't been able to find those plans"

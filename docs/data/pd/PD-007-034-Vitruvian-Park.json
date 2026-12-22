@@ -11,6 +11,12 @@
       "description": "Assign zoning classification as Apartment (A)"
     },
     {
+      "id": "068-089",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73ba8405fec/pdf",
+      "date": "1969-02-11",
+      "description": "Change zoning from Apartment (A) to Local Retail (LR)"
+    },
+    {
       "id": "071-122",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1971/122%20-%201971.pdf",
       "date": "1971-06-08",
@@ -23,16 +29,22 @@
       "description": "Change zoning to Apartment (A) to allow for 3 story apartment construction"
     },
     {
+      "id": "075-216",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1975/216%20-%201975.pdf",
+      "date": "1975-07-22",
+      "description": "Change zoning from Apartment (A) to Local Retail (LR)"
+    },
+    {
+      "id": "075-227",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1975/227%20-%201975.pdf",
+      "date": "1975-09-23",
+      "description": "Change zoning from Apartment (A) to Local Retail (LR)"
+    },
+    {
       "id": "076-267",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1976/267%20-%201976.pdf",
       "date": "1976-06-08",
       "description": "Variance to Aparatment (A) zoning to allow smaller, 3 story units (The Pier Apartments)"
-    },
-    {
-      "id": "082-828",
-      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1982/828%20-%201982.pdf",
-      "date": "1982-09-21",
-      "description": "Change zoning from Apartment (A) to Planned Development-Condo"
     },
     {
       "id": "083-074",
@@ -1083,10 +1095,12 @@
   "acresWithRoads": 120.91,
   "history": {
     "068-084": "Assigned Apartment (A) zoning to a large tract east of Marsh Lane",
+    "068-089": "Rezoned about 7 acres on Marsh Lane from Apartment (A) to Local Retail (LR)",
     "071-122": "Rezoned 7.5 acres on Spring Valley Road from Apartment to Local Retail",
     "074-171": "Rezoned to Apartment (A) for 3-story apartments",
+    "075-216": "Rezoned 0.65 acre at Spring Valley Road and Vitruvian Way from Apartment (A) to Local Retail (LR)",
+    "075-227": "Rezoned a 15 ft strip on Spring Valley Road from Apartment (A) to Local Retail (LR)",
     "076-267": "Variance to Apartment (A) zoning for smaller 3-story units (The Pier Apartments)",
-    "082-828": "Rezoned Apartment to condominium-conversion PD; 260 parking spaces, fire wall variance",
     "083-074": "Rezoned 0.5 acre from local retail to PD for a Goodyear Tire and Service site",
     "007-034": "Rezoned to Planned Development for a phased mixed-use development (Brookhaven Village)",
     "008-022": "Development plan for a multifamily building on 10.3 acres, with an 8 ft screening wall and trees next to Brooktown Townhomes",

@@ -2,6 +2,12 @@
   "id": "PD 829",
   "ordinances": [
     {
+      "id": "080-578",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d739c1547b71/pdf",
+      "date": "1980-04-08",
+      "description": "Variance in Local Retail (LR) zoning to allow a three-story office building"
+    },
+    {
       "id": "082-829",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1982/829%20-%201982.pdf",
       "date": "1982-09-21",
@@ -97,6 +103,7 @@
     "Landscaping must total 20 percent across Tracts I and II."
   ],
   "history": {
+    "080-578": "Allowed a three-story office building, then zoned Local Retail (LR)",
     "082-829": "Rezoned from Local Retail to a PD for offices, small retail, and a restaurant",
     "009-004": "Became Tract II of Methodist Hospital PD; allowed only hospital, medical offices, and parking",
     "012-039": "Replaced the concept plan; added surface-parking Tract III serving Tracts I and II"

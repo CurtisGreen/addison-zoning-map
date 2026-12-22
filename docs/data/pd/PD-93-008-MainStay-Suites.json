@@ -434,9 +434,30 @@
     "Long-term outside storage is prohibited."
   ],
   "history": {
+    "075-218": "Eased the masonry wall requirement on this site, then zoned Industrial (I-1)",
+    "081-688": "Rezoned land east of Addison Road, including this site, from Industrial (I-1) to Commercial (C)",
+    "092-038": "Rezoned a strip along the east side from Commercial-1 (C-1) to Commercial-2 (C-2)",
     "093-008": "Rezoned 2.6 acres from Commercial-1 for retail, office and hotels, with restaurants by permit"
   },
   "ordinances": [
+    {
+      "id": "075-218",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73adc9887f2/pdf",
+      "date": "1975-08-12",
+      "description": "Variance in Industrial (I-1) zoning to require masonry only on building fronts and part of the sides"
+    },
+    {
+      "id": "081-688",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1981/688%20-%201981.pdf",
+      "date": "1981-07-28",
+      "description": "Change zoning from Industrial (I-1) to Commercial"
+    },
+    {
+      "id": "092-038",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1992/092-038%20-%201992.pdf",
+      "date": "1992-06-09",
+      "description": "Change zoning (ORD 66) from Commercial-1 (C-1) to Commerical-2 (C-2)"
+    },
     {
       "id": "093-008",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1993/093-008%20-%201993.pdf",

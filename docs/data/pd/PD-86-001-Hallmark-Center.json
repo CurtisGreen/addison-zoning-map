@@ -7,6 +7,18 @@
   "purpose": "",
   "ordinances": [
     {
+      "id": "071-120",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b5729a164/pdf",
+      "date": "1971-06-08",
+      "description": "Change zoning to Local Retail (LR)"
+    },
+    {
+      "id": "076-275",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a7cd2623d/pdf",
+      "date": "1976-08-24",
+      "description": "Change zoning from Commercial (C) to Industrial (I-1)"
+    },
+    {
       "id": "086-001",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1986/086-001%20-%201986.pdf",
       "date": "1986-01-14",
@@ -151,6 +163,8 @@
     }
   ],
   "history": {
+    "071-120": "Zoned this site Local Retail (LR)",
+    "076-275": "Rezoned this site from Commercial (C) to Industrial (I-1)",
     "086-001": "Rezoned 25 acres from Commercial to PD, with a 3-to-1 average floor area ratio",
     "095-058": "Approved development plans for a Hallmark Center expansion, with road and sidewalk conditions"
   }

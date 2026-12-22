@@ -21,10 +21,17 @@
   ],
   "dimensions": {},
   "history": {
+    "068-083": "Zoned this site Industrial (I-1)",
     "085-037": "Rezoned 18.256 acres from Commercial to a PD with Commercial uses",
     "016-45": "Created a C-1-based PD on 2.011 acres for an office with its own warehouse"
   },
   "ordinances": [
+    {
+      "id": "068-083",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73ba8427efb/pdf",
+      "date": "1968-03-12",
+      "description": "Change zoning to Industrial (I-1)"
+    },
     {
       "id": "085-037",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-037%20-%201985.pdf",

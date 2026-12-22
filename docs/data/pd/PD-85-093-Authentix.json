@@ -2,6 +2,12 @@
   "id": "PD 85-093",
   "ordinances": [
     {
+      "id": "082-771",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73881e2c9ad/pdf",
+      "date": "1982-02-23",
+      "description": "Change zoning from Residential (R-1) to Commercial (C)"
+    },
+    {
       "id": "085-093",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-093%20-%201985.pdf",
       "date": "1985-12-10",
@@ -163,6 +169,7 @@
     }
   ],
   "history": {
+    "082-771": "Rezoned this site from Residential (R-1) to Commercial (C)",
     "085-093": "Rezoned Commercial and PD land to a PD allowing all Commercial uses",
     "000-016": "Revised the PD for 18.74 acres, adding warehouse, distribution and light assembly uses",
     "007-017-1": "Added security taggant, specialty ink and nanotechnology light assembly for Authentix"

@@ -6,6 +6,24 @@
   "purpose": "",
   "ordinances": [
     {
+      "id": "085-017",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-017%20-%201985.pdf",
+      "date": "1985-03-26",
+      "description": "Amending PD Ordinance No. 085-002 to Amend the Legal Description and Land Use Plan"
+    },
+    {
+      "id": "085-018",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-018%20-%201985.pdf",
+      "date": "1985-03-26",
+      "description": "Change the Zoning From \"C\" Commercial to \"PD\" Planned Development"
+    },
+    {
+      "id": "095-009",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1995/095-009%20-%201995.pdf",
+      "date": "1995-03-14",
+      "description": "Change zoning from Planned Development (PD) to Commercial-1 (C-1)"
+    },
+    {
       "id": "098-022",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1998/098-022%20-%201998.pdf",
       "date": "1998-04-14",
@@ -89,6 +107,9 @@
     }
   ],
   "history": {
+    "085-017": "Amended the 1985 PD's land and land use plan",
+    "085-018": "Rezoned the corner of Quorum Drive and Arapaho Road from Commercial (C) to PD",
+    "095-009": "Rezoned 6.8 acres at Quorum Drive and Arapaho Road from PD to Commercial-1 (C-1)",
     "098-022": "Special use permit for a hotel/motel on 2.8 acres, with 90% brick facades",
     "004-048": "Rezoned from C-1 to a PD, with restaurant and alcohol sale permits",
     "007-029": "Revised the hotel's site plan, landscaping, floor plans and elevations",

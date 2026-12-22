@@ -10,9 +10,16 @@
   "dimensions": {},
   "otherRequirements": [],
   "history": {
+    "081-688": "Rezoned land east of Addison Road, including this site, from Industrial (I-1) to Commercial (C)",
     "018-033": "Rezoned C-1 lots to a PD with modified parking, built to the Exhibit A site plan"
   },
   "ordinances": [
+    {
+      "id": "081-688",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1981/688%20-%201981.pdf",
+      "date": "1981-07-28",
+      "description": "Change zoning from Industrial (I-1) to Commercial"
+    },
     {
       "id": "018-033",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2018/O18-033%20Addison%20Office%20Condos%20Ordinance.pdf",

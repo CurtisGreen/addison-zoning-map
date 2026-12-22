@@ -6,6 +6,24 @@
   "family": "commercial",
   "ordinances": [
     {
+      "id": "068-086",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73ba8601ca3/pdf",
+      "date": "1968-11-12",
+      "description": "Change zoning to Local Retail (LR)"
+    },
+    {
+      "id": "077-352",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a53fba1a6/pdf",
+      "date": "1977-09-13",
+      "description": "Variances in Local Retail (LR) zoning for storage warehouses, wholesale houses and 50% building coverage"
+    },
+    {
+      "id": "082-799",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73881dd6df6/pdf",
+      "date": "1982-05-26",
+      "description": "Variance in Local Retail (LR) zoning to allow building height up to the FAA limit"
+    },
+    {
       "id": "083-021",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1983/083-021%20-%201983.pdf",
       "date": "1983-04-12",
@@ -32,6 +50,9 @@
     "Changes to the landscaping or the open space need town approval."
   ],
   "history": {
+    "068-086": "Zoned this site Local Retail (LR)",
+    "077-352": "Allowed storage warehouses, wholesale houses and 50% building coverage in Local Retail (LR) zoning",
+    "082-799": "Allowed building height up to the FAA limit, then zoned Local Retail (LR)",
     "083-021": "Rezoned from Local Retail to PD for the Guesthouse Suites Hotel",
     "085-009": "Replaced the plans with a 4-story Hampton Inn and landscaped open space"
   }

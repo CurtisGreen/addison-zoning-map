@@ -54,6 +54,12 @@
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2023/O23-15%20-%202023.pdf",
       "date": "2023-03-14",
       "description": "Amending O22-27 development plan for a bank with drive-thru and associated site improvements"
+    },
+    {
+      "id": "026-032",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/9622082348a63/pdf",
+      "date": "2026-08-11",
+      "description": "Rezone 0.56 acre at 3810 Belt Line Road from PD O22-27 to Commercial Limited (CL)"
     }
   ],
   "name": "Frost Bank",
@@ -96,6 +102,7 @@
     "020-054": "Rezoned 3820 Belt Line from the larger PD to a PD on Belt Line district standards",
     "021-037": "Restated the PD with a minimum lot size and cross-access easement requirements",
     "022-27": "Rezoned to a PD on Local Retail standards and granted a drive-through restaurant permit",
-    "023-15": "Replaced the Local Retail exceptions and adopted a bank with drive-thru plan"
+    "023-15": "Replaced the Local Retail exceptions and adopted a bank with drive-thru plan",
+    "026-032": "Rezoned 0.56 acre at 3810 Belt Line Road out of the PD to Commercial Limited (CL)"
   }
 }

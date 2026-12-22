@@ -6,6 +6,12 @@
   "legacyBase": "Industrial-1 (I-1)",
   "ordinances": [
     {
+      "id": "076-255",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a7ce11ba3/pdf",
+      "date": "1976-03-23",
+      "description": "Change zoning from Residential (R-1) to Industrial (I-1)"
+    },
+    {
       "id": "096-032",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1996/096-032%20-%201996.pdf",
       "date": "1996-07-23",
@@ -53,6 +59,7 @@
     "Lot 1 gets a credit of 19 parking spaces against any future parking requirement."
   ],
   "history": {
+    "076-255": "Rezoned this site from Residential (R-1) to Industrial (I-1)",
     "096-032": "Rezoned Lot 1 to a PD, reduced the Keller Springs setback, credited 19 parking spaces",
     "096-033": "Gave Lot 2 the same PD zoning and setback, without a parking credit"
   }

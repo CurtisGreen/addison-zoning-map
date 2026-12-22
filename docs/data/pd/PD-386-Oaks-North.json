@@ -6,6 +6,12 @@
   "purpose": "",
   "ordinances": [
     {
+      "id": "071-116",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b57110dbb/pdf",
+      "date": "1971-05-18",
+      "description": "Change zoning from Residential (R-1) to Apartment (A)"
+    },
+    {
       "id": "077-386",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1978/386%20-%201978.pdf",
       "date": "1978-05-09",
@@ -177,6 +183,7 @@
     }
   ],
   "history": {
+    "071-116": "Rezoned the northwest part of this site from Residential (R-1) to Apartment (A)",
     "077-386": "Rezones apartment and R-1 land to Planned Development: offices on Tract 1, houses on Tract 2",
     "084-045": "Variance for a 17 ft 4 in garage setback at 14781 Buckingham Court"
   }

@@ -49,9 +49,16 @@
     ]
   },
   "history": {
+    "092-038": "Rezoned the north part of this site from Commercial-1 (C-1) to Commercial-2 (C-2)",
     "002-020": "Rezoned from Commercial-1, adding brewpubs and alcohol sales by special use permit"
   },
   "ordinances": [
+    {
+      "id": "092-038",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1992/092-038%20-%201992.pdf",
+      "date": "1992-06-09",
+      "description": "Change zoning (ORD 66) from Commercial-1 (C-1) to Commerical-2 (C-2)"
+    },
     {
       "id": "002-020",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2002/002-020%20-%202002.pdf",

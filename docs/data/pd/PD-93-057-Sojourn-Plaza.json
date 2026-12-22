@@ -6,6 +6,12 @@
   "purpose": "",
   "ordinances": [
     {
+      "id": "068-083",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73ba8427efb/pdf",
+      "date": "1968-03-12",
+      "description": "Change zoning to Industrial (I-1)"
+    },
+    {
       "id": "085-037",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-037%20-%201985.pdf",
       "date": "1985-06-25",
@@ -367,6 +373,7 @@
     }
   ],
   "history": {
+    "068-083": "Zoned most of this site Industrial (I-1)",
     "085-037": "Rezoned 18.256 acres from Commercial to a PD with Commercial uses",
     "093-057": "Listed the allowed uses, adding printing, and tied standards to Commercial-1",
     "098-008": "Approved revised plans for the Dallas Gymnastics Center on 1.76 acres",

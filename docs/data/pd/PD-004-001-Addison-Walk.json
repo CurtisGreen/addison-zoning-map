@@ -382,10 +382,24 @@
     "Front and side walls must be brick or stone veneer."
   ],
   "history": {
+    "064-061": "Rezoned the east end of this site from Residential to Commercial (C-M)",
+    "079-492": "Allowed up to twelve stories in the Quorum addition, subject to FAA approval",
     "004-001": "Rezoned 6.8907 acres from Local Retail to PD with a retail and office use list",
     "079-509": "Rezoned 8 acres from Industrial to Local Retail"
   },
   "ordinances": [
+    {
+      "id": "064-061",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73c555c941a/pdf",
+      "date": "1964-05-12",
+      "description": "Change zoning from Residential to Commercial (C-M)"
+    },
+    {
+      "id": "079-492",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a0bdc3700/pdf",
+      "date": "1979-04-10",
+      "description": "Variance to allow twelve stories in the Quorum addition, subject to FAA approval"
+    },
     {
       "id": "079-509",
       "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a0d2c24a9/pdf",

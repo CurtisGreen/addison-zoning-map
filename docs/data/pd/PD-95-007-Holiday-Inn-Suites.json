@@ -21,10 +21,31 @@
   ],
   "dimensions": {},
   "history": {
+    "068-086": "Zoned this site Local Retail (LR)",
+    "077-352": "Allowed storage warehouses, wholesale houses and 50% building coverage in Local Retail (LR) zoning",
+    "082-799": "Allowed building height up to the FAA limit, then zoned Local Retail (LR)",
     "095-007": "Rezoned Local Retail land to PD for a hotel only, following the attached plans",
     "019-28": "Added on-premises alcohol sales by special use permit, granted for the Holiday Inn restaurant"
   },
   "ordinances": [
+    {
+      "id": "068-086",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73ba8601ca3/pdf",
+      "date": "1968-11-12",
+      "description": "Change zoning to Local Retail (LR)"
+    },
+    {
+      "id": "077-352",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a53fba1a6/pdf",
+      "date": "1977-09-13",
+      "description": "Variances in Local Retail (LR) zoning for storage warehouses, wholesale houses and 50% building coverage"
+    },
+    {
+      "id": "082-799",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73881dd6df6/pdf",
+      "date": "1982-05-26",
+      "description": "Variance in Local Retail (LR) zoning to allow building height up to the FAA limit"
+    },
     {
       "id": "095-007",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1995/095-007%20-%201995.pdf",

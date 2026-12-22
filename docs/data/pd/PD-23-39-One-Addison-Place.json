@@ -6,6 +6,24 @@
   "purpose": "",
   "ordinances": [
     {
+      "id": "085-017",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-017%20-%201985.pdf",
+      "date": "1985-03-26",
+      "description": "Amending PD Ordinance No. 085-002 to Amend the Legal Description and Land Use Plan"
+    },
+    {
+      "id": "085-018",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-018%20-%201985.pdf",
+      "date": "1985-03-26",
+      "description": "Change the Zoning From \"C\" Commercial to \"PD\" Planned Development"
+    },
+    {
+      "id": "095-009",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1995/095-009%20-%201995.pdf",
+      "date": "1995-03-14",
+      "description": "Change zoning from Planned Development (PD) to Commercial-1 (C-1)"
+    },
+    {
       "id": "004-048",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2004/004-048%20-%202004.pdf",
       "date": "2004-11-09",
@@ -156,6 +174,9 @@
     "The site plan shows a 78 ft building, 5 stories, 40% lot coverage, and 44 parking spaces required with 45 provided. 23 in the garage, 18 on the surface, and 5 on the street."
   ],
   "history": {
+    "085-017": "Amended the 1985 PD's land and land use plan",
+    "085-018": "Rezoned the corner of Quorum Drive and Arapaho Road from Commercial (C) to PD",
+    "095-009": "Rezoned 6.8 acres at Quorum Drive and Arapaho Road from PD to Commercial-1 (C-1)",
     "004-048": "Rezoned 2.8 acres at 4960 Arapaho from C-1 to a PD with restaurant permits",
     "020-53": "Split 0.57 acre off PD 004-048; Urban Center standards, no residential, 10% parking reduction",
     "023-39": "Restated PD 020-53 to allow one fifth-floor dwelling in a 5-story commercial building",

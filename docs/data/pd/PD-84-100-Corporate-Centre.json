@@ -2,6 +2,24 @@
   "id": "PD 84-100",
   "ordinances": [
     {
+      "id": "068-085",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73ba860a99a/pdf",
+      "date": "1968-06-11",
+      "description": "Change zoning from Industrial (I-1) to Local Retail (LR) and Apartment (A)"
+    },
+    {
+      "id": "071-119",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b5729ceb9/pdf",
+      "date": "1971-05-18",
+      "description": "Change zoning from Apartment (A) to Industrial (I)"
+    },
+    {
+      "id": "079-492",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a0bdc3700/pdf",
+      "date": "1979-04-10",
+      "description": "Variance to allow twelve stories in the Quorum addition, subject to FAA approval"
+    },
+    {
       "id": "084-100",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-100%20-%201984.pdf",
       "date": "1984-12-11",
@@ -55,6 +73,9 @@
     }
   ],
   "history": {
+    "068-085": "Rezoned the west part of this site from Industrial (I-1) to Apartment (A)",
+    "071-119": "Rezoned the west part of this site from Apartment (A) to Industrial (I)",
+    "079-492": "Allowed up to twelve stories in the Quorum addition, subject to FAA approval",
     "084-100": "Rezoned 7.1 acres from Industrial to PD, following its development plans",
     "095-012": "Special use permit for a hotel on the north 3.47 acres",
     "097-026": "Narrowed the PD to the south 3.63 acres for an office building and garage"

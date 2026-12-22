@@ -11,6 +11,12 @@
       "description": "Change zoning from Residential to Planned Development"
     },
     {
+      "id": "083-060",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d7385e930309/pdf",
+      "date": "1983-09-27",
+      "description": "Amend PD Ordinance 460 to delete the 25 ft height limit within 100 ft of a residential area"
+    },
+    {
       "id": "085-003",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-003%20-%201985.pdf",
       "date": "1985-01-08",
@@ -352,22 +358,16 @@
   ],
   "dimensions": {
     "heightMax": {
-      "value": {
-        "General": 35,
-        "Within 100 ft of a residential area": 25
-      },
+      "value": 35,
       "ordinance": "078-460",
       "page": 4,
-      "quote": "No building shall exceed two stories of thirty-five"
+      "quote": "No building shall exceed two stories of thirty-five (35) feet in height."
     },
     "heightMaxStories": {
-      "value": {
-        "General": 2,
-        "Within 100 ft of a residential area": 1
-      },
+      "value": 2,
       "ordinance": "078-460",
       "page": 4,
-      "quote": "exceed one story or twenty-five (25) feet in height"
+      "quote": "No building shall exceed two stories of thirty-five (35) feet in height."
     },
     "masonryAllWallsMin": {
       "value": 80,
@@ -531,6 +531,7 @@
   ],
   "history": {
     "078-460": "Rezoned residential land to Planned Development No. 5 for a retail and office use list on 31.6 acres",
+    "083-060": "Removed the 25 ft height limit within 100 ft of a residential area",
     "085-003": "Amended site plan to raise restaurant space from 10,242 to 16,134 sq ft",
     "092-058": "Added more specific minimum parking ratios and an exterior wall rule",
     "094-084": "Rewrote the use list; added brewpub, and theater and restaurant need special use permits"

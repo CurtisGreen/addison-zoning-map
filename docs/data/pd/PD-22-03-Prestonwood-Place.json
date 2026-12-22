@@ -2,10 +2,28 @@
   "id": "PD 22-03",
   "ordinances": [
     {
+      "id": "071-116",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b57110dbb/pdf",
+      "date": "1971-05-18",
+      "description": "Change zoning from Residential (R-1) to Apartment (A)"
+    },
+    {
+      "id": "071-117",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b571ed1d8/pdf",
+      "date": "1971-05-18",
+      "description": "Change zoning from Residential (R-1) to Commercial (C)"
+    },
+    {
       "id": "077-385",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1978/385%20-%201978.pdf",
       "date": "1978-05-09",
       "description": "Change zoning from Commercial (C) and Apartment (A) to Local Retail (LR)"
+    },
+    {
+      "id": "081-759",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d738c7a4671c/pdf",
+      "date": "1981-12-22",
+      "description": "Variance in Local Retail (LR) zoning to allow 124 fewer parking spaces at Prestonwood Junction"
     },
     {
       "id": "019-022",
@@ -52,7 +70,10 @@
     "Medical office uses must provide non-emergency services only and be open no more than 18 hours a day."
   ],
   "history": {
+    "071-116": "Rezoned the east and south of this site from Residential (R-1) to Apartment (A)",
+    "071-117": "Rezoned the west part of this site from Residential (R-1) to Commercial (C)",
     "077-385": "Rezoned Commercial and Apartment land to Local Retail (LR)",
+    "081-759": "Allowed 124 fewer parking spaces for Prestonwood Junction shopping center",
     "019-022": "Created a PD on Local Retail standards with parking at 1 space per 200 sq ft",
     "022-03": "Added medical office providing non-emergency services as a permitted use",
     "024-032": "Added covered parking and screened dumpsters to the development plan"

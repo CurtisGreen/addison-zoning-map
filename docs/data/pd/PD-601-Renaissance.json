@@ -6,6 +6,12 @@
   "purpose": "",
   "ordinances": [
     {
+      "id": "077-305",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1977/305%20-%201977.pdf",
+      "date": "1977-01-04",
+      "description": "Change zoning from Residential to Commercial"
+    },
+    {
       "id": "080-601",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1980/601%20-%201980.pdf",
       "date": "1980-07-15",
@@ -170,6 +176,7 @@
     "Landscaping is required on every site within 180 days of first occupancy or completion of the buildings, with automatic underground sprinklers for landscaped areas."
   ],
   "history": {
+    "077-305": "Rezoned this site from Residential (R-1) to Commercial (C)",
     "080-601": "Rezoned 11.02 acres from Commercial to a PD for hotel, office and retail",
     "008-005": "Changed the height limit to 790 ft above sea level and revised hotel parking"
   }

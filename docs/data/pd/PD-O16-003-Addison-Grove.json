@@ -2,6 +2,18 @@
   "id": "PD O16-003",
   "ordinances": [
     {
+      "id": "069-091",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b912a1bf6/pdf",
+      "date": "1969-11-11",
+      "description": "Change zoning from Residential (R-1) and Residential (R-2) to Apartment (A)"
+    },
+    {
+      "id": "069-092",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b9127e2d2/pdf",
+      "date": "1969-11-11",
+      "description": "Change zoning from Residential (R-1) and Residential (R-2) to Local Retail (LR)"
+    },
+    {
       "id": "446",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1978/446%20-%201978.pdf",
       "date": "1978-11-28",
@@ -10,7 +22,7 @@
     {
       "id": "078-459",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1978/459%20-%201978.pdf",
-      "date": "1978-11-28",
+      "date": "1978-12-12",
       "description": "Change zoning from Apartment (A) to Planned Development (PD)"
     },
     {
@@ -955,6 +967,8 @@
     }
   ],
   "history": {
+    "069-091": "Rezoned the west part of this site from Residential (R-1, R-2) to Apartment (A)",
+    "069-092": "Rezoned the middle and southeast of this site from Residential (R-1, R-2) to Local Retail (LR)",
     "446": "Created PD No. 3 for local retail uses on 17.6 acres",
     "078-459": "Rezoned 8.7 acres of Apartment land to PD No. 4 for retail and office uses",
     "091-066": "Amended the Sam's Club PD for additional uses and a new development plan",

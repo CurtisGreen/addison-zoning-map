@@ -6,6 +6,12 @@
   "family": "commercial",
   "ordinances": [
     {
+      "id": "079-469",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a0d1a704d/pdf",
+      "date": "1979-02-13",
+      "description": "Change zoning from Industrial (I-1) to Local Retail (LR)"
+    },
+    {
       "id": "084-035",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-035%20-%201984.pdf",
       "date": "1984-05-22",
@@ -52,6 +58,7 @@
     "The developer pays to relocate any existing water or sewer lines."
   ],
   "history": {
+    "079-469": "Rezoned this site from Industrial (I-1) to Local Retail (LR)",
     "084-035": "Rezoned from Local Retail to PD for one 10-story office building",
     "095-027": "Special use permit for an Exxon station and convenience store on the corner lot"
   }

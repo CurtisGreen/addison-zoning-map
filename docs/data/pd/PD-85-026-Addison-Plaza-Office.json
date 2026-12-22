@@ -24,11 +24,25 @@
     "The owner must repair any damage to the wall between this site and the Valley of Bent Tree property to the east."
   ],
   "history": {
+    "079-482": "Rezoned this site from Industrial (I-1) to Apartment (A)",
+    "081-694": "Rezoned this site from Apartment (A) to Planned Development Townhouse/Condominium (PD-TH)",
     "085-026": "Rezoned from PD-TH to PD-Office with 31 ft height and 65 ft east setback",
     "096-057": "Allowed office/service/showroom, required development plans, and replaced special conditions",
     "097-037": "Limited use to office and replaced special conditions"
   },
   "ordinances": [
+    {
+      "id": "079-482",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1979/482%20-%201979.pdf",
+      "date": "1979-03-13",
+      "description": "Change zoning from Industrial (I-1) to Apartment (A)"
+    },
+    {
+      "id": "081-694",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1981/694%20-%201981.pdf",
+      "date": "1981-08-25",
+      "description": "Change zoning from Apartment (A) to Planned Development Townhouse/Condominium (PD-TH)"
+    },
     {
       "id": "085-026",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-026%20-%201985.pdf",

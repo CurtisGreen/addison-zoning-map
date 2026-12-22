@@ -2,10 +2,46 @@
   "id": "PD O25-025",
   "ordinances": [
     {
+      "id": "072-136",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b3095ecb4/pdf",
+      "date": "1972-03-20",
+      "description": "Change zoning from Residential (R-1) to Commercial (C)"
+    },
+    {
+      "id": "074-186",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73afbe82886/pdf",
+      "date": "1974-12-02",
+      "description": "Change zoning from Residential (R-1) to Commercial (C)"
+    },
+    {
+      "id": "077-388",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a52dd3ddc/pdf",
+      "date": "1978-05-09",
+      "description": "Change zoning from Commercial (C) to Local Retail (LR)"
+    },
+    {
       "id": "078-387",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1978/387%20-%201978.pdf",
       "date": "1978-05-09",
       "description": "Change zoning from Commercial (C) to Planned Development with Local Retail (LR) uses"
+    },
+    {
+      "id": "079-477",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1979/477%20-%201979.pdf",
+      "date": "1979-02-27",
+      "description": "Zoning amendment from Commercial and Local Retail to Planned Development #7"
+    },
+    {
+      "id": "080-588",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d739c14460c4/pdf",
+      "date": "1980-05-13",
+      "description": "Amend PD No. 7 (Ordinance 477) development plans to enlarge a restaurant and add shops"
+    },
+    {
+      "id": "083-039",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1983/083-039%20-%201983.pdf",
+      "date": "1983-06-14",
+      "description": "Final approval in an existing PD to add and existing motel and provide additional restaurant space"
     },
     {
       "id": "022-25",
@@ -373,7 +409,13 @@
     }
   ],
   "history": {
+    "072-136": "Rezoned the north strip of this site from Residential (R-1) to Commercial (C)",
+    "074-186": "Rezoned most of this site from Residential (R-1) to Commercial (C)",
+    "077-388": "Rezoned 1.4 acres of this site from Commercial (C) to Local Retail (LR)",
     "078-387": "Rezoned Commercial land to a PD with Local Retail uses",
+    "079-477": "Put the north strip in PD No. 7 for retail, office, warehouse and hotel uses",
+    "080-588": "Amended PD No. 7's plans to enlarge a restaurant and add shops",
+    "083-039": "Added 60 motel rooms and two restaurants (9,300 sq ft) to PD No. 7's site plan",
     "022-25": "Rezoned the PD for 405 multifamily units, townhomes and ground-floor retail",
     "025-025": "Restated the PD with 419 multifamily units, townhomes, retail and restaurants"
   }

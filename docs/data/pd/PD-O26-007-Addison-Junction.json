@@ -5,10 +5,40 @@
   "purpose": "",
   "ordinances": [
     {
+      "id": "076-251",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a7ce0c10d/pdf",
+      "date": "1976-03-09",
+      "description": "Change zoning from Residential (R-3) to Local Retail (LR)"
+    },
+    {
+      "id": "077-305",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1977/305%20-%201977.pdf",
+      "date": "1977-01-04",
+      "description": "Change zoning from Residential to Commercial"
+    },
+    {
+      "id": "080-551",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d739c134641e/pdf",
+      "date": "1979-12-11",
+      "description": "Change zoning from Residential, Industrial and Commercial to Local Retail (LR)"
+    },
+    {
+      "id": "081-748",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d738c7b295a1/pdf",
+      "date": "1981-11-24",
+      "description": "Variance from setback requirements in Commercial (C) zoning"
+    },
+    {
       "id": "085-002",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-002%20-%201985.pdf",
       "date": "1985-01-08",
       "description": "Amend to change the Zoning From \"LR\" Local Retail District to \"PD\" Planned Development."
+    },
+    {
+      "id": "085-017",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-017%20-%201985.pdf",
+      "date": "1985-03-26",
+      "description": "Amending PD Ordinance No. 085-002 to Amend the Legal Description and Land Use Plan"
     },
     {
       "id": "085-018",
@@ -17,10 +47,34 @@
       "description": "Change the Zoning From \"C\" Commercial to \"PD\" Planned Development"
     },
     {
+      "id": "086-029",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d990bdfb169a/pdf",
+      "date": "1986-03-25",
+      "description": "Amend PD 085-002 Section 2 to approve the final plan (Barshell Development)"
+    },
+    {
+      "id": "092-022",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1992/092-022%20-%201992.pdf",
+      "date": "1992-04-14",
+      "description": "Change zoning from Planned Development (085-002) to Commerical-1"
+    },
+    {
       "id": "095-009",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1995/095-009%20-%201995.pdf",
       "date": "1995-03-14",
       "description": "Change zoning from Planned Development (PD) to Commercial-1 (C-1)"
+    },
+    {
+      "id": "095-032",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1995/095-032%20-%201995.pdf",
+      "date": "1995-07-17",
+      "description": "Change zoning from Commercial (C-1) to Urban Center (UC) and approve concept plan"
+    },
+    {
+      "id": "097-029",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1997/097-029%20-%201997.pdf",
+      "date": "1997-06-24",
+      "description": "Change of zoning from Commerical (C-1) to Urban Center (UC),approving a concept plan & development plans"
     },
     {
       "id": "023-08",
@@ -154,9 +208,18 @@
     "Solid waste and recycling should be shared where feasible, and dumpsters and compactors may not stand free on the site."
   ],
   "history": {
+    "076-251": "Rezoned 0.9 acre on Julian Street from Residential (R-3) to Local Retail (LR)",
+    "077-305": "Rezoned the blocks east of Quorum Drive from Residential (R-1) to Commercial (C)",
+    "080-551": "Rezoned Old Addison blocks here from Residential, Industrial and Commercial to Local Retail (LR)",
+    "081-748": "Reduced street setbacks on the eastern blocks, then zoned Commercial (C)",
     "085-002": "Rezoned 72.5 acres from Local Retail to PD, with office and retail parking at 1 per 300 sq ft",
+    "085-017": "Amended the 1985 PD's land and land use plan",
     "085-018": "Rezoned 72.5 acres from Commercial to PD; added fire protection, platting and road requirements",
+    "086-029": "Approved the final plan for the 1985 PD, on Old Addison development standards",
+    "092-022": "Rezoned 2 acres west of Quorum Drive from the 1985 PD to Commercial-1 (C-1)",
     "095-009": "Rezoned 6.8 acres from PD to Commercial-1",
+    "095-032": "Rezoned 2 acres west of Quorum Drive from Commercial-1 (C-1) to Urban Center (UC)",
+    "097-029": "Approved Addison Circle Phase II plans on 2 acres west of Quorum Drive",
     "024-022": "Restated the PD for a transit-oriented mixed-use concept plan on 13.7 acres",
     "024-023": "Approved an office building, parking structure and streetscape on Lots 1A, 2 and 5X",
     "024-024": "Approved a multifamily tower with ground floor retail and restaurant on Lot 4",

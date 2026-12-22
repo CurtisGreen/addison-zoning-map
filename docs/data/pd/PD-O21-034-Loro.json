@@ -6,6 +6,18 @@
   "purpose": "",
   "ordinances": [
     {
+      "id": "071-117",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b571ed1d8/pdf",
+      "date": "1971-05-18",
+      "description": "Change zoning from Residential (R-1) to Commercial (C)"
+    },
+    {
+      "id": "077-385",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1978/385%20-%201978.pdf",
+      "date": "1978-05-09",
+      "description": "Change zoning from Commercial (C) and Apartment (A) to Local Retail (LR)"
+    },
+    {
       "id": "021-034",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2021/O21-034%20-%202021.pdf",
       "date": "2021-09-14",
@@ -89,6 +101,8 @@
     }
   ],
   "history": {
+    "071-117": "Rezoned this site from Residential (R-1) to Commercial (C)",
+    "077-385": "Rezoned this site from Commercial (C) and Apartment (A) to Local Retail (LR)",
     "021-034": "Rezoned 1.24 acres from LR to a PD with a restaurant alcohol permit"
   }
 }

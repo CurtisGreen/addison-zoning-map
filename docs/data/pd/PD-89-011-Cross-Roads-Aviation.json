@@ -5,10 +5,10 @@
   "purpose": "",
   "ordinances": [
     {
-      "id": "081-688",
-      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1981/688%20-%201981.pdf",
-      "date": "1981-07-28",
-      "description": "Change zoning from Industrial (I-1) to Commercial"
+      "id": "062-044",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/56c82b24398d0/pdf",
+      "date": "1962-08-14",
+      "description": "Change zoning from Residential to Commercial (C-M)"
     },
     {
       "id": "089-011",
@@ -53,7 +53,7 @@
     "An 18 ft wide landscaped buffer is required across the entire Addison Road frontage."
   ],
   "history": {
-    "081-688": "Rezoned all land east of Addison Road from I-1 industrial to C commercial",
+    "062-044": "Rezoned this site from Residential to Commercial (C-M)",
     "089-011": "Rezoned Commercial (C) to PD, adding automobile sales, rental and repairs"
   }
 }

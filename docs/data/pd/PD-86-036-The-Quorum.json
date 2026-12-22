@@ -60,10 +60,17 @@
     "No dancing where alcohol is sold or served."
   ],
   "history": {
+    "079-492": "Allowed up to twelve stories in the Quorum addition, subject to FAA approval",
     "086-036": "Rezoned an office building from Industrial to PD for a 2,330 sq ft restaurant",
     "086-037": "Special use permit for alcohol sales in the restaurant, banning dancing and gaming machines"
   },
   "ordinances": [
+    {
+      "id": "079-492",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a0bdc3700/pdf",
+      "date": "1979-04-10",
+      "description": "Variance to allow twelve stories in the Quorum addition, subject to FAA approval"
+    },
     {
       "id": "086-036",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1986/086-036%20-%201986.pdf",

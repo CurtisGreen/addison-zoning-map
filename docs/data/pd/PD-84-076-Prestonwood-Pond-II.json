@@ -6,6 +6,24 @@
   "family": "commercial",
   "ordinances": [
     {
+      "id": "071-116",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b57110dbb/pdf",
+      "date": "1971-05-18",
+      "description": "Change zoning from Residential (R-1) to Apartment (A)"
+    },
+    {
+      "id": "077-385",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1978/385%20-%201978.pdf",
+      "date": "1978-05-09",
+      "description": "Change zoning from Commercial (C) and Apartment (A) to Local Retail (LR)"
+    },
+    {
+      "id": "081-759",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d738c7a4671c/pdf",
+      "date": "1981-12-22",
+      "description": "Variance in Local Retail (LR) zoning to allow 124 fewer parking spaces at Prestonwood Junction"
+    },
+    {
       "id": "084-076",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-076%20-%201984.pdf",
       "date": "1984-10-09",
@@ -39,6 +57,9 @@
     "The property must be deed restricted to let restaurant patrons use the office parking on the site."
   ],
   "history": {
+    "071-116": "Rezoned this site from Residential (R-1) to Apartment (A)",
+    "077-385": "Rezoned this site from Commercial (C) and Apartment (A) to Local Retail (LR)",
+    "081-759": "Allowed 124 fewer parking spaces for Prestonwood Junction shopping center",
     "084-076": "Rezoned about 5.4 acres from Local Retail to PD, with plans and extra requirements",
     "084-088": "Special use permit for the Le'Archestrate restaurant with alcohol sales, banning dancing and gaming"
   }

@@ -6,6 +6,12 @@
   "family": "airport",
   "ordinances": [
     {
+      "id": "070-104",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b71d6e631/pdf",
+      "date": "1970-08-11",
+      "description": "Change zoning from Residential (R-1) to Industrial (I-1)"
+    },
+    {
       "id": "084-098",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-098%20-%201984.pdf",
       "date": "1984-12-04",
@@ -47,6 +53,7 @@
     }
   ],
   "history": {
+    "070-104": "Rezoned this site from Residential (R-1) to Industrial (I-1)",
     "084-098": "Rezoned industrial airport land to PD for a hangar-office building with 89 parking spaces"
   }
 }

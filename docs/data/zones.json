@@ -1038,7 +1038,7 @@
       "industry": "",
       "hotel": "",
       "daycare": "",
-      "limits": "Max height 25–35 ft"
+      "limits": "Max height 35 ft"
     }
   },
   "PD 96-032": {
@@ -2613,7 +2613,7 @@
       "residentialPermit": "",
       "adu": "",
       "retail": "P",
-      "restaurant": "P",
+      "restaurant": "S",
       "office": "P",
       "industry": "",
       "hotel": "",

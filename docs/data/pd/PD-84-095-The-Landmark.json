@@ -37,10 +37,24 @@
     "No dancing where food is sold or served."
   ],
   "history": {
+    "067-080": "Zoned this site Apartment (A)",
+    "076-245": "Rezoned this site from Apartment (A) to Commercial (C)",
     "084-095": "Rezoned from Commercial to PD for office and a 741 sq ft restaurant",
     "084-096": "Special use permit for the restaurant, banning dancing and gaming machines"
   },
   "ordinances": [
+    {
+      "id": "067-080",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73bc4bcdf97/pdf",
+      "date": "1967-11-14",
+      "description": "Change zoning to Apartment (A)"
+    },
+    {
+      "id": "076-245",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1976/245%20-%201976.pdf",
+      "date": "1976-02-24",
+      "description": "Change zoning from Apartment (A) to Commercial (C)"
+    },
     {
       "id": "084-095",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-095%20-%201984.pdf",

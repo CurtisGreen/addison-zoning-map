@@ -132,6 +132,7 @@
     "The irrigation system needs a rain and freeze sensor."
   ],
   "history": {
+    "082-771": "Rezoned this site from Residential (R-1) to Commercial (C)",
     "085-093": "Rezoned Commercial and PD land to a PD allowing all Commercial uses",
     "095-054": "Revised the PD to add warehouse light assembly uses on Lot 2",
     "096-006": "Added Lot 3 and revised development plans, with extra requirements",
@@ -140,6 +141,12 @@
     "022-50": "Added hybrid rockets, excluding engine ignition and launch testing"
   },
   "ordinances": [
+    {
+      "id": "082-771",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73881e2c9ad/pdf",
+      "date": "1982-02-23",
+      "description": "Change zoning from Residential (R-1) to Commercial (C)"
+    },
     {
       "id": "085-093",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-093%20-%201985.pdf",

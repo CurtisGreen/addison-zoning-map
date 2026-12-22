@@ -433,10 +433,38 @@
     "Long-term outside storage is prohibited."
   ],
   "history": {
+    "075-218": "Eased the masonry wall requirement on this site, then zoned Industrial (I-1)",
+    "081-688": "Rezoned land east of Addison Road, including this site, from Industrial (I-1) to Commercial (C)",
+    "085-060": "Rezoned the south part of this site from Commercial (C) to a retail and office PD",
+    "092-038": "Rezoned this site from Commercial-1 (C-1) to Commercial-2 (C-2)",
     "094-076": "Rezoned 4 acres from Commercial-2 for a Summerfield Suites hotel with local retail uses",
     "014-026": "Added restaurant, off-premises beer and wine, and on-premises alcohol sales by special use permit"
   },
   "ordinances": [
+    {
+      "id": "075-218",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73adc9887f2/pdf",
+      "date": "1975-08-12",
+      "description": "Variance in Industrial (I-1) zoning to require masonry only on building fronts and part of the sides"
+    },
+    {
+      "id": "081-688",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1981/688%20-%201981.pdf",
+      "date": "1981-07-28",
+      "description": "Change zoning from Industrial (I-1) to Commercial"
+    },
+    {
+      "id": "085-060",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-060%20-%201985.pdf",
+      "date": "1985-09-10",
+      "description": "Amend Ordinance No. 66, to change zoned Commercial, to Planned Development No., allowing local retail uses and commercial uses."
+    },
+    {
+      "id": "092-038",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1992/092-038%20-%201992.pdf",
+      "date": "1992-06-09",
+      "description": "Change zoning (ORD 66) from Commercial-1 (C-1) to Commerical-2 (C-2)"
+    },
     {
       "id": "094-076",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1994/094-076%20-%201994.pdf",

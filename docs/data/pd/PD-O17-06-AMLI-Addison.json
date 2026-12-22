@@ -12,6 +12,12 @@
       "description": "Change zoning from Residential to Commercial"
     },
     {
+      "id": "082-835",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d738818fac5e/pdf",
+      "date": "1982-10-26",
+      "description": "Variance from setback requirements in Commercial (C) zoning (Spectrum Phase III)"
+    },
+    {
       "id": "017-006",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2017/O17-006%2002142017%20AMLI%205015%20Spectrum%20Drive.pdf",
       "date": "2017-02-14",
@@ -28,6 +34,7 @@
   ],
   "history": {
     "077-305": "Rezoned the land from Residential to Commercial",
+    "082-835": "Cut the Arapaho Road setback from 60 to 40 ft for a 12-story building",
     "017-006": "Created PD on UC rules: 349 apartments, 5,500 sq ft retail, LEED conditions"
   }
 }

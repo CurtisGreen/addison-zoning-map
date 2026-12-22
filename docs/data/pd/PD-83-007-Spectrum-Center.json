@@ -2,6 +2,18 @@
   "id": "PD 83-007",
   "ordinances": [
     {
+      "id": "077-305",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1977/305%20-%201977.pdf",
+      "date": "1977-01-04",
+      "description": "Change zoning from Residential to Commercial"
+    },
+    {
+      "id": "081-734",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d738c78e9fad/pdf",
+      "date": "1981-10-27",
+      "description": "Variance from parking requirements in Commercial (C) zoning"
+    },
+    {
       "id": "083-007",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1983/083-007%20-%201983.pdf",
       "date": "1983-02-22",
@@ -233,6 +245,8 @@
     "The day care center must comply with all state requirements for day care facilities."
   ],
   "history": {
+    "077-305": "Rezoned this site from Residential (R-1) to Commercial (C)",
+    "081-734": "Allowed 1,811 parking spaces, 106 fewer than Commercial (C) zoning required",
     "083-007": "Rezoned 7.465 acres from Commercial to PD with a retail and office use list and floor area caps",
     "083-046": "Replaced the development plans with a new set",
     "086-079": "Adopted a new site plan, added a day care center, and extra requirements",

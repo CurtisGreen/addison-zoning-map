@@ -346,8 +346,7 @@
       "value": 35,
       "ordinance": "078-460",
       "page": 4,
-      "quote": "No building shall exceed two stories of thirty-five (35) feet in height.",
-      "note": "Within 100 feet of a residential area: 1 story or 25 feet"
+      "quote": "No building shall exceed two stories of thirty-five (35) feet in height."
     },
     "heightMaxStories": {
       "value": 2,
@@ -543,6 +542,12 @@
       "description": "Change zoning from Residential to Planned Development"
     },
     {
+      "id": "083-060",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d7385e930309/pdf",
+      "date": "1983-09-27",
+      "description": "Amend PD Ordinance 460 to delete the 25 ft height limit within 100 ft of a residential area"
+    },
+    {
       "id": "086-012",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1986/086-012%20-%201986.pdf",
       "date": "1986-02-11",
@@ -581,6 +586,7 @@
   ],
   "history": {
     "078-460": "Rezoned residential land to Planned Development No. 5 for a retail and office use list on 31.6 acres",
+    "083-060": "Removed the 25 ft height limit within 100 ft of a residential area",
     "086-012": "Approved a final plan for T. F. Stone Company with landscaping, wall and signal-cost conditions; repealed by 092-058",
     "092-058": "Added more specific minimum parking ratios and an exterior wall rule; repealed 086-012",
     "094-084": "Rewrote the use list; added brewpub, and theater and restaurant need special use permits",

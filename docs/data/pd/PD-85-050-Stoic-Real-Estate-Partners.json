@@ -2,6 +2,12 @@
   "id": "PD 85-050",
   "ordinances": [
     {
+      "id": "079-484",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a0d25c6bd/pdf",
+      "date": "1979-03-13",
+      "description": "Variance in Local Retail (LR) zoning to allow three stories"
+    },
+    {
       "id": "085-050",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-050%20-%201985.pdf",
       "date": "1985-08-13",
@@ -30,6 +36,7 @@
     "Submit lighting, landscaping and irrigation plans for this section of Bent Tree Plaza Parkway before a Certificate of Occupancy is issued."
   ],
   "history": {
+    "079-484": "Allowed three stories on the north part, then zoned Local Retail (LR)",
     "085-050": "Rezoned from Local Retail to a PD with entrance, corner clip, and landscaping requirements"
   }
 }

@@ -2,6 +2,12 @@
   "id": "PD 85-100",
   "ordinances": [
     {
+      "id": "079-492",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a0bdc3700/pdf",
+      "date": "1979-04-10",
+      "description": "Variance to allow twelve stories in the Quorum addition, subject to FAA approval"
+    },
+    {
       "id": "085-100",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-100%20-%201985.pdf",
       "date": "1985-12-10",
@@ -122,6 +128,7 @@
     }
   ],
   "history": {
+    "079-492": "Allowed up to twelve stories in the Quorum addition, subject to FAA approval",
     "085-100": "Rezoned Industrial land to a PD",
     "095-035": "Set parking at 1 space per 350 sq ft and removed a landscaping requirement",
     "026-023": "Repealed and replaced the PD with new permitted uses, special uses and parking"

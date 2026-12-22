@@ -36,7 +36,7 @@ For each zoning ordinance find every PD it touches: the title and recitals (what
 
 - Copy each PDF to `pdfs/<PD file slug>/<id>.pdf` (slug as in `scripts/pd.py`).
 - Add the ordinance to the PD file's `ordinances` in date order with the `url` chosen in step 2, the date from the signature page and a description from the title (the GIS description when it has one). Add a short `history` line.
-- In `missing-ordinances.md`, if it was listed as missing, remove it from the missing tables and add a row to "Found" with its source ("Town GIS" or "Municode link (not on the town GIS)"). If it was never listed, add nothing.
+- In `missing-ordinances.md`, if it was listed as missing, remove it from the missing tables and add it to the "Found" list in id order, as `- <id>: <PD names>`, with a note only if its PDF is not from Municode. If it was never listed, add nothing.
 
 ## 5. Run add-pd on every PD touched
 

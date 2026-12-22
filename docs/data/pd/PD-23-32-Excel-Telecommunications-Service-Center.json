@@ -56,6 +56,9 @@
     "Amenity area of at least 200 sq ft in Phase I and 400 sq ft in Phase II."
   ],
   "history": {
+    "077-383": "Rezoned part of the south half from Residential (R-1) to Commercial (C), allowing light assembly",
+    "080-595": "Rezoned the north part of this site from Residential (R-1) to PD No. 12",
+    "082-771": "Rezoned a strip along the west side from Residential (R-1) to Commercial (C)",
     "085-093": "Rezoned Commercial and PD land to a PD allowing all Commercial uses",
     "095-054": "Rezoned to a revised PD with C-1 uses on Lot 1",
     "096-006": "Revised development plans and legal description, with extra requirements",
@@ -63,6 +66,24 @@
     "023-53": "Restated 023-32, replacing the Phase II concept plan with a site plan"
   },
   "ordinances": [
+    {
+      "id": "077-383",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a5372e741/pdf",
+      "date": "1978-04-11",
+      "description": "Change zoning from Residential (R-1) to Commercial (C) with a variance for light assembly"
+    },
+    {
+      "id": "080-595",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1980/595%20-%201980.pdf",
+      "date": "1980-06-10",
+      "description": "Change zoning from Residential (R-1) to Planned Development (PD)"
+    },
+    {
+      "id": "082-771",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73881e2c9ad/pdf",
+      "date": "1982-02-23",
+      "description": "Change zoning from Residential (R-1) to Commercial (C)"
+    },
     {
       "id": "085-093",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-093%20-%201985.pdf",

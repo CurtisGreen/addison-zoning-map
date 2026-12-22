@@ -12,6 +12,12 @@
       "description": "Variance from the 80% masonry requirement in the Commercial district for an antique shop on Block A, lots 10, 11 and 12"
     },
     {
+      "id": "080-551",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d739c134641e/pdf",
+      "date": "1979-12-11",
+      "description": "Change zoning from Residential, Industrial and Commercial to Local Retail (LR)"
+    },
+    {
       "id": "082-827",
       "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d738818c5473/pdf",
       "date": "1982-09-21",
@@ -459,6 +465,7 @@
   ],
   "history": {
     "078-426": "Allowed less than 80% masonry for an antique shop on lots 10 to 12",
+    "080-551": "Rezoned the lots north of Broadway Street from old mixed zoning to Local Retail (LR)",
     "082-827": "Rezoned lots 6 and 7 from Commercial to a PD for offices and two dwellings",
     "083-033": "Rezoned 4803 Broadway from Commercial to a planned development, following attached plans",
     "084-016": "Counted on-street parking on Broadway toward adjoining properties' parking",

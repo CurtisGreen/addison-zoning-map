@@ -7,6 +7,30 @@
   "purpose": "",
   "ordinances": [
     {
+      "id": "071-121",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b57265cef/pdf",
+      "date": "1971-06-08",
+      "description": "Change zoning to Apartment (A)"
+    },
+    {
+      "id": "073-163",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b19a86c39/pdf",
+      "date": "1973-12-17",
+      "description": "Change zoning from Apartment (A) to Local Retail (LR)"
+    },
+    {
+      "id": "078-406",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a2b8a29e7/pdf",
+      "date": "1978-07-11",
+      "description": "Change zoning from Local Retail (LR) to Commercial (C)"
+    },
+    {
+      "id": "081-761",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d738c775e2d5/pdf",
+      "date": "1982-01-05",
+      "description": "Variance in Commercial (C) zoning to allow wood exterior walls"
+    },
+    {
       "id": "085-051",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-051%20-%201985.pdf",
       "date": "1985-08-13",
@@ -67,6 +91,10 @@
     }
   ],
   "history": {
+    "071-121": "Zoned the northeast part of this site Apartment (A)",
+    "073-163": "Rezoned the east part of this site from Apartment (A) to Local Retail (LR)",
+    "078-406": "Rezoned the northeast part of this site from Local Retail (LR) to Commercial (C)",
+    "081-761": "Allowed wood exterior walls, then zoned Commercial (C)",
     "085-051": "Rezoned 3.6 acres from Commercial to PD for Metro Hotels",
     "092-024": "Rezoned from Commercial-1 and PD 085-051 to Commercial-2",
     "006-047": "Rezoned from Commercial-2 to PD for apartments, condominiums and local retail uses",

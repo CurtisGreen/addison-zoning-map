@@ -2,6 +2,48 @@
   "id": "PD 01-002",
   "ordinances": [
     {
+      "id": "067-080",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73bc4bcdf97/pdf",
+      "date": "1967-11-14",
+      "description": "Change zoning to Apartment (A)"
+    },
+    {
+      "id": "068-085",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73ba860a99a/pdf",
+      "date": "1968-06-11",
+      "description": "Change zoning from Industrial (I-1) to Local Retail (LR) and Apartment (A)"
+    },
+    {
+      "id": "071-118",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73b57230416/pdf",
+      "date": "1971-05-18",
+      "description": "Change zoning from Local Retail (LR) to Industrial (I-1)"
+    },
+    {
+      "id": "076-245",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1976/245%20-%201976.pdf",
+      "date": "1976-02-24",
+      "description": "Change zoning from Apartment (A) to Commercial (C)"
+    },
+    {
+      "id": "079-492",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d73a0bdc3700/pdf",
+      "date": "1979-04-10",
+      "description": "Variance to allow twelve stories in the Quorum addition, subject to FAA approval"
+    },
+    {
+      "id": "081-671",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d738c7801e0c/pdf",
+      "date": "1981-04-14",
+      "description": "Change zoning from Industrial (I) to Local Retail (LR)"
+    },
+    {
+      "id": "081-678",
+      "url": "https://mcclibraryfunctions.azurewebsites.us/api/munidocDownload/31101/5d738c7b95a65/pdf",
+      "date": "1981-05-26",
+      "description": "Change zoning from Industrial (I) to Local Retail (LR)"
+    },
+    {
       "id": "001-002",
       "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/2001/001-002%20-%202001.pdf",
       "date": "2001-01-09",
@@ -376,6 +418,13 @@
     "Refuse containers must sit on a reinforced concrete pad, screened from public rights-of-way by walls of an attractive material."
   ],
   "history": {
+    "067-080": "Zoned the west part of this site Apartment (A)",
+    "068-085": "Rezoned the east part of this site from Industrial (I-1) to Local Retail (LR)",
+    "071-118": "Rezoned the east part of this site from Local Retail (LR) to Industrial (I-1)",
+    "076-245": "Rezoned the west part of this site from Apartment (A) to Commercial (C)",
+    "079-492": "Allowed up to twelve stories on the east part, subject to FAA approval",
+    "081-671": "Rezoned the east part of this site from Industrial (I) to Local Retail (LR)",
+    "081-678": "Rezoned the west part of this site from Industrial (I) to Local Retail (LR)",
     "001-002": "Rezoned 5.7 acres from Local Retail to a 2.5-story retail and office PD",
     "010-039": "Special use permit for a 7-Eleven convenience store",
     "011-016": "Replaced the use list; adds off-premises beer and wine sales by permit"
