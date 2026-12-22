@@ -1,5 +1,9 @@
 {
   "id": "PD 83-047",
+  "originalName": "",
+  "name": "",
+  "base": null,
+  "family": "airport",
   "ordinances": [
     {
       "id": "083-047",
@@ -7,5 +11,13 @@
       "date": "1983-07-26",
       "description": "Change zoning from Industrial (I-3) to Planned Development (PD)"
     }
-  ]
+  ],
+  "uses": [],
+  "dimensions": {},
+  "otherRequirements": [
+    "Development must follow the development plans attached to ordinance 083-047."
+  ],
+  "history": {
+    "083-047": "Rezoned 4.8 acres of industrial airport land to PD, tied to attached development plans"
+  }
 }

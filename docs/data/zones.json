@@ -1548,13 +1548,26 @@
   },
   "PD 84-021": {
     "kind": "pd",
-    "name": "",
+    "name": "The Charter",
     "base": null,
-    "done": false,
-    "file": "PD-84-021.json",
+    "done": true,
+    "file": "PD-84-021-The-Charter.json",
     "acres": 4.3,
     "mainOrdinance": "084-021",
-    "placeTypes": ["Aviation and Industry"]
+    "placeTypes": ["Aviation and Industry"],
+    "family": "commercial",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "S",
+      "office": "",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD 95-011": {
     "kind": "pd",
@@ -2335,13 +2348,26 @@
   },
   "PD 85-049": {
     "kind": "pd",
-    "name": "",
+    "name": "Great Southwest Homes",
     "base": null,
-    "done": false,
-    "file": "PD-85-049.json",
+    "done": true,
+    "file": "PD-85-049-Great-Southwest-Homes.json",
     "acres": 1.6,
     "mainOrdinance": "085-049",
-    "placeTypes": ["Aviation and Industry"]
+    "placeTypes": ["Aviation and Industry"],
+    "family": "airport",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD O21-037": {
     "kind": "pd",
@@ -2447,13 +2473,26 @@
   },
   "PD 84-099": {
     "kind": "pd",
-    "name": "",
+    "name": "Redman Industries",
     "base": null,
-    "done": false,
-    "file": "PD-84-099.json",
+    "done": true,
+    "file": "PD-84-099-Redman-Industries.json",
     "acres": 1.2,
     "mainOrdinance": "084-099",
-    "placeTypes": ["Aviation and Industry"]
+    "placeTypes": ["Aviation and Industry"],
+    "family": "airport",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "P",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD 83-043": {
     "kind": "pd",
@@ -2618,11 +2657,24 @@
     "kind": "pd",
     "name": "",
     "base": null,
-    "done": false,
+    "done": true,
     "file": "PD-83-047.json",
     "acres": 0.7,
     "mainOrdinance": "083-047",
-    "placeTypes": ["Aviation and Industry"]
+    "placeTypes": ["Aviation and Industry"],
+    "family": "airport",
+    "popup": {
+      "residential": "",
+      "residentialPermit": "",
+      "adu": "",
+      "retail": "",
+      "restaurant": "",
+      "office": "",
+      "industry": "",
+      "hotel": "",
+      "daycare": "",
+      "limits": ""
+    }
   },
   "PD 23-39": {
     "kind": "pd",

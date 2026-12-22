@@ -1,0 +1,23 @@
+{
+  "id": "PD 85-049",
+  "originalName": "Great Southwest Homes",
+  "name": "Great Southwest Homes",
+  "base": null,
+  "family": "airport",
+  "ordinances": [
+    {
+      "id": "085-049",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1985/085-049%20-%201985.pdf",
+      "date": "1985-08-13",
+      "description": "Change zoning from Industrial (I-3) to Planned Development (PD) and approve site development plans"
+    }
+  ],
+  "uses": [],
+  "dimensions": {},
+  "otherRequirements": [
+    "Development must follow the development plans attached to ordinance 085-049."
+  ],
+  "history": {
+    "085-049": "Rezoned 1.67 acres of industrial airport land to PD, tied to attached plans, platting waived"
+  }
+}

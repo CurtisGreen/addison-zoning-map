@@ -22,7 +22,9 @@ Each ordinance says the property must follow its attached development plans, but
 | 083-033   | Broadway                | Also Attachment "A". Following them is the only use rule                                                                                                      |
 | 083-010   | Red Roof Inn            | Section 2 allows only a hotel and restaurant. Page 4 is blank                                                                                                 |
 | 083-043   | Sunbelt Shopping Center | The PDF is 4 pages                                                                                                                                            |
+| 083-047   | PD 83-047               | Following them is the only use rule. The PDF is 4 pages of text                                                                                               |
 | 084-010   | The Madison             | Following them is the only use rule                                                                                                                           |
+| 084-021   | The Charter             | Following them is the only use rule. Page 5 is blank except a date note                                                                                       |
 | 084-035   | Valero                  | Section 2 allows only a 10 story office building of 151,255 sq ft. The PDF is 5 pages of text                                                                 |
 | 084-076   | PD 84-076               | No uses listed. Pages 5-6 are blank                                                                                                                           |
 | 084-092   | Greenhill Park          | The text cites no plans; only the town map's description says it approves development plans. No setbacks or height. Page 6 is blank except a "published" note |
@@ -30,6 +32,7 @@ Each ordinance says the property must follow its attached development plans, but
 | 084-094   | 4201 Belt Line Road     | Section 3 allows only an 8 story office tower with restaurant and retail space. Page 6 is blank except a "published" note                                     |
 | 084-095   | The Landmark            | The PDF is 4 pages of text and a blank page                                                                                                                   |
 | 084-096   | The Landmark            | Restaurant permit cites a site plan (red outline), landscape plan and elevations; the PDF has none                                                            |
+| 085-049   | Great Southwest Homes   | Following them is the only use rule. Page 5 is blank except a "published" note                                                                                |
 | 096-034   | Midway Plaza            | Right-of-way plat for Lots A and B (Attachment 2). Page 13 has the plat for Lot 1, Midway Park North II instead                                               |
 | 096-035   | Midway Plaza            | Right-of-way plat for 16103 Dooley Rd (Attachment 1). Page 8 has the plat for Lot 2, Midway Park North II instead                                             |
 | 001-002   | Plaza at the Quorum II  | The PDF is 8 pages of text                                                                                                                                    |

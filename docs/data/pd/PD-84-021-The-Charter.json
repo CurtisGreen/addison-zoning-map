@@ -1,0 +1,38 @@
+{
+  "id": "PD 84-021",
+  "originalName": "Addison Tower",
+  "name": "The Charter",
+  "base": null,
+  "family": "commercial",
+  "ordinances": [
+    {
+      "id": "084-021",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-021%20-%201984.pdf",
+      "date": "1984-04-10",
+      "description": "Change zoning from Industrial (I-3) to Planned Development (PD)"
+    },
+    {
+      "id": "091-065",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1991/091-065%20-%201991.pdf",
+      "date": "1991-11-12",
+      "description": "Special use permit for a restaurant"
+    }
+  ],
+  "uses": [
+    {
+      "text": "Restaurant",
+      "permission": "S",
+      "ordinance": "091-065",
+      "page": 2,
+      "quote": "Special Use Permit for a restaurant to the Addison Tower Deli"
+    }
+  ],
+  "dimensions": {},
+  "otherRequirements": [
+    "Development must follow the development plans attached to ordinance 084-021."
+  ],
+  "history": {
+    "084-021": "Rezoned 4.5 acres of industrial land on Addison Road to PD, tied to attached plans",
+    "091-065": "Special use permit for the Addison Tower Deli restaurant"
+  }
+}

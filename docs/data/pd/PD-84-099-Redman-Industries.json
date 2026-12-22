@@ -1,0 +1,43 @@
+{
+  "id": "PD 84-099",
+  "originalName": "Redman Industries",
+  "name": "Redman Industries",
+  "base": null,
+  "family": "airport",
+  "ordinances": [
+    {
+      "id": "084-099",
+      "url": "https://gis.addisontx.gov/GIS_Documents/Ordinances/1984/084-099%20-%201984.pdf",
+      "date": "1984-12-04",
+      "description": "Changing the zoning from 'I-3' Industrial to 'PD' Planned Development"
+    }
+  ],
+  "uses": [
+    {
+      "text": "Office",
+      "ordinance": "084-099",
+      "page": 3,
+      "quote": "2,250 office space"
+    },
+    {
+      "text": "Aircraft hangar",
+      "ordinance": "084-099",
+      "page": 3,
+      "quote": "10,800 hangar space"
+    }
+  ],
+  "dimensions": {
+    "floorAreaMax": {
+      "value": {
+        "Office": 2250,
+        "Aircraft hangar": 10800
+      },
+      "ordinance": "084-099",
+      "page": 3,
+      "quote": "2,250 office space b. 10,800 hangar space"
+    }
+  },
+  "history": {
+    "084-099": "Rezoned industrial airport land to PD for an office and hangar building, platting waived"
+  }
+}
