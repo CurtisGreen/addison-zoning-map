@@ -269,7 +269,9 @@ tr.head td {
 /* Bars in a row end at the same line, so each is pushed down by what it lacks of the row's tallest */
 .bar {
   height: calc(var(--spaces) * var(--scale, 10px));
-  margin-top: calc((var(--row-max) - var(--spaces)) * var(--scale, 10px));
+  margin-top: calc(
+    20px + (var(--row-max) - var(--spaces)) * var(--scale, 10px)
+  );
   margin-bottom: 4px;
   border-radius: 4px 4px 0 0;
   background: var(--link);
