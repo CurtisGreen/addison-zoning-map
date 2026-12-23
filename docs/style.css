@@ -262,24 +262,45 @@ tr.head td {
   overflow-x: auto;
   margin-bottom: 12px;
 }
-/* Equal columns, so a bar's size only differs by its height */
-.bars th + th {
-  width: 28%;
+.bar-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(128px, 1fr));
+  gap: 16px;
+  align-items: end;
+  margin: 8px 0 24px;
 }
-/* Bars in a row end at the same line, so each is pushed down by what it lacks of the row's tallest */
+.bar-groups figure {
+  margin: 0;
+  text-align: center;
+  break-inside: avoid;
+}
+.group-bars {
+  display: flex;
+  align-items: end;
+  gap: 4px;
+  font-size: 13px;
+}
+.group-bars > div {
+  flex: 1;
+}
 .bar {
   height: calc(var(--spaces) * var(--scale, 10px));
-  margin-top: calc(
-    20px + (var(--row-max) - var(--spaces)) * var(--scale, 10px)
-  );
-  margin-bottom: 4px;
   border-radius: 4px 4px 0 0;
-  background: var(--link);
+  background: var(--faint);
   print-color-adjust: exact;
 }
-/* Rows per bed, lane or unit each have their own scale, with a 30px smallest bar */
-.other-unit {
-  --scale: calc(30px / var(--row-min));
+.bar.lowest {
+  background: #3a9e9a;
+}
+.bar.highest {
+  background: #d9443a;
+}
+/* Each use has its own scale, with a 30px smallest bar */
+.own-scale figure {
+  --scale: calc(30px / var(--group-min));
+}
+.bar-groups figcaption {
+  border-top: 1px solid var(--line);
 }
 .note {
   margin: 1px 0 0;
