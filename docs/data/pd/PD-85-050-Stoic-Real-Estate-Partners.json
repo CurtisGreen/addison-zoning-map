@@ -19,7 +19,6 @@
   "base": null,
   "family": "commercial",
   "mustFollowPlan": true,
-  "purpose": "",
   "uses": [
     {
       "text": "Motor bank",
@@ -37,6 +36,6 @@
   ],
   "history": {
     "079-484": "Allowed three stories on the north part, then zoned Local Retail (LR)",
-    "085-050": "Rezoned from Local Retail to a PD with entrance, corner clip, and landscaping requirements"
+    "085-050": "Rezoned from Local Retail (LR) to a PD with entrance, corner clip, and landscaping requirements"
   }
 }
